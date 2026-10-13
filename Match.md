@@ -48,7 +48,9 @@ More… opens the remaining filters. Its button lights up while one of them narr
 | Texture | Flat, Grainy or Busy. Select more than one to include them. With none selected, all pass. |
 | Mods | Include or leave out a mod's namespace. With none included, all namespaces can pass. |
 
-Reset filters returns them to the defaults in Settings. It also clears the extra filters. [[Resource packs and modded blocks]] explains Technical blocks and Creative-only blocks.
+Reset filters returns them to the defaults in Settings. It also clears the extra filters.
+
+There is one set of filters. [[Explore]] plots only the blocks that pass them, and [[Gradient]] chooses only from those blocks. Gradient shows the same kind control and its own More… button, and a change in either tab shows in the other. [[Resource packs and modded blocks]] explains Technical blocks and Creative-only blocks.
 
 ## Read a result
 
@@ -58,7 +60,8 @@ The list starts at twelve results. Settings allows 3 to 60. It normally keeps on
 
 | Action on a result | What happens |
 |---|---|
-| Click | Gives the block's item, in creative mode or with operator rights |
+| Click | Opens the swap list under the row. In the grid, a click gives the block instead. |
+| Hand button | Gives the block's item, in creative mode or with operator rights |
 | Shift-click | Copies its block id and differing state properties |
 | Right-click | Adds it as a stop and opens Gradient |
 | Ctrl-click, or the + button | Adds it to the current palette |
@@ -67,10 +70,20 @@ The list starts at twelve results. Settings allows 3 to 60. It normally keeps on
 
 Adding to a preset or with no palette selected starts an editable palette. Getting an item doesn't reproduce every state property, such as a log's placed orientation.
 
+## Swap a result
+
+Click a row's icon or name to open a slim list under it. It holds up to twenty blocks of the same kind that come next closest to the target, each with its ΔE. They pass the current filters, and blocks already in the results are left out. Scroll the list with the wheel. Click outside it or press Escape to close it.
+
+Click a block in the list to put it in the row's place. An amber corner on the icon marks a swapped row. The row's turn-back button restores the original, and so does the first line of the swap list. The + button, the hand button, Shift-click and right-click then act on the block you swapped in.
+
+A swap belongs to the current search. Changing the target, a filter or a comparison setting clears the swaps.
+
 ## Material sets
 
 ![Cherry planks with the other cherry blocks below the result.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/02-material-set.jpg)
 
 The arrow opens related blocks, such as a material's slab, stairs, wall, fence or log. Make a palette of these blocks creates and selects a new palette named after the material, such as Cherry.
+
+A block in an open set has the same swap list. Make a palette uses the set as it shows, with the blocks you swapped in.
 
 The mod groups sets by block names and a table of common exceptions. Modded blocks can join a set when their ids follow those names.

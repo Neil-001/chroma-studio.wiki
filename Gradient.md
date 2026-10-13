@@ -18,13 +18,22 @@ The initial stops are `#1F2A44` and `#E9D8A6`. Stops and the tab's choices last 
 | Easing | Linear, Smooth, Ease in or Ease out. Smooth is the default. |
 | Hue arc | Shortest or Longest, starting on Shortest |
 | Spread | Prefers textures as busy as the ends. Off by default. |
-| Kind | Full blocks by default, or another kind, or Any kind |
+| Kind | The Match tab's kind filter. It starts on All kinds. |
+| More… | Opens the rest of the Match tab's filters. The number on the button counts the ones that are on. |
 
 The colours follow the OKLCH colour wheel between the stops. Easing changes how the steps spread between them. Longest takes the long way around the wheel. Between equal hues it makes a whole turn.
 
-Gradient uses the face, viewing distance, biome and colour difference from Settings. Side uses North for this tool. Any uses Top. Gradient doesn't apply the Shading toggle. Gradient has its own Kind control. The Match tab's session filters don't apply. Survival blocks only still leaves out creative-only blocks.
+Gradient uses the face, viewing distance, biome and colour difference from Settings. Side uses North for this tool. Any uses Top. Gradient doesn't apply the Shading toggle.
 
-Blocks without a drawing block model, and blocks covered by Chests and banners, never enter a gradient. This includes bells, whose ordinary model only shows the support frame. If too few blocks fit, choose another kind or reduce the steps.
+## Filters
+
+Gradient chooses only from blocks that pass the [[Match]] tab's filters. The two tabs share one set, so a block you filtered out in Match can't appear in a gradient. For example, set Creative-only blocks to Leave out and a dark gradient no longer picks a spawner.
+
+The Kind control is the same one as in Match, and changing it in either tab changes it in the other. More… opens the same filters as in Match, with Cube, Solid and Opaque at the top. Lightness, chroma, tone and texture are judged on the face Gradient reads.
+
+Kind starts on All kinds, so a gradient can include slabs, plants or chains. Choose Block for full blocks only.
+
+Blocks covered by Chests and banners enter a gradient only while that filter is on. Their colour is a guess from the particle texture. Other blocks without a drawing block model, such as barriers, never enter a gradient. If too few blocks pass, loosen the filters or reduce the steps.
 
 ## The answer
 

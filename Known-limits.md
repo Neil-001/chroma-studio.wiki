@@ -7,7 +7,7 @@ Chroma estimates a block's colour from textures, so some matches and exports nee
 - The texture badge measures colour spread. Wool, gravel and granite can look different from their Grainy label.
 - The index keeps at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
 - A pack edited in place can retain stale cached pixels. Press Refresh in Settings' Block index group to read the textures afresh. See [[Resource packs and modded blocks]].
-- Generate and Image use Settings' default filters, rather than the Match session's extra filters. Gradient has its own Kind filter. [[Palettes]] and [[Gradient]] explain those choices.
+- Generate and Image use Settings' default filters, rather than the Match session's extra filters. Gradient keeps to the Match tab's filters. [[Palettes]] and [[Gradient]] explain those choices.
 - Capture reads loaded chunks only. Its box can contain at most 4,000,000 blocks. Unloaded areas don't count.
 - Image ignores pixels less than half opaque. It samples large images before extracting colours.
 - Schematics are upright and one block deep, with no side beyond 256. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 along a side.
