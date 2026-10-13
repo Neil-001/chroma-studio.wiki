@@ -24,7 +24,7 @@ The colours follow the OKLCH colour wheel between the stops. Easing changes how 
 
 Gradient uses the face, viewing distance, biome and colour difference from Settings. Side uses North for this tool. Any uses Top. Gradient doesn't apply the Shading toggle. Gradient has its own Kind control. The Match tab's session filters don't apply. Survival blocks only still leaves out creative-only blocks.
 
-Blocks without a drawing block model never enter a gradient. If too few blocks fit, choose another kind or reduce the steps.
+Blocks without a drawing block model, and blocks covered by Chests and banners, never enter a gradient. This includes bells, whose ordinary model only shows the support frame. If too few blocks fit, choose another kind or reduce the steps.
 
 ## The answer
 

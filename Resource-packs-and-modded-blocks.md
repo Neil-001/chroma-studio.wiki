@@ -8,7 +8,7 @@ Technical blocks adds blocks outside those ordinary tabs. Creative-only blocks i
 
 Most results use one row per block, choosing its closest retained state. List states separately changes that. States that use the same face textures share an entry. States per block starts at eight and allows 1 to 8, so the index doesn't cover every possible state variation.
 
-Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models in 26.3 and match normally. Gradient excludes all blocks whose model draws nothing. A bell has a drawing frame model, so Gradient can still use it.
+Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models in 26.3 and match normally. Gradient excludes blocks whose model draws nothing and all blocks covered by Chests and banners, including bells.
 
 Custom tint code or unusual models can produce approximate colours. If a texture can't be read, the index can fall back to the block's map colour. Material sets use block-id naming rules, so a custom family can be incomplete.
 
@@ -18,7 +18,7 @@ The index builds in the background after a resource reload. Match shows progress
 
 Cached texture pixels live in `<game>/config/chromastudio/cache/`, or your Cache folder override. The key includes selected pack ids, mod versions and animated averaging. Matching statistics are calculated again from those pixels.
 
-Changing the selected packs rebuilds the index. Editing a pack in place can leave the old cached pixels because its id hasn't changed. There is no Refresh button in 1.0.0. To force a fresh read, quit the game, delete the `index-*.bin` files in Chroma's cache folder, and restart. Leave palettes and settings in place.
+Changing the selected packs rebuilds the index. Editing a pack in place can leave the old cached pixels because its id hasn't changed. Open Settings and press Refresh beside Reset in the Block index group. It rebuilds in the background and reads every texture afresh, bypassing the cache.
 
 F3+T reloads Minecraft's resources and rebuilds Chroma's index when Rebuild on reload is on. It doesn't by itself guarantee a new read of a pack edited under the same id.
 

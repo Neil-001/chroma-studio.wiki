@@ -3,10 +3,10 @@ Chroma estimates a block's colour from textures, so some matches and exports nee
 - X reads indexed, unshaded texture colour. It doesn't sample actual light or shaders. Use Screen for the rendered appearance.
 - All biomes shows tint ranges but matches where you stand. It doesn't choose the best biome for each candidate.
 - Chests, banners, shulker boxes and heads have no drawing block model. Their indexed colour is a particle-texture guess. They start excluded from Match, and Gradient never uses them.
-- Bells also start excluded by Chests and banners. Their model shows only the support frame, so its colour doesn't represent the actual bell. Gradient can still use a bell when its Kind allows it.
+- Bells also start excluded by Chests and banners. Their model shows only the support frame, so its colour doesn't represent the actual bell. Gradient leaves bells out too.
 - The texture badge measures colour spread. Wool, gravel and granite can look different from their Grainy label.
 - The index keeps at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
-- A pack edited in place can retain stale cached pixels. There is no Refresh button. [[Resource packs and modded blocks]] explains how to clear the cache.
+- A pack edited in place can retain stale cached pixels. Press Refresh in Settings' Block index group to read the textures afresh. See [[Resource packs and modded blocks]].
 - Generate and Image use Settings' default filters, rather than the Match session's extra filters. Gradient has its own Kind filter. [[Palettes]] and [[Gradient]] explain those choices.
 - Capture reads loaded chunks only. Its box can contain at most 4,000,000 blocks. Unloaded areas don't count.
 - Image ignores pixels less than half opaque. It samples large images before extracting colours.

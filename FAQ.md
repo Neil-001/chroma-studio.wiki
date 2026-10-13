@@ -30,7 +30,7 @@ Palettes are in `<game>/config/chromastudio/palettes/`. Schematics use the Expor
 
 ## Why didn't a changed texture update?
 
-A pack edited under the same id can keep its cached pixels. Quit, clear Chroma's cache files and restart. See [[Resource packs and modded blocks]].
+A pack edited under the same id can keep its cached pixels. Press Refresh beside Reset in Settings' Block index group. It reads every texture afresh. See [[Resource packs and modded blocks]].
 
 ## Why are chests missing?
 

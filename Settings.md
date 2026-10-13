@@ -33,6 +33,8 @@ The window also saves its position, width, height and fullscreen mode without se
 
 ## Block index
 
+Refresh, beside Reset in this group, rebuilds the index in the background and reads every texture afresh. Use it after editing a loaded resource pack's files, since its cache key may stay the same. Reset restores the group's settings instead.
+
 | Setting | Default | What it does |
 |---|---|---|
 | Technical blocks | Off | Includes blocks outside the ordinary creative tabs. |
