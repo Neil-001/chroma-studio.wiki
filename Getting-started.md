@@ -29,6 +29,6 @@ Escape closes an open dialog or panel first. Press it again to close the window.
 
 The cog at the top-right of the screen opens [[Settings]], where you can search the options, undo changes and pick the window's colour. On Fabric, Mod Menu also opens them. On NeoForge, use the mod list's Config button.
 
-Left-click an option button to step forward. Right-click steps backward. The mouse wheel over one does the same: down for forward, up for backward. Number fields have increase and decrease controls, and the wheel over a field changes its value. This works in every tab, in More… and in the dialogs. The settings list is the exception: its wheel scrolls, and steps a number only after you click into it.
+Left-click an option button to step forward. Right-click steps backward. The mouse wheel over one does the same: down for forward, up for backward. Number fields have increase and decrease controls, and the wheel over a field changes its value. This works in every tab, in More… and in the dialogs. The settings list and a palette's entries are the exceptions: there the wheel scrolls, and steps a number only after you click into it.
 
 Hover a greyed-out control to read why it can't be used. Giving blocks, dyeing and filling the hotbar need creative mode or operator rights. In singleplayer survival, enable cheats for operator commands.

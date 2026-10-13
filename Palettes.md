@@ -10,7 +10,7 @@ New starts an empty palette. Rename changes its name. Delete asks before removin
 
 The ten presets are Medieval, Gothic, Rustic wood, Modern clean, Desert, Nether, End, Ocean, Cherry and Industrial. They are read-only. Copy one to change it.
 
-On the right, each entry shows its icon, name, state properties and colour. Use the arrows to move it up or down, its number to change the weight, or its remove button to delete it from the list. Weights start at 1. The spinner allows 1 to 999. A weight of 3 makes a block occur about three times as often as one with weight 1 in a mixed wall or WorldEdit pattern.
+On the right, each entry shows its icon, name, state properties and colour. Use the arrows to move it up or down, its number to change the weight, or its remove button to delete it from the list. Weights start at 1. The spinner allows 1 to 999. The wheel scrolls the list, so click into a weight first to change it with the wheel. A weight of 3 makes a block occur about three times as often as one with weight 1 in a mixed wall or WorldEdit pattern.
 
 Enter tags separated by commas and any notes you want to keep. Edits save automatically. Names, tags and notes can be any length. Unknown blocks stay in a palette so you can bring it back to a game that has them. Exports leave those blocks out and report them.
 

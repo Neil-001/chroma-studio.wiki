@@ -39,7 +39,7 @@ Blocks covered by Chests and banners enter a gradient only while that filter is 
 
 ## The answer
 
-The upper strip shows the colours wanted. The blocks and their colours sit below. Hover a step for its wanted colour and ΔE. The mod chooses the steps together so it can use each block only once. It finds the lowest total cost within its candidate pool.
+The upper strip shows the colours wanted. The blocks and their colours sit below. Hover a step for its wanted colour and ΔE, and click it to [swap its block](#swap-a-step). The mod chooses the steps together so it can use each block only once. It finds the lowest total cost within its candidate pool.
 
 The badge is always the mean difference in OKLab, even if matching uses another method.
 
@@ -49,6 +49,16 @@ The badge is always the mean difference in OKLab, even if matching uses another 
 | Amber, a fair match | Above 0.02 and up to 0.06 |
 | Red, a loose match | Above 0.06 |
 
+## Swap a step
+
+Click a step to open a slim list under the strip. It holds up to twenty blocks that come next closest to that step's colour, each with its ΔE in OKLab. They come from the same filtered blocks the gradient chooses from, and blocks other steps use are left out. Scroll the list with the wheel. Click outside it or press Escape to close it.
+
+Click a block in the list to keep it on that step. The other steps are chosen again around it, so no block appears twice, and the badge shows the new mean. An amber corner on the icon marks a step you chose. Its turn-back button puts the gradient's own block back, and so do a right-click on the step and the first line of its list.
+
+Your choice stays while you swap other steps, and when you close and reopen the window. It clears when you change the stops, the steps, the easing, the hue arc, Spread or a filter, when a matching setting changes, and when the block index is rebuilt.
+
 ## Use it
+
+Fill hotbar, Copy list, Save as palette and Export all use the blocks on show, with the ones you swapped in.
 
 Fill hotbar opens [[Hotbar fill]]. Copy list copies the block ids with their state properties, one per line. Save as palette makes a new editable palette. Export opens the [[export dialog|Export and Litematica]], starting with a strip.
