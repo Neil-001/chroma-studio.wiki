@@ -4,7 +4,9 @@ Palettes keeps ordered block lists and gives you tools to make, inspect and use 
 
 ## The list and entries
 
-Your palettes sit above the Presets section on the left. New starts an empty palette. Rename changes its name. Delete asks before removing the palette and its file. Import reads a [[share string or JSON file|Sharing palettes]]. Share copies a share string. Copy makes an editable copy.
+Your palettes sit above the Presets section on the left. Type in the search field above the list to keep only the palettes and presets whose name or tags contain every word you type. Case doesn't matter. The list says No palettes match when none do. A palette the search hides stays selected.
+
+New starts an empty palette. Rename changes its name. Delete asks before removing the palette and its file. Import reads a [[share string or JSON file|Sharing palettes]]. Share copies a share string. Copy makes an editable copy.
 
 The ten presets are Medieval, Gothic, Rustic wood, Modern clean, Desert, Nether, End, Ocean, Cherry and Industrial. They are read-only. Copy one to change it.
 
@@ -63,7 +65,9 @@ Show on Explore outlines the palette's blocks on [[Explore]]. Back or Escape ret
 
 ![The Medieval palette drawn as a 3D wall.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/05-diorama.jpg)
 
-Diorama replaces the entries with a 16 by 9 wall, one block deep. Flat tiles the selected face textures. 3D draws the block models. Drag the 3D view to turn it.
+Diorama replaces the entries with a 16 by 9 wall, one block deep. Flat tiles the selected face textures. 3D draws the block models. Drag the 3D view to turn it: the wall follows the cursor, so dragging down shows more of its top and dragging right brings its left side round.
+
+The 3D view is orthographic by default, with far blocks as big as near ones. Set Diorama projection to Perspective in [[Settings]] to draw near blocks bigger and far ones smaller, with a field of view of 50°. The wall sits a little further back in that view, so its near end stays in the picture. The flat view doesn't change.
 
 Noise clusters makes patches of similar blocks. Height gradient runs through the palette order from bottom to top. Random dither mixes blocks throughout the wall. All three respect weights. Reroll changes the arrangement.
 

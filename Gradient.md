@@ -6,6 +6,8 @@ Gradient chooses a different block for each step between two or more colours or 
 
 Click a stop to select it. Type a hex colour and press Add to insert it after the selected stop. In hand adds the block you hold. Right-click a Match result to add it as a stop here.
 
+Drag a stop left or right to move it. A marker shows where it will land, and the gradient is worked out again when you let go. A click that doesn't move only selects the stop.
+
 Right-click a stop or press its remove button to remove it. A gradient needs at least two stops and accepts up to eight. Swap ends reverses the stops.
 
 The initial stops are `#1F2A44` and `#E9D8A6`. Stops and the tab's choices last for the current game session.

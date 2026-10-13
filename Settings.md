@@ -88,7 +88,8 @@ The Gradient tab keeps its stops and choices during the session. These are its s
 |---|---|---|
 | Generated colours | 6 | Generated colours, from 2 to 32. |
 | Captured blocks | 12 | Most common captured states to keep, from 1 to 64. |
-| Shulker box for the rest | On | Puts up to 27 entries after the hotbar in one shulker box. |
+| Shulker boxes in a hotbar fill | Never | Where [[Hotbar fill]] puts the blocks past the ninth: Never, When full or Always. |
+| Diorama projection | Orthographic | Orthographic or Perspective for the 3D diorama. |
 | Export folder | Empty | Uses Litematica's folder when available, otherwise `<game>/schematics/`. A relative override starts in the game folder. |
 | Layout | Strip | Strip, Wall, Patch grid, Noise clusters, Height gradient or Random dither. |
 | Patch size | 3 | Square side in Patch grid, from 1 to 16 blocks. |
