@@ -2,7 +2,11 @@ Settings controls the window, matching defaults, index and palette tools.
 
 Open it with the cog at the top-right of the Chroma screen, from Mod Menu on Fabric, or from the mod list's Config button on NeoForge.
 
-Each group has Reset for that group. Changes save when the settings screen closes. Right-click an option to step backward. In this scrolling list, click into a number before using the wheel to change it.
+The search bar at the top filters the rows as you type. It looks in each setting's name and its tooltip, and every word has to be there. A group's heading stays while any of its rows match. Escape clears the search, and closes the screen when there is nothing to clear.
+
+Each group has Undo and Reset. Reset puts the group back to its defaults. Undo puts it back to what it was when you opened the screen, and is greyed while nothing in the group has changed. Reset all and Undo all at the bottom do the same for every setting. Reset all asks first. Neither touches Minecraft's key binds.
+
+Changes apply straight away and save when the settings screen closes. Right-click an option to step backward. In this scrolling list the wheel always scrolls. Click into a number first to change it with the wheel.
 
 Key binds… opens Minecraft's key binding screen at Chroma Studio. [[Keys and commands]] lists the defaults.
 
@@ -13,8 +17,24 @@ Key binds… opens Minecraft's key binding screen at Chroma Studio. [[Keys and c
 | Remember the window | On | Restores position, size and mode. |
 | Start tab | Match | First tab opened in a session. Later openings use the last tab. |
 | Pinned window opacity | 0.8 | Opacity from 0.2 to 1. |
+| Window colour | Default | Default, Warm, Vanilla, Dark or Custom. Colours the window, a pinned tab and this screen. |
+| Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. Greyed unless Window colour is Custom. |
 
-The window also saves its position, width, height and fullscreen mode without separate rows. Their defaults are centred, 400 by 220 GUI pixels and windowed. Reset for Keys and window resets those too.
+The window also saves its position, width, height and fullscreen mode without separate rows. Their defaults are centred, 400 by 220 GUI pixels and windowed. Reset and Undo for Keys and window cover those too.
+
+### Window colour
+
+| Colour | Looks like |
+|---|---|
+| Default | Dark blue-grey with light text. |
+| Warm | Dark brown with light text. |
+| Vanilla | The inventory's light grey, `#C6C6C6`, with its darker border and dark text. |
+| Dark | Mid grey, `#535353`, with light text. |
+| Custom | Built from your own colour. |
+
+Every other colour in the window comes from the one base colour: the title bar, panels, rows, borders and muted text. Text is near-black on a light colour and near-white on a dark one, so it stays readable whatever you pick. Buttons, text fields and tooltips are Minecraft's own and keep their look.
+
+The Custom colour row opens a small picker with a colour square, a hue bar and Hex, RGB and HSL fields. The window and the settings screen change as you pick. A fullscreen window keeps Minecraft's blurred backdrop on Default and fills with the window colour on the others.
 
 ## Matching
 
