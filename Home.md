@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/media/icon.png" alt="Chroma Studio icon" width="80" height="80">
+
 Chroma Studio is a client-only Fabric and NeoForge mod for Minecraft Java 26.3 that finds blocks by colour and turns them into palettes, gradients and schematics.
 
 Press C in a world to open the window. Match finds blocks for a colour or a block's texture. Gradient chooses a run of different blocks between colours. Palettes keeps your block lists and has tools to generate, capture, analyse and export them. Explore plots the blocks by hue and lightness. Out in the world, X reads the colour of the block you look at.
