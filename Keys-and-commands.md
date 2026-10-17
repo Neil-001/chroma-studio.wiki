@@ -9,11 +9,9 @@ Chroma's keys and commands run on your client, so they work on servers without t
 | Pin the window | Unbound | Pins the window as a read-only tab, or removes an already pinned one |
 | Toggle fullscreen window | Unbound | Switches between windowed and fullscreen while Chroma is open |
 | Capture a palette | Unbound | Starts Capture. While armed, picks a corner. |
-| Recipe key | R | Looks up the hovered Match result's recipe |
+| Look up a block's recipe | R | Looks up the hovered Match result's recipe |
 
-The first five are under Options → Controls → Key Binds → Chroma Studio. Key binds… in Chroma's settings opens that screen.
-
-Recipe key is separate, under Integrations in [[Settings]]. Click it, then press a key. Escape leaves it unbound.
+All six are under Options → Controls → Key Binds → Chroma Studio. Key binds… in Chroma's settings opens that screen.
 
 Escape closes a dialog or panel before the window. During screen picking or world capture it cancels that action.
 

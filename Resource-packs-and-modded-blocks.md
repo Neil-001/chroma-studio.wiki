@@ -24,7 +24,7 @@ F3+T reloads Minecraft's resources and rebuilds Chroma's index when Rebuild on r
 
 ## Recipe viewers
 
-Hover a Match result and press R to look up its recipe. Recipe key in Integrations can change that key.
+Hover a Match result and press R to look up its recipe. Look up a block's recipe, under Chroma Studio in the game's key binds, can change that key.
 
 JEI and REI are optional. Use their releases and dependencies for Minecraft 26.3. Chroma tries ready JEI first, then REI. EMI has a lookup path too, but the 1.0.0 integration hasn't been tested with an EMI release for 26.3.
 

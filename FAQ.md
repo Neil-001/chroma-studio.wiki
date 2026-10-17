@@ -38,4 +38,4 @@ Their colour is a guess from a particle texture. Turn Chests and banners on unde
 
 ## Why doesn't R open a recipe?
 
-Install a recipe viewer for Minecraft 26.3, hover a Match result, and check Recipe key in Settings. JEI and REI have tested integrations.
+Install a recipe viewer for Minecraft 26.3, hover a Match result, and check Look up a block's recipe in the game's key binds. JEI and REI have tested integrations.

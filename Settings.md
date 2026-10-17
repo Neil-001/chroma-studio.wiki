@@ -113,7 +113,7 @@ These lines appear on indexed block items in inventory tooltips. They use the cu
 
 | Setting | Default | What it does |
 |---|---|---|
-| Recipe key | R | Click and press a key to bind recipe lookup. Escape unbinds it. |
+| Chroma Studio keys | | Key binds… opens the game's key binds at Chroma Studio, where Look up a block's recipe and the mod's other keys are set. |
 | Litematica placement | Where you look | Where you look or Where you stand. Looking falls back to your position when no block is in reach. |
 
 ## The file
