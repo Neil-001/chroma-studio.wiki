@@ -21,7 +21,7 @@ Drag an empty part of the title bar to move the window. Drag an edge or corner t
 
 The square button in the title bar switches fullscreen on and off. Fullscreen uses Minecraft's blurred background on the Default window colour, and the window colour on the others. Windowed, the world stays visible around the window. The game keeps running in both modes.
 
-The pin button closes the screen and keeps drawing the current tab while you play. A pinned tab takes no input. Press C to bring it back. [[Settings]] lets you change its opacity.
+The pin button closes the screen and keeps drawing the current tab while you play. A pinned tab takes no input. Press C to bring it back. [[Settings]] lets you change its opacity, and which of the pin and fullscreen buttons sits next to close.
 
 Escape closes an open dialog or panel first. Press it again to close the window. The close button in the title bar closes the window directly.
 

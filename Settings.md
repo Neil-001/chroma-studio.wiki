@@ -17,6 +17,7 @@ Key binds… opens Minecraft's key binding screen at Chroma Studio. [[Keys and c
 | Remember the window | On | Restores position, size and mode. |
 | Start tab | Match | First tab opened in a session. Later openings use the last tab. |
 | Pinned window opacity | 0.8 | Opacity from 0.2 to 1. |
+| Pin and fullscreen buttons | Default | Default puts the fullscreen button next to close. Flipped puts the pin button there instead. |
 | Window colour | Default | Default, Warm, Vanilla, Dark or Custom. Colours the window, a pinned tab and this screen. |
 | Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. Greyed unless Window colour is Custom. |
 
