@@ -20,6 +20,7 @@ Key binds… opens Minecraft's key binding screen at Chroma Studio. [[Keys and c
 | Pin and fullscreen buttons | Default | Default puts the fullscreen button next to close. Flipped puts the pin button there instead. |
 | Window colour | Default | Default, Warm, Vanilla, Dark or Custom. Colours the window, a pinned tab and this screen. |
 | Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. Greyed unless Window colour is Custom. |
+| Colour sliders | OKLCH | OKLCH, RGB or HSL. The space of the sliders on Match. The RGB or HSL field shows OKLCH instead. Matching doesn't change. |
 
 The window also saves its position, width, height and fullscreen mode without separate rows. Their defaults are centred, 400 by 220 GUI pixels and windowed. Reset and Undo for Keys and window cover those too.
 

@@ -6,7 +6,9 @@ Match lists the blocks whose textures come closest to a colour or another block'
 
 Use the colour square for saturation and brightness, and the hue bar to change hue. The OKLCH sliders change lightness, chroma and hue. Their coloured parts show what your screen can display. Grey parts are outside the sRGB colour range. The picker lowers chroma when a colour needs to fit that range.
 
-Type a hex code, RGB values from 0 to 255, or HSL values. HSL uses hue from 0 to 360 and saturation and lightness from 0 to 100. Click a recent colour to use it again.
+The Colour sliders setting swaps them for red, green and blue sliders or for HSL hue, saturation and lightness. Matching works the same either way.
+
+Type a hex code, RGB values from 0 to 255, or HSL values. HSL uses hue from 0 to 360 and saturation and lightness from 0 to 100. With RGB or HSL sliders, that field takes OKLCH instead: lightness from 0 to 1, chroma from 0 to 0.4 and hue from 0 to 360, such as `0.60,.078,190`. Click a recent colour to use it again.
 
 Click the item slot to match the block in your hand. Scroll over the slot to step through your hotbar. It takes a click on the held block, rather than a dragged item.
 
