@@ -6,7 +6,7 @@ Press C in a world to open the window. Match finds blocks for a colour or a bloc
 
 ![Match lists the closest blocks to a teal colour.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/01-match.jpg)
 
-These pages describe Chroma Studio 1.0.0. A server doesn't need the mod. Chroma Studio never places or changes world blocks itself. Getting items needs creative mode or operator rights. Matching and exporting do not.
+These pages describe Chroma Studio 1.1.0. A server doesn't need the mod. Chroma Studio never places or changes world blocks itself. Getting items needs creative mode or operator rights. Matching and exporting do not.
 
 - [[Getting started]]
 - [[Match]]
