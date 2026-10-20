@@ -18,7 +18,7 @@ A shulker box needs a free slot too. One that has none is dropped at your feet w
 
 The reply says how many blocks went into the hotbar, into slots and into boxes, and how many blocks or boxes were dropped.
 
-In creative, the mod uses inventory packets, and drops with the packet the creative inventory uses. The game accepts about 70 such drops at once. Any beyond that are left out, and the reply says how many. On 1.21.1 the mod sends them one a second instead, so none are left out, and the last ones land a few seconds after the reply.
+In creative, the mod uses inventory packets, and drops with the packet the creative inventory uses. The game accepts about 70 such drops at once. Any beyond that are left out, and the reply says how many. On 1.21.1 the mod can't tell how many the server will take, so it sends them one every two seconds instead, which the server keeps up with even at half speed; the last ones land a while after the reply. Undo forgets any still waiting. A server running far behind, or your own drops from the creative inventory in between, can still cost a stack.
 
 For operators in survival, it sends `/item replace` commands as the player, and `/give` for what has no slot. `/give` adds a block to a stack of the same block if one has room, and drops it otherwise. The success replies stay out of chat. Errors still show.
 
