@@ -8,7 +8,7 @@ Technical blocks adds blocks outside those ordinary tabs. Creative-only blocks i
 
 Most results use one row per block, choosing its closest retained state. List states separately changes that. States that use the same face textures share an entry. States per block starts at eight and allows 1 to 8, so the index doesn't cover every possible state variation.
 
-Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models in 26.3 and match normally. Gradient excludes blocks whose model draws nothing and all blocks covered by Chests and banners, including bells.
+Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models and match normally. Gradient excludes blocks whose model draws nothing and all blocks covered by Chests and banners, including bells.
 
 Custom tint code or unusual models can produce approximate colours. If a texture can't be read, the index can fall back to the block's map colour. Material sets use block-id naming rules, so a custom family can be incomplete.
 
@@ -26,6 +26,6 @@ F3+T reloads Minecraft's resources and rebuilds Chroma's index when Rebuild on r
 
 Hover a Match result and press R to look up its recipe. Look up a block's recipe, under Chroma Studio in the game's key binds, can change that key.
 
-JEI and REI are optional. Use their releases and dependencies for Minecraft 26.3. Chroma tries ready JEI first, then REI. EMI has a lookup path too, but the 1.0.0 integration hasn't been tested with an EMI release for 26.3.
+JEI and REI are optional. Use their releases and dependencies for your Minecraft line. Their integrations are the same on every line. Chroma tries ready JEI first, then REI. EMI lookup is untested on every supported line.
 
 Without a viewer, Match tells you to install one. The rest of the mod works without it.

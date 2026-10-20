@@ -2,16 +2,18 @@ Install Chroma Studio on your client, then press C in a world to open it.
 
 ## Install
 
-Use Minecraft Java 26.3 and the jar for your loader. Put it in the instance's `mods` folder. Minecraft 26.3 uses Java 25.
+Download Chroma Studio 1.1.0 from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge. Choose the file for your Minecraft line and loader, such as `1.1.0+mc1.21.1-fabric`, and put the jar in the instance's `mods` folder. Every line has the same 1.1.0 features.
 
-| Loader | What you need |
-|---|---|
-| Fabric | Fabric Loader 0.18.4 or newer, and Fabric API 0.160.6 for 26.3 or newer |
-| NeoForge | NeoForge 26.3.0.0-beta or newer. Chroma Studio has no other required mod on NeoForge. |
+| Minecraft Java | Java | Fabric API minimum | NeoForge minimum |
+|---|---|---|---|
+| 26.3 | 25 | 0.160.6 | 26.3.0.0-beta |
+| 26.2 | 25 | 0.152.2 | 26.2.0.57 |
+| 1.21.11 | 21 | 0.139.5 | 21.11.42 |
+| 1.21 and 1.21.1 | 21 | 0.100.1 | 21.1.1, for Minecraft 1.21.1 only |
 
-Use versions of every dependency made for Minecraft 26.3. You don't need to install Chroma Studio on the server.
+Fabric needs Fabric Loader 0.18.4 or newer and Fabric API. NeoForge needs no other required mod. Use versions of every dependency made for your Minecraft line, at or above the minimums in the table. You don't need to install Chroma Studio on the server.
 
-Mod Menu is optional on Fabric. It adds a way to open the settings from the mod list. Litematica and its dependencies are optional for [[schematic placements|Export and Litematica]]. Forgematica provides that integration on NeoForge. Recipe viewers are optional for [[recipe lookup|Resource packs and modded blocks]].
+Mod Menu is optional on Fabric. Use its release for your Minecraft line. It adds a way to open the settings from the mod list. Litematica and its dependencies are optional for [[schematic placements|Export and Litematica]]. Forgematica provides that integration on NeoForge. Recipe viewers are optional for [[recipe lookup|Resource packs and modded blocks]].
 
 ## The window
 

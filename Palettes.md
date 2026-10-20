@@ -51,6 +51,8 @@ Image opens a file picker through Browse… or takes a file path in its File fie
 
 It groups the image's main colours and matches them to blocks. Colours starts at six and allows 2 to 32. Pixels less than half opaque are ignored. The new palette takes the image's file name.
 
+On Linux, the system dialogs for image and palette imports on 26.2, 1.21.11 and 1.21.1 need a dialog program such as zenity or kdialog. The path fields work on every version.
+
 ## Analyse
 
 ![Analyse's lightness strip and findings for the Medieval palette.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/06-analyse.jpg)

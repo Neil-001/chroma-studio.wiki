@@ -41,7 +41,9 @@ Export and place writes a `.litematic` and loads it into Litematica. It creates 
 
 This loads a schematic placement. It doesn't put blocks into the world. Use Litematica itself for any later building or pasting.
 
-Export and place stays greyed out without Litematica, for `.nbt`, or outside a world. Forgematica on NeoForge uses the same integration. Install that mod's own dependencies too. If loading fails, Chroma reports the error and keeps the exported file.
+Use Litematica with MaLiLib on Fabric, or Forgematica with MaFgLib on NeoForge. The integration is the same on every supported Minecraft line. Install releases made for your Minecraft line.
+
+Export and place stays greyed out without Litematica or Forgematica, for `.nbt`, or outside a world. If loading fails, Chroma reports the error and keeps the exported file.
 
 You can also load a file through Litematica's own menus.
 

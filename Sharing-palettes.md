@@ -28,11 +28,13 @@ chroma1:example:stone%2Fpolished*2/Modded stone
 
 The last example represents `example:stone/polished`. It needs a mod that supplies that block. Import keeps unknown ids so the palette can travel between instances.
 
+The chain block is `minecraft:chain` on 1.21.1 and `minecraft:iron_chain` on the newer supported versions, so share strings use `chain` or `iron_chain` accordingly. The Industrial preset already uses the right id for each version.
+
 ## JSON files
 
 Your palettes save automatically in `<game>/config/chromastudio/palettes/`, one JSON file each. Names are based on the palette name, with a numbered suffix when needed. Copy a file to share all its entries, weights, tags and notes. Back up the whole folder to keep your palettes.
 
-Import takes a JSON file's path, or Browse… opens the system file dialog. Paste a share string into the field, rather than the contents of a JSON file. There is no separate JSON export button. Use the palette's saved file.
+Import takes a JSON file's path, or Browse… opens the system file dialog. On Linux, see [[Palettes]] if the dialog doesn't open. Paste a share string into the field, rather than the contents of a JSON file. There is no separate JSON export button. Use the palette's saved file.
 
 A file looks like this:
 

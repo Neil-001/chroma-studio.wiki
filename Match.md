@@ -32,6 +32,8 @@ Dye… opens a list of dyeable items in the target colour. Click one to get it. 
 
 The kind control starts on All kinds. It offers Block, Slab, Stairs, Wall, Fence, Fence gate, Pane, Trapdoor, Door, Shelf, Carpet, Glass, Leaves, Plant, Fluid, Light and Other.
 
+On 1.21.1, Shelf has no matches because that version has no shelves. It has no pale moss carpet either; on the other supported versions, pale moss carpet counts as Carpet.
+
 Cube lists full cubes. Solid lists blocks you can't walk through. Opaque lists blocks you can't see through. These start off unless you change their defaults in Settings.
 
 More… opens the remaining filters. Its button lights up while one of them narrows the results.

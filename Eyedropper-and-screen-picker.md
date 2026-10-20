@@ -24,4 +24,4 @@ The picker averages a 3 by 3 square of physical screen pixels. It reads the last
 
 Dye… in Match gives a new item in the current colour. It offers leather helmet, chestplate, leggings, boots, leather horse armour and wolf armour. Modded items can join through the `minecraft:dyeable` item tag.
 
-It needs creative mode or operator rights. It gives a new dyed item. It doesn't recolour the armour you already wear. Minecraft 26.3 doesn't supply that tag itself, and the client can't discover extra dyeable items from server crafting recipes.
+It needs creative mode or operator rights. It gives a new dyed item. It doesn't recolour the armour you already wear. Minecraft doesn't supply that tag itself, and the client can't discover extra dyeable items from server crafting recipes.
