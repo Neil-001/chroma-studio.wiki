@@ -10,7 +10,7 @@ Drag a stop left or right to move it. A marker shows where it will land, and the
 
 Right-click a stop or press its remove button to remove it. A gradient needs at least two stops and accepts up to eight. Swap ends reverses the stops.
 
-The initial stops are `#1F2A44` and `#E9D8A6`. Stops and the tab's choices last for the current game session.
+The initial stops are `#1F2A44` and `#E9D8A6`. Stops and the tab's choices last for the current game session. To keep a gradient longer, [save it](#save-and-load).
 
 ## Choices
 
@@ -56,6 +56,14 @@ Click a step to open a slim list under the strip. It holds up to twenty blocks t
 Click a block in the list to keep it on that step. The other steps are chosen again around it, so no block appears twice, and the badge shows the new mean. An amber corner on the icon marks a step you chose. Its turn-back button puts the gradient's own block back, and so do a right-click on the step and the first line of its list.
 
 Your choice stays while you swap other steps, and when you close and reopen the window. It clears when you change the stops, the steps, the easing, the hue arc, Spread or a filter, when a matching setting changes, and when the block index is rebuilt.
+
+## Save and load
+
+Saved… opens your saved gradients. Since Chroma Studio 1.2.0, type a name and press Save gradient to keep the gradient as it is now: its stops, its choices, the Kind filter, and the block on every step, with the ones you swapped in. Saving under a name already used asks before it replaces the gradient. Save gradient is greyed out while the blocks are still being chosen.
+
+Click a saved gradient to load it. It comes back with the very blocks it was saved with, even if your filters or settings have changed since. Your swaps keep their amber corner. Change anything afterwards and the steps are chosen again, keeping your swaps where they still pass the filters. A block that is no longer in the game makes the gradient choose its blocks again on load.
+
+Right-click a saved gradient, or press the cross that shows when you point at it, to delete it. Saved gradients are kept in `config/chromastudio/gradients.json`. Other mods can read them through Chroma Studio's API.
 
 ## Use it
 
