@@ -26,7 +26,7 @@ Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the
 
 Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it in Axiom. A brush shows its stroke while you hold the button, and sends it to Axiom when you let go. A tool with Apply shows the result in the world first, outlined, and changes nothing until you press Apply.
 
-A stroke or Apply changes everything you saw, or nothing. Nothing changes if anything moved in the meantime: you changed world or dimension, the block index was rebuilt, you left the editor or the tool, the tool masks now keep some blocks out or stopped answering, or a block that would change has changed. The panel then says "Nothing changed:" and why. Try again. Leaving the editor or switching tool partway simply clears what was pending.
+A stroke or Apply changes exactly what you saw, or nothing. When you let go of a stroke or press Apply, the tool works its change out again from the world and the tool masks as they are then, and sends it only if it comes out the same. Otherwise nothing changes, and the panel says "Nothing changed:" and why: some blocks or the tool masks changed meanwhile, the masks failed, you changed world or dimension, the block index was rebuilt, or you left the editor or the tool partway. After a refused Apply the preview goes away: use the tool again for a fresh one. Leaving the editor or switching tool simply clears what was pending.
 
 Undo any change with Axiom's own undo, under Edit or with its key. One undo takes back one stroke or one Apply. Chroma Studio's own Undo buttons don't touch world blocks.
 
@@ -135,7 +135,7 @@ Right-click a block to make its face the Match target, as the X key does. It cop
 
 The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, they change only blocks inside it. Their panels say "Follows Axiom's tool masks", and the gradient tool and Whole build also say how many blocks a mask keeps out. Axiom applies the masks you set under Tool Masks only while that window is open, docked or minimised. Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again.
 
-The masks fail safe, and the tools never ignore them. If Chroma Studio can't read them, they stop answering, or a mask script fails, even partway through a stroke, the tools change nothing and the panel says why.
+The masks fail safe, and the tools never ignore them. If Chroma Studio can't read them, or they fail while checking a stroke or Apply, the tools change nothing and the panel says why. While a mask's script has an error, the panel shows Axiom's error and the tools change nothing. Fix the script, or close the error under Tool Masks.
 
 ## Chroma Studio's window in the editor
 
