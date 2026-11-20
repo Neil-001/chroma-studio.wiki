@@ -6,7 +6,7 @@ Chroma still places nothing by itself. Its tools in Axiom's editor change blocks
 
 ## Install
 
-Put Chroma Studio and Axiom in the same Fabric instance's `mods` folder, with Fabric API. Chroma Studio 1.3.0 was made with Axiom 6.1.5 for Minecraft 26.3. Axiom has no NeoForge release, so on NeoForge the Axiom controls stay greyed out.
+Put Chroma Studio and Axiom in the same Fabric instance's `mods` folder, with Fabric API. Chroma Studio 1.3.0 was made with Axiom 6.1.5 for Minecraft 26.3. Axiom has no NeoForge release, so on NeoForge the Axiom controls stay greyed out with "Needs the Axiom mod, which is made for Fabric only."
 
 Without Axiom, the Axiom controls are greyed out with "Needs the Axiom mod, which isn't installed."
 
@@ -14,7 +14,7 @@ To use Axiom's editor on a server, the server needs what Axiom itself needs. Chr
 
 ## Chroma's tools in Axiom's editor
 
-Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the end of the list, each with its own icon: a scribble with a pencil for the palette brush, two twisted strands for the gradient, arrows up and down for the shade brush, a hand for the build sampler and a pipette for the eyedropper. Hover one to read its name. With an Axiom version whose tool list Chroma Studio doesn't know, they all show Axiom's pencil instead. Its options show under Tool Options.
+Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the end of the list, the ones that change blocks first, each with its own icon: a scribble with a pencil for the palette brush, two twisted strands for the gradient, a framed picture for the shade brush, a hand for the build sampler and a marker pen for the eyedropper. Hover one to read its name. With an Axiom version whose tool list Chroma Studio doesn't know, they all show Axiom's pencil instead. Its options show under Tool Options.
 
 | Tool | What it does | Changes blocks |
 |---|---|---|
@@ -26,7 +26,7 @@ Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the
 
 Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it in Axiom. A brush shows its stroke while you hold the button, and sends it to Axiom when you let go. A tool with Apply shows the result in the world first, outlined, and changes nothing until you press Apply.
 
-A stroke or Apply changes exactly what you saw, or nothing. When you let go of a stroke or press Apply, the tool works its change out again from the world and the tool masks as they are then, and sends it only if it comes out the same. Otherwise nothing changes, and the panel says "Nothing changed:" and why: some blocks or the tool masks changed meanwhile, the masks failed, you changed world or dimension, or the block index was rebuilt. After a refused Apply the preview goes away: use the tool again for a fresh one. Leaving the editor or picking another Axiom tool partway through a stroke drops it, and nothing changes. Picking another tool also puts a preview away. The preview comes back when you return to the Chroma tool, unless Axiom's option to clear a tool when swapping clears it. If another tool's preview, such as Axiom's Text tool's, is showing in the world, a Chroma preview can't show. The panel says so: go back to that tool and finish or cancel it, then use the Chroma tool again.
+A stroke or Apply changes exactly what you saw, or nothing. When you let go of a stroke or press Apply, the tool works its change out again from the world and the tool masks as they are then, and sends it only if it comes out the same. Otherwise nothing changes, and the panel says "Nothing changed:" and why: some blocks or the tool masks changed meanwhile, the masks failed, you changed world or dimension, or the block index was rebuilt. After a refused Apply the preview goes away: use the tool again for a fresh one. Leaving the editor or picking another Axiom tool partway through a stroke drops it: nothing changes, and the panel says you left the editor or the tool partway. Picking another tool also puts a preview away. The preview comes back when you return to the Chroma tool, unless Axiom's option to clear a tool when swapping clears it. If another tool's preview, such as Axiom's Text tool's, is showing in the world, a Chroma preview can't show. The panel says so: go back to that tool and finish or cancel it, then use the Chroma tool again.
 
 Undo any change with Axiom's own undo, under Edit or with its key. One undo takes back one stroke or one Apply. Chroma Studio's own Undo buttons don't touch world blocks.
 
@@ -70,7 +70,7 @@ The brush remembers its palette, mode, From, Match, radius and Whole build betwe
 
 ![The gradient tool's preview of the Sunset gradient across a sixty-block wall, at the default blend of 75%, before Apply.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-wall.png)
 
-Choose a gradient in the list. It has the one on Chroma Studio's [[Gradient]] tab now, as "On the Gradient tab now", and each one you saved there. With none, the panel says how to make one and has a button that opens Chroma Studio. The gradient's steps show as swatches. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+Choose a gradient in the list. It has the one on Chroma Studio's [[Gradient]] tab now, as "On the Gradient tab now", and each one you saved there. The Gradient tab's gradient shows once you've opened that tab this session. Until then the panel says so, with a button that opens it: close the window to come back. The gradient's steps show as swatches. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
 Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. When the ends are nearly in line, within about 20° of east–west, north–south or up–down, the gradient is straightened to run that way, so its bands lie square to a build that does too, and the panel says so. Ends further apart in another direction keep the slant, and blocks past either end stay as they are. The result shows in the world, with the blocks it covers outlined. The panel gives the length, the blocks to a step, and how many blocks change. Right-click another block to move the nearer end there.
 
