@@ -135,7 +135,7 @@ Right-click a block to make its face the Match target, as the X key does. It cop
 
 The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, they change only blocks inside it. Their panels say "Follows Axiom's tool masks", and the gradient tool and Whole build also say how many blocks a mask keeps out. Axiom applies the masks you set under Tool Masks only while that window is open, docked or minimised. Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again.
 
-The masks fail safe. If Chroma Studio can't read them, or they stop answering, or a mask script fails, the tools change nothing and the panel says why. Only on an Axiom where Chroma Studio finds no tool masks at all do they change every block they reach, and the panel says that first.
+The masks fail safe, and the tools never ignore them. If Chroma Studio can't read them, they stop answering, or a mask script fails, even partway through a stroke, the tools change nothing and the panel says why.
 
 ## Chroma Studio's window in the editor
 
@@ -205,6 +205,6 @@ Hover a greyed-out control for its reason.
 ## Limits
 
 - The Axiom features are on Minecraft 26.3 with Fabric only, as Axiom has no NeoForge release. The other Minecraft lines don't have them.
-- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor, tool masks and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, the Axiom features are off for the session, greyed out with the reason, and a message says so once.
+- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor, tool masks and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, every Axiom feature is off for the session, greyed out with the reason, and a message says so once.
 - None of it has been tested on a multiplayer server yet. There, Axiom's own permissions apply. On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
 - Shade steps between concrete and terracotta can swap one for the other, as few blocks share their hues.
