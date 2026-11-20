@@ -38,7 +38,7 @@ Choose a palette in the list. Its blocks show as swatches below it. Hover one fo
 
 **Scatter** paints the palette's blocks at random inside the brush, each as often as its weight says. It places whole blocks that stay put. Stairs, slabs, walls, fences, fence gates, trapdoors and doors go in as their material's full block. Blocks with no full block, such as lanterns, carpets and flowers, are left out, and so are blocks that fall or hold items. The panel lists what it left out. Leaves go in as persistent leaves, so they don't decay. Scatter replaces whatever the brush touches, air included, unless a [tool mask](#tool-masks) limits it.
 
-**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs and keep their facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. When no palette material comes in that shape, the block is left alone. See-through blocks such as glass become one of the palette's see-through blocks, or stay as they are, so windows stay windows. A solid block becomes see-through only when the palette has nothing solid at all. Air, liquids and blocks that hold items, such as chests, are never changed.
+**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs and keep their facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. When no palette material comes in that shape, the block is left alone. A door always changes as a whole: where the brush reaches one half, the other half changes too, so a door never ends up in two materials. If a tool mask or the edge of the build keeps one half out, neither half changes. See-through blocks such as glass become one of the palette's see-through blocks, or stay as they are, so windows stay windows. A solid block becomes see-through only when the palette has nothing solid at all. Air, liquids and blocks that hold items, such as chests, are never changed.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -163,7 +163,7 @@ For a palette:
 |---|---|---|
 | Script | Recolour or Scatter | Recolour works as the palette brush's Recolour. Scatter paints the palette's blocks at random by weight. |
 | From | Any block but the ground, or a palette | Recolour only. Which blocks change. |
-| Match | Keep shading or Closest colour | Recolour only. As in the palette brush. |
+| Match | Keep shading or Closest colour | Recolour only. As in the palette brush, though a script can't see Axiom's tool masks, so it changes both halves of a door even when a mask cuts it in two. |
 
 For a gradient, Along chooses the axis, x, y or z, starting on y. The gradient starts where you stand when you copy it, two blocks to a step. In the Script Brush, Bottom and Top move its ends on y, and Length sets its length on x or z, running the other way when negative. Blend, from 0 to 2 and starting at 0.5, mixes neighbouring steps at their edges. Paint air, off by default, lets the gradient or a scatter fill air too. Beyond its ends, the gradient script keeps painting its first or last step. Bottom and Top go from -64 to 319.
 
