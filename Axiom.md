@@ -149,7 +149,7 @@ In the editor, the X key reads the block under the mouse, since the editor hides
 
 ## Axiom's active block in Match
 
-The Axiom button at the end of Match's hex row makes Axiom's active block, the one its tools paint with, the Match target. Axiom says which block is active only while its editor is open, so the button takes the last active block seen there, and its tooltip names it. Until you have opened the editor this session, it is greyed out with the reason. `/chroma axiom block` does the same and opens Match.
+The Axiom button at the end of Match's hex row makes Axiom's active block, the one its tools paint with, the Match target. Axiom says which block is active only while its editor is open, so the button takes the last active block seen there, and its tooltip names it. Until you have opened the editor this session, it is greyed out with the reason, unless this version of Axiom doesn't say whether its editor is open, as described above. `/chroma axiom block` does the same and opens Match.
 
 ## Script Brush scripts
 
@@ -189,7 +189,7 @@ Axiom has more hotbars than the game's one. A hotbar fill can put a palette or g
 | Control | Greyed out when |
 |---|---|
 | Every Axiom control | Axiom isn't installed. `/chroma axiom` answers the same. |
-| Match's Axiom button | You haven't opened Axiom's editor yet this session |
+| Match's Axiom button | You haven't opened Axiom's editor yet this session, on an Axiom that says when it's open |
 | Axiom hotbars in Settings | This version of Axiom's hotbars is one Chroma Studio doesn't know |
 | Axiom hotbars in the fill dialog | The same, or not in creative mode, Axiom is off on this server, or the server doesn't allow Axiom's hotbars |
 | Shulker boxes in the fill dialog | Axiom hotbars take the blocks past the ninth |
