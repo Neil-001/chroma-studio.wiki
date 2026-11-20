@@ -167,7 +167,7 @@ For a gradient, Along chooses the axis, x, y or z, starting on y. The gradient s
 
 The dialog says what the script does, how many kinds of block it leaves as they are because the palette already has them, its size, and its length as servers count it.
 
-- **Servers.** A server refuses a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Most recolour and scatter scripts are longer, and so is a gradient script of more than three or four steps, as each names the blocks it leaves alone. A From palette captured from your build makes one much shorter. For a recolour, the palette brush does the same without that limit.
+- **Servers.** A server refuses a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Most recolour scripts are longer, and so is every scatter and gradient script, as each names the blocks it leaves alone. A From palette captured from your build makes one much shorter. For a recolour, the palette brush does the same without that limit.
 - **Clipboard.** A script over 40 KB is too long to copy safely, so Copy is greyed out. Choose a From palette or a smaller palette.
 
 `/chroma axiom recolour <palette>`, `remap "<from palette>" <to palette>`, `scatter <palette>` and `gradient <x|y|z> <saved gradient>` copy the same scripts. Recolour and remap use Keep shading. See [[Keys and commands]].
