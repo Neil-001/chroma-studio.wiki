@@ -28,7 +28,7 @@ Since Chroma Studio 1.3.0, on 26.3 with Fabric and [[Axiom]], a fill can put the
 
 The first nine blocks go into the hotbar you hold. The rest go nine to each into the Axiom hotbars after it, in order. Before you press Fill, the dialog names those hotbars and says how many of their slots now hold something it will replace. The reply says which blocks went into which hotbar. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll.
 
-It needs creative mode, and Axiom must be on in this world. On a server, the server must allow Axiom's hotbars. With a version of Axiom whose hotbars Chroma Studio doesn't know, the setting is greyed out and the blocks past the ninth go by the Shulker boxes choice. If Axiom doesn't take a change, Chroma puts back what it wrote and says so. If it can't put everything back, it says so, and Fill waits until an Undo has put the rest back. The log says why.
+It needs creative mode, and Axiom must be on in this world. On a server, the server must allow Axiom's hotbars. With a version of Axiom whose hotbars Chroma Studio doesn't know, the setting is greyed out and the blocks past the ninth go by the Shulker boxes choice. Before writing, the fill checks that every slot it will write takes a change. If one doesn't, nothing is filled. If Axiom's hotbars stop taking changes partway, Chroma puts back what it wrote. When it can't, the message names each slot still changed and what it held, and Fill waits until Undo has put them back. Press Undo again if Axiom's hotbars still aren't taking changes. The log says why.
 
 Undo puts back what the fill replaced in Axiom's hotbars, even after you have switched to another one. When it can't reach them, as outside creative mode, it is greyed out with the reason.
 
