@@ -8,7 +8,7 @@ Chroma still places nothing by itself. Its tools in Axiom's editor change blocks
 
 Put Chroma Studio and Axiom in the same Fabric instance's `mods` folder, with Fabric API. Chroma Studio 1.3.0 was made with Axiom 6.1.5 for Minecraft 26.3. Axiom has no NeoForge release, so on NeoForge the Axiom controls stay greyed out.
 
-Without Axiom, nothing changes but the Axiom controls, which are greyed out with "Needs the Axiom mod, which isn't installed."
+Without Axiom, the Axiom controls are greyed out with "Needs the Axiom mod, which isn't installed."
 
 To use Axiom's editor on a server, the server needs what Axiom itself needs. Chroma Studio adds nothing on the server.
 
@@ -38,7 +38,7 @@ Choose a palette in the list. Its blocks show as swatches below it. Hover one fo
 
 **Scatter** paints the palette's blocks at random inside the brush, each as often as its weight says. It places whole blocks that stay put. Stairs, slabs, walls, fences, fence gates, trapdoors and doors go in as their material's full block. Blocks with no full block, such as lanterns, carpets and flowers, are left out, and so are blocks that fall or hold items. The panel lists what it left out. Leaves go in as persistent leaves, so they don't decay. Scatter replaces whatever the brush touches, air included, unless a [tool mask](#tool-masks) limits it.
 
-**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs and keep their facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. When no palette material comes in that shape, the block is left alone. Glass and other see-through blocks stay see-through unless the palette has nothing solid at all, so windows stay windows. Air, liquids and blocks that hold items, such as chests, are never changed.
+**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs and keep their facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. When no palette material comes in that shape, the block is left alone. See-through blocks such as glass become one of the palette's see-through blocks, or stay as they are, so windows stay windows. A solid block becomes see-through only when the palette has nothing solid at all. Air, liquids and blocks that hold items, such as chests, are never changed.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -119,7 +119,7 @@ The sampler turns a build into a weighted palette. It never changes a block.
 
 Choose **Brush** and hold the use button to sweep over the blocks you want, or **Whole build** and right-click a build to take every block joined to it. Each block counts once, however often you pass over it. Radius goes from 0 to 16, starting at 3. Whole build never spreads into the ground or plants. With Brush, Include the ground and plants also counts grass, dirt, sand, gravel and plants from the next stroke on. A build bigger than 100,000 blocks adds only the part nearest where you clicked.
 
-Stairs, slabs, walls, fences, fence gates, trapdoors and doors count as their material's full block. Air, liquids, and blocks that hold items or text, such as chests and signs, never count.
+Stairs, slabs, walls, fences, fence gates, trapdoors and doors count as their material's full block, when the game has one. Air, liquids, and blocks that hold items or text, such as chests and signs, never count.
 
 The panel lists the sample as it grows, most common first, with each block's count and share. Press **x** to leave a block out. More sampling won't bring it back until you put it back from the left-out list or press Clear. With more than 24 kinds the panel suggests leaving out the ones you don't want.
 
@@ -149,7 +149,7 @@ In the editor, the X key reads the block under the mouse, since the editor hides
 
 ## Axiom's active block in Match
 
-The Axiom button at the end of Match's hex row makes Axiom's active block, the one its tools paint with, the Match target. Axiom says which block is active only while its editor is open, so the button takes the last active block seen there, and its tooltip names it. Until you have opened the editor and chosen a block, it is greyed out with the reason. `/chroma axiom block` does the same and opens Match.
+The Axiom button at the end of Match's hex row makes Axiom's active block, the one its tools paint with, the Match target. Axiom says which block is active only while its editor is open, so the button takes the last active block seen there, and its tooltip names it. Until you have opened the editor this session, it is greyed out with the reason. `/chroma axiom block` does the same and opens Match.
 
 ## Script Brush scripts
 
@@ -189,7 +189,7 @@ Axiom has more hotbars than the game's one. A hotbar fill can put a palette or g
 | Control | Greyed out when |
 |---|---|
 | Every Axiom control | Axiom isn't installed. `/chroma axiom` answers the same. |
-| Match's Axiom button | You haven't opened Axiom's editor and chosen a block yet this session |
+| Match's Axiom button | You haven't opened Axiom's editor yet this session |
 | Axiom hotbars in Settings | This version of Axiom's hotbars is one Chroma Studio doesn't know |
 | Axiom hotbars in the fill dialog | The same, or not in creative mode, Axiom is off on this server, or the server doesn't allow Axiom's hotbars |
 | Shulker boxes in the fill dialog | Axiom hotbars take the blocks past the ninth |
