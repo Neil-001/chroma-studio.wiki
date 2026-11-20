@@ -14,7 +14,7 @@ To use Axiom's editor on a server, the server needs what Axiom itself needs. Chr
 
 ## Chroma's tools in Axiom's editor
 
-Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the end of the list. Hover one to read its name. Its options show under Tool Options.
+Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the end of the list, each with its own icon: a scribble with a pencil for the palette brush, two twisted strands for the gradient, arrows up and down for the shade brush, a hand for the build sampler and a pipette for the eyedropper. Hover one to read its name. With an Axiom version whose tool list Chroma Studio doesn't know, they all show Axiom's pencil instead. Its options show under Tool Options.
 
 | Tool | What it does | Changes blocks |
 |---|---|---|
@@ -26,9 +26,11 @@ Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the
 
 Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it in Axiom. A brush shows its stroke while you hold the button, and sends it to Axiom when you let go. A tool with Apply shows the result in the world first, outlined, and changes nothing until you press Apply.
 
+A stroke or Apply changes everything you saw, or nothing. Nothing changes if anything moved in the meantime: you changed world or dimension, the block index was rebuilt, you left the editor or the tool, the tool masks now keep some blocks out or stopped answering, or a block that would change has changed. The panel then says "Nothing changed:" and why. Try again.
+
 Undo any change with Axiom's own undo, under Edit or with its key. One undo takes back one stroke or one Apply. Chroma Studio's own Undo buttons don't touch world blocks.
 
-The tools need the block index. Until it's built, they say "Chroma Studio is still reading the blocks' colours."
+The tools need the block index. Until it's built, they say "Chroma Studio is still reading the blocks' colours. Its tools work once that's done."
 
 ### Palette brush
 
@@ -36,7 +38,7 @@ The tools need the block index. Until it's built, they say "Chroma Studio is sti
 
 Choose a palette in the list. Its blocks show as swatches below it. Hover one for its name and weight. Then choose a mode.
 
-**Scatter** paints the palette's blocks at random inside the brush, each as often as its weight says. It places whole blocks that stay put. Stairs, slabs, walls, fences, fence gates, trapdoors and doors go in as their material's full block. Blocks with no full block, such as lanterns, carpets and flowers, are left out, and so are blocks that fall or hold items. The panel lists what it left out. Leaves go in as persistent leaves, so they don't decay. Scatter replaces whatever the brush touches, air included, unless a [tool mask](#tool-masks) limits it.
+**Scatter** paints the palette's blocks at random inside the brush, each as often as its weight says. It places whole blocks that stay put. Stairs, slabs, walls, fences, fence gates, trapdoors and doors go in as their material's full block. Blocks with no full block, such as lanterns, carpets and flowers, are left out, and so are blocks that fall or hold items. The panel lists what it left out. Leaves go in as persistent leaves, so they don't decay. Scatter replaces whatever the brush touches, air included, unless a [tool mask](#tool-masks) limits it. Doors and tall plants it touches stay as they are.
 
 **Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs and keep their facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. When no palette material comes in that shape, the block is left alone. A door always changes as a whole: where the brush reaches one half, the other half changes too, so a door never ends up in two materials. If a tool mask or the edge of the build keeps one half out, neither half changes. See-through blocks such as glass become one of the palette's see-through blocks, or stay as they are, so windows stay windows. A solid block becomes see-through only when the palette has nothing solid at all. Air, liquids and blocks that hold items, such as chests, are never changed.
 
@@ -58,7 +60,7 @@ Match:
 - **Keep shading** sorts the build into shades from darkest to lightest and hands them out in order to the palette's blocks, so the build's light and dark parts stay light and dark.
 - **Closest colour** gives each block the palette block nearest in colour. With a small palette, much of a build can become one block.
 
-**Whole build.** Tick it, then right-click any block of the build. The build shows recoloured in the world, with the blocks that will change outlined. The panel says how many blocks will change and how many kinds of block the build will have. Press Apply, or Axiom's confirm key, to send it to Axiom. Cancel, or Axiom's delete key, clears it. Right-click another block to choose another build. Apply checks the preview against the world and the tool masks again first. If anything changed since the preview, or Axiom's tool masks stopped answering, nothing changes and the panel says why. Check the preview and apply again. A build bigger than 100,000 blocks shows only the 100,000 nearest where you clicked.
+**Whole build.** Tick it, then right-click any block of the build. The build shows recoloured in the world, with the blocks that will change outlined. The panel says how many blocks will change and how many kinds of block the build will have. Press Apply, or Axiom's confirm key, to send it to Axiom. Cancel, or Axiom's delete key, clears it. Right-click another block to choose another build. A build bigger than 100,000 blocks takes only the part nearest where you clicked.
 
 Leaving the editor hides the preview, and it comes back when you return. Choosing another tool clears it, as Axiom clears its own tools on a switch by default. So does changing world or dimension.
 
@@ -70,7 +72,7 @@ The brush remembers its palette, mode, From, Match, radius and Whole build betwe
 
 Choose a gradient in the list. It has the one on Chroma Studio's [[Gradient]] tab now, as "On the Gradient tab now", and each one you saved there. With none, the panel says how to make one and has a button that opens Chroma Studio. The gradient's steps show as swatches. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
-Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends, in any direction. The result shows in the world, with the blocks it covers outlined. The panel gives the length, the blocks to a step, and how many blocks change. Right-click another block to move the nearer end there.
+Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. When the ends are nearly in line, within about 20° of the build's length, height or depth, the gradient is straightened to run along it, so its bands lie square to the build, and the panel says so. Ends further apart in another direction keep the slant, and blocks past either end stay as they are. The result shows in the world, with the blocks it covers outlined. The panel gives the length, the blocks to a step, and how many blocks change. Right-click another block to move the nearer end there.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -78,15 +80,13 @@ Right-click the block where the gradient starts, then the block where it ends. E
 | Only blocks like the first | On | Changes only the material of the block you started on, with its stairs, slabs and walls, so other materials touching the build stay as they are. Start on the build, not the ground. Off, the gradient also follows the ground and other blocks joined to the build within the reach. |
 | Reach | 1 to 64, starting at 16 | How far from the line between the ends a block can be and still change. |
 
-Apply, or Axiom's confirm key, sends the change to Axiom. Swap ends runs the gradient the other way. Cancel, or Axiom's delete key, clears both ends. Apply is greyed out until there is something to change.
+Apply, or Axiom's confirm key, sends the change to Axiom. Swap ends runs the gradient the other way along the same line. Cancel, or Axiom's delete key, clears both ends. Apply is greyed out until there is something to change.
 
 The blend scatters the next step's blocks across the zone in a fixed pattern, so the same build, ends and settings always give the same blocks.
 
 Stairs, slabs, walls, fences, fence gates and trapdoors take their step's block in the same shape, keeping their facing and half. When the step's material has no such shape, as concrete has no stairs, the shape comes from the block of that shape closest in colour. A glass pane follows a glass step and otherwise keeps its glass. Doors and blocks that hold items are left alone, and the panel counts them. Air and liquids are never part of the build.
 
-Only the build joined to the first block changes, between the two ends and within the reach. A block that changes between the preview and Apply, such as one another player breaks, is left as it now is. A build bigger than 100,000 blocks shows only the 100,000 nearest the start.
-
-Click both ends in the same column for an upright gradient. Ends in different columns tilt the planes where the gradient starts and ends, and can leave a far corner out.
+Only the build joined to the first block changes, between the two ends and within the reach. A build bigger than 100,000 blocks takes only the part nearest the start.
 
 Leaving the editor hides the preview, and it comes back when you return. Choosing another tool clears the ends. The tool's choices last for the game session.
 
@@ -109,7 +109,7 @@ Each block the brush touches becomes its next shade a step darker or lighter: a 
 
 Point at a block to see in the panel what the brush makes of it, or why it stays as it is. Air, liquids, the ground, see-through blocks, blocks that hold items, doors and trapdoors are never changed, and neither is a block with no shade close enough that way.
 
-A block that changes while you hold the button is left out of the stroke. A stroke still held when you change world, or when the block index rebuilds, is dropped. The tool's choices last for the game session.
+The tool's choices last for the game session.
 
 ### Build sampler
 
@@ -133,17 +133,15 @@ Right-click a block to make its face the Match target, as the X key does. It cop
 
 ## Tool masks
 
-The palette brush keeps to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, it changes only blocks inside it. The panel says "Follows Axiom's tool masks". In Axiom 6.1.5, masks apply only while the Tool Masks window is open or minimised. Axiom doesn't tell the brush when a mask changes, so a Whole build preview isn't redrawn then, but Apply checks the masks again.
+The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, they change only blocks inside it. Their panels say "Follows Axiom's tool masks", and how many blocks a mask keeps out. Axiom applies masks only while its Tool Masks window is open, docked or minimised. Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again.
 
-If this version of Axiom doesn't offer its masks to the brush, the panel says so and the brush changes every block it reaches. If the masks stop answering, the brush changes nothing until the game restarts, and the log says why.
-
-The gradient tool and the shade brush don't follow tool masks.
+The masks fail safe. If Chroma Studio can't read them, or they stop answering, or a mask script fails, the tools change nothing and the panel says why. Only on an Axiom with no tool masks at all do they change every block they reach, and the panel says that first.
 
 ## Chroma Studio's window in the editor
 
 Axiom's editor leaves the game only its 3D view, too small for Chroma Studio's window. So when you open the window in the editor, the window leaves the editor first, as Axiom's own key does. Your selection, tool, views and camera stay as they were. When you close the window, the editor comes back, unless you changed something in between: left creative mode, opened another screen, or switched the editor back on yourself. A pinned window stays over the world, and the editor comes back when you put it away.
 
-If the editor doesn't come back, press Axiom's editor key. If this version of Axiom doesn't say whether its editor is open, the window opens inside the editor's 3D view, X reads the crosshair, and the Axiom button in Match takes whatever Axiom answers, which is stone outside the editor.
+If the editor doesn't come back, press Axiom's editor key. If this version of Axiom doesn't say whether its editor is open, a message says so once. The window then opens inside the editor's 3D view, so close the editor first. X reads the crosshair, the Axiom button in Match takes whatever Axiom answers, which is stone outside the editor, and the tools change nothing.
 
 In the editor, the X key reads the block under the mouse, since the editor hides the crosshair. See [[Eyedropper and screen picker]].
 
@@ -207,6 +205,6 @@ Hover a greyed-out control for its reason.
 ## Limits
 
 - The Axiom features are on Minecraft 26.3 with Fabric only, as Axiom has no NeoForge release. The other Minecraft lines don't have them.
-- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface, the hotbars, leaving and returning to the editor, and tool masks, each turns itself off with a reason if that part has changed.
+- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor, tool masks and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, every Axiom feature is off for the session, greyed out with the reason, and a message says so once.
 - None of it has been tested on a multiplayer server yet. There, Axiom's own permissions apply. On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
 - Shade steps between concrete and terracotta can swap one for the other, as few blocks share their hues.
