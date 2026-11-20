@@ -34,7 +34,7 @@ The tools need the block index. Until it's built, they say "Chroma Studio is sti
 
 ### Palette brush
 
-![The palette brush's preview of a whole stone house recoloured into Desert, with the build's blocks from darkest to lightest, the count of blocks that change, and Apply and Cancel.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build.png)
+![The palette brush's preview of a whole stone house recoloured into Desert, with the count of blocks that change, and Apply and Cancel.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build.png)
 
 Choose a palette in the list. Its blocks show as swatches below it. Hover one for its name and weight. Then choose a mode.
 
