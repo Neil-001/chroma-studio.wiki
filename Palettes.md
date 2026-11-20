@@ -77,6 +77,6 @@ Export opens the export dialog with this layout and arrangement. Keep its dimens
 
 ## The other toolbar actions
 
-Export opens [[Export and Litematica]]. WorldEdit opens the [[WorldEdit]] command builder. Hotbar opens [[Hotbar fill]] with Fill and Undo.
+Export opens [[Export and Litematica]]. WorldEdit opens the [[WorldEdit]] command builder. Hotbar opens [[Hotbar fill]] with Fill and Undo. Since 1.3.0, on 26.3 with Fabric, Axiom builds a script for Axiom's Script Brush from the palette. See [[Axiom]]. The script can't see Axiom's tool masks. When a mask cuts a door in two and a stroke reaches one half, a recolour script still changes both halves, where the palette brush and Whole build change neither.
 
 At narrow window sizes, the toolbar uses icons. Hover one to see its action. Controls that can't apply stay visible with a tooltip explaining why.
