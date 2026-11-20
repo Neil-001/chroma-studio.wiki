@@ -1,6 +1,6 @@
 Since Chroma Studio 1.3.0, on Minecraft 26.3 with Fabric, Chroma works with [Axiom](https://modrinth.com/mod/axiom), the building editor. It adds five tools to Axiom's editor, copies palettes and gradients as Script Brush scripts, and can fill Axiom's hotbars.
 
-![A stone house recoloured into the Desert palette by the palette brush, keeping its shading.](images/axiom/palette-brush-house-desert.png)
+![A stone house recoloured into the Desert palette by the palette brush, keeping its shading.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-house-desert.png)
 
 Chroma still places nothing by itself. Its tools in Axiom's editor change blocks only when you use them, and only through Axiom. Each stroke or Apply is one step in Axiom's history, Axiom's undo takes it back, and Axiom's permissions and server checks decide whether it's allowed. Everything else in Chroma Studio works as before.
 
@@ -32,7 +32,7 @@ The tools need the block index. Until it's built, they say "Chroma Studio is sti
 
 ### Palette brush
 
-![The palette brush's preview of a whole house recoloured into Desert, with Apply and Cancel.](images/axiom/palette-brush-whole-build.png)
+![The palette brush's preview of a whole house recoloured into Desert, with Apply and Cancel.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build.png)
 
 Choose a palette in the list. Its blocks show as swatches below it. Hover one for its name and weight. Then choose a mode.
 
@@ -66,7 +66,7 @@ The brush remembers its palette, mode, From, Match, radius and Whole build betwe
 
 ### Gradient tool
 
-![A sixty-block wall laid with the Sunset gradient at the default blend of 75%.](images/axiom/gradient-tool-wall.png)
+![A sixty-block wall laid with the Sunset gradient at the default blend of 75%.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-wall.png)
 
 Choose a gradient in the list. It has the one on Chroma Studio's [[Gradient]] tab now, as "On the Gradient tab now", and each one you saved there. With none, the panel says how to make one and has a button that opens Chroma Studio. The gradient's steps show as swatches. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
@@ -92,9 +92,9 @@ The preview hides when you leave the editor or choose another tool, and comes ba
 
 ### Shade brush
 
-![A stone-brick wall before shading.](images/axiom/shade-brush-before.png)
+![A stone-brick wall before shading.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-before.png)
 
-![The same wall after brushing darker at the foot and lighter at the top, at 60% strength.](images/axiom/shade-brush-after.png)
+![The same wall after brushing darker at the foot and lighter at the top, at 60% strength.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-after.png)
 
 Each block the brush touches becomes its next shade a step darker or lighter: a block close to it in hue, texture and material. Stone bricks go to tuff bricks then deepslate bricks going darker, and to polished andesite then smooth stone going lighter. A stroke over the same spot steps again, and a stroke the other way steps back, though at the two largest steps a round trip can land one block off. Stairs, slabs, walls and fences keep their shape, facing and half.
 
@@ -113,7 +113,7 @@ A block that changes while you hold the button is left out of the stroke. A stro
 
 ### Build sampler
 
-![The build sampler after Whole build on a cottage, listing eight kinds of block with their counts.](images/axiom/build-sampler.png)
+![The build sampler after Whole build on a cottage, listing eight kinds of block with their counts.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler.png)
 
 The sampler turns a build into a weighted palette. It never changes a block.
 
@@ -153,7 +153,7 @@ The Axiom button at the end of Match's hex row makes Axiom's active block, the o
 
 ## Script Brush scripts
 
-![The Axiom script dialog for the Nether palette, with its size and the server note.](images/axiom/script-dialog.png)
+![The Axiom script dialog for the Nether palette, with its size and the server note.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
 
 Axiom's Script Brush runs a small script for each block it touches. Chroma Studio writes those scripts for you. Press Axiom in the Palettes toolbar, or Axiom along the bottom of the Gradient tab. Choose the options, then press Copy. In Axiom's editor, open the Script Brush and paste the script into it.
 
@@ -178,7 +178,7 @@ The dialog says what the script does, its size, and its length as servers count 
 
 Axiom has more hotbars than the game's one. A hotbar fill can put a palette or gradient's blocks past the ninth into the Axiom hotbars after the one you hold, nine to each. Turn Axiom hotbars on in the fill dialog or in [[Settings]]. See [[Hotbar fill]].
 
-![The fill dialog before a 22-block fill, naming Axiom hotbars 2 to 3 and the four slots it replaces.](images/axiom/hotbar-fill-axiom.png)
+![The fill dialog before a 22-block fill, naming Axiom hotbars 2 to 3 and the four slots it replaces.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
 
 ## Import an exported schematic
 
