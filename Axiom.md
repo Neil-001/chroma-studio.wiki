@@ -53,11 +53,11 @@ From:
 
 - **This build**, the default, changes the blocks joined to the one you use the tool on. The build's own darkest and lightest blocks become the palette's darkest and lightest. Its main material goes to one of the palette's main blocks. The panel lists the build's blocks from darkest to lightest. A build ends at the ground and at loose blocks such as grass and torches.
 - **Any block but the ground** changes every block but grass, dirt, sand and gravel, shaded against every block in the game. A small palette then keeps fewer distinct blocks than with This build.
-- **A palette**, such as one you [sampled](#build-sampler) or captured from the build, changes only the blocks it lists. A sampled palette counts stairs and slabs as their full block, so it leaves the build's stairs and slabs alone. This build covers those.
+- **A palette**, such as one you [sampled](#build-sampler) or captured from the build, changes only the blocks it lists, with the stairs, slabs, walls, fences, doors and trapdoors of the full blocks it lists. So a palette sampled from a build changes the same blocks as This build.
 
 Match:
 
-- **Keep shading** sorts the build into shades from darkest to lightest and hands them out in order to the palette's blocks, so the build's light and dark parts stay light and dark.
+- **Keep shading** sorts the build into shades from darkest to lightest and hands them out in order to the palette's blocks, so the build's light and dark parts stay light and dark. A block the palette already lists stays as it is. The build's main material goes to one of the palette's main blocks, even when it's the build's darkest or lightest, as long as it makes up most of the build. When the palette has the main material, the other materials keep their difference from it and take the palette's nearest block, so a grey trim stays grey.
 - **Closest colour** gives each block the palette block nearest in colour. With a small palette, much of a build can become one block.
 
 **Whole build.** Tick it, then right-click any block of the build. The build shows recoloured in the world, with the blocks that will change outlined. The panel says how many blocks will change and how many kinds of block the build will have. Press Apply, or Axiom's confirm key, to send it to Axiom. Cancel, or Axiom's delete key, clears it. Right-click another block to choose another build. A build bigger than 100,000 blocks takes only the part nearest where you clicked.
@@ -96,7 +96,7 @@ Leaving the editor or picking another tool hides the preview, and it comes back 
 
 ![The same wall after brushing darker at the foot and lighter at the top, at 60% strength.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-after.png)
 
-Each block the brush touches becomes its next shade a step darker or lighter: a block close to it in hue and texture, and mined with the same tool. Stone bricks go to tuff bricks then deepslate bricks going darker, and to polished andesite then smooth stone going lighter. A stroke over the same spot steps again. A stroke the other way usually steps back, though not always, and less often at the two largest steps. Stairs, slabs, walls and fences keep their shape, facing and half.
+Each block the brush touches becomes its next shade a step darker or lighter: a block close to it in hue and texture, and mined with the same tool. Stone bricks go to tuff bricks then deepslate bricks going darker, and to polished andesite then smooth stone going lighter. The brush never turns a plain block into a mossy, cracked, chiseled or infested one, though it can shade one that already is. A stroke over the same spot steps again. A stroke the other way usually steps back, though not always, and less often at the two largest steps. Stairs, slabs, walls and fences keep their shape, facing and half.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -163,7 +163,7 @@ For a palette:
 | From | Any block but the ground, or a palette | Recolour only. Which blocks change. |
 | Match | Keep shading or Closest colour | Recolour only. As in the palette brush, though a script can't see Axiom's tool masks, so it changes both halves of a door even when a mask cuts it in two. |
 
-For a gradient, Along chooses the axis, x, y or z, starting on y. The gradient starts where you stand when you copy it, two blocks to a step. In the Script Brush, Bottom and Top move its ends on y, and Length sets its length on x or z, running the other way when negative. Blend, from 0 to 2 and starting at 0.5, mixes neighbouring steps at their edges. Paint air, off by default, lets the gradient or a scatter fill air too. Beyond its ends, the gradient script keeps painting its first or last step. Bottom and Top go from -64 to 319.
+For a gradient, Along chooses the axis, x, y or z, starting on y. The gradient starts where you stand when you copy it, two blocks to a step. In the Script Brush, Bottom and Top move its ends on y, and Length sets its length on x or z, running the other way when negative. Blend, from 0 to 2 and starting at 0.5, mixes neighbouring steps at their edges. Paint air lets the script fill air too: off by default for a gradient, on for a scatter. Like the gradient tool, the gradient script leaves out steps that aren't full blocks, and says how many, and leaves the ground, plants, stairs, slabs, doors, chests and other blocks that face a way as they are. Unlike the tool, it paints any other solid block the brush reaches, not just one build. A scatter script leaves doors and tall plants whole. Beyond its ends, the gradient script keeps painting its first or last step. Bottom and Top go from -64 to 319.
 
 The dialog says what the script does, its size, and its length as servers count it.
 
@@ -208,4 +208,4 @@ Hover a greyed-out control for its reason.
 - They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor and knowing whether it's open, the tool masks and their script errors, and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, every Axiom feature is off for the session, greyed out with the reason, and a message says so once.
 - If Axiom's hotbars stop taking changes partway through a fill and the fill can't put them back, some slots stay changed. The message says which, and Undo puts them back once Axiom's hotbars take changes again. See [[Hotbar fill]].
 - None of it has been tested on a multiplayer server yet. There, Axiom's own permissions apply. On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
-- Shade steps between concrete and terracotta can swap one for the other, as few blocks share their hues.
+- Shade steps between concrete and terracotta can swap one for the other, as few blocks share their hues. Some steps go only one way: sandstone and cut sandstone have no darker step at the default size, terracotta and pink terracotta both darken to red terracotta, and oak and jungle planks share a neighbour at the two largest steps.
