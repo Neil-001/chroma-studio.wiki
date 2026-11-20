@@ -2,7 +2,7 @@ Install Chroma Studio on your client, then press C in a world to open it.
 
 ## Install
 
-Download Chroma Studio from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge. Choose the file for your Minecraft line and loader, such as `1.3.0+mc26.3-fabric` or `1.2.1+mc1.21.1-fabric`, and put the jar in the instance's `mods` folder. 26.3 has 1.3.0. The other lines have 1.2.1, which has the same features apart from the [[Axiom]] tools.
+Download Chroma Studio from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge. Choose the file for your Minecraft line and loader, such as `1.3.0+mc26.3-fabric` or `1.2.1+mc1.21.1-fabric`, and put the jar in the instance's `mods` folder. 26.3 has 1.3.0. The other lines have 1.2.1, which has the same features apart from the [[Axiom]] tools and 1.3.0's fixes.
 
 | Minecraft Java | Java | Fabric API minimum | NeoForge minimum |
 |---|---|---|---|
