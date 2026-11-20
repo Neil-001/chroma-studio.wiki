@@ -6,9 +6,9 @@ Press C in a world to open the window. Match finds blocks for a colour or a bloc
 
 ![Match lists the closest blocks to a teal colour.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/01-match.jpg)
 
-These pages describe Chroma Studio 1.1.0, available with the same features for Minecraft 26.3, 26.2, 1.21.11 and 1.21.1. Fabric also supports 1.21. See [[Getting started]] for the requirements.
+These pages describe Chroma Studio 1.3.0 for Minecraft 26.3, and 1.2.1 for 26.2, 1.21.11 and 1.21.1, which has everything but the [[Axiom]] tools. Fabric also supports 1.21. See [[Getting started]] for the requirements.
 
-A server doesn't need the mod. Chroma Studio never places or changes world blocks itself. Getting items needs creative mode or operator rights. Matching and exporting do not.
+A server doesn't need the mod. Chroma Studio never places or changes world blocks itself. The one exception is its tools in [[Axiom]]'s editor, which change blocks only when you use them, and only through Axiom, so Axiom's undo and permissions apply. Getting items needs creative mode or operator rights. Matching and exporting do not.
 
 - [[Getting started]]
 - [[Match]]
@@ -21,6 +21,7 @@ A server doesn't need the mod. Chroma Studio never places or changes world block
 - [[Export and Litematica]]
 - [[WorldEdit]]
 - [[Hotbar fill]]
+- [[Axiom]]
 - [[Sharing palettes]]
 - [[Settings]]
 - [[Keys and commands]]

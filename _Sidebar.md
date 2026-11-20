@@ -10,6 +10,7 @@
 - [[Export and Litematica]]
 - [[WorldEdit]]
 - [[Hotbar fill]]
+- [[Axiom]]
 - [[Sharing palettes]]
 - [[Settings]]
 - [[Keys and commands]]

@@ -22,6 +22,16 @@ In creative, the mod uses inventory packets, and drops with the packet the creat
 
 For operators in survival, it sends `/item replace` commands as the player, and `/give` for what has no slot. `/give` adds a block to a stack of the same block if one has room, and drops it otherwise. The success replies stay out of chat. Errors still show.
 
+## Axiom's hotbars
+
+Since Chroma Studio 1.3.0, on 26.3 with Fabric and [[Axiom]], a fill can put the blocks past the ninth into Axiom's extra hotbars instead. Turn on Axiom hotbars in the fill dialog, or Axiom hotbars in a hotbar fill in [[Settings]]. It starts off. While it's on, Shulker boxes is greyed out.
+
+The first nine blocks go into the hotbar you hold. The rest go nine to each into the Axiom hotbars after it, in order. Before you press Fill, the dialog names those hotbars and says how many of their slots now hold something it will replace. The reply says which blocks went into which hotbar. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll.
+
+It needs creative mode, and Axiom must be on in this world. On a server, the server must allow Axiom's hotbars. With a version of Axiom whose hotbars Chroma Studio doesn't know, the setting is greyed out and the blocks past the ninth go by the Shulker boxes choice. If Axiom doesn't take a change, nothing is filled and the log says why.
+
+Undo puts back every hotbar the fill wrote, even after you have switched to another one. If a fill failed partway, press Undo before filling again.
+
 ## Undo
 
 Press Undo in the hotbar dialog to restore every slot the last fill touched, in any mode. That includes the slots it used for blocks and shulker boxes, and a stack `/give` added to. Only the most recent successful fill can be undone. Leaving the world forgets it. Undo still needs creative mode or operator rights.

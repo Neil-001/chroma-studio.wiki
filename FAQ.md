@@ -2,11 +2,11 @@ These answers cover the common first questions about Chroma Studio.
 
 ## Does the server need it?
 
-No. Chroma runs on your client. Matching, palettes and exports work on a server without it. Getting items, dyeing and hotbar fill need creative mode or operator rights.
+No. Chroma runs on your client. Matching, palettes and exports work on a server without it. Getting items, dyeing and hotbar fill need creative mode or operator rights. The [[Axiom]] tools need what Axiom itself needs on that server.
 
 ## Does it build the palette in the world?
 
-Chroma exports schematics. Export and place loads a placement into Litematica or Forgematica. That doesn't place world blocks. WorldEdit's Send asks the server to run the shown command.
+Chroma exports schematics. Export and place loads a placement into Litematica or Forgematica. That doesn't place world blocks. WorldEdit's Send asks the server to run the shown command. With Axiom, Chroma's tools in Axiom's editor change blocks when you use them, through Axiom, and Axiom's undo takes each change back. See [[Axiom]].
 
 ## Why is a bookshelf a poor match for its average colour?
 

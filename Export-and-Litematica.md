@@ -47,6 +47,10 @@ Export and place stays greyed out without Litematica or Forgematica, for `.nbt`,
 
 You can also load a file through Litematica's own menus.
 
+## Axiom
+
+Since Chroma Studio 1.3.0, with Axiom installed, the export dialog adds "In Axiom's editor: File > Import Schematic." under a `.litematic` export. Axiom reads that file, not `.nbt`, and lets you place it with its own tools and undo. See [[Axiom]].
+
 ## Commands
 
 ```

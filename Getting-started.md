@@ -2,7 +2,7 @@ Install Chroma Studio on your client, then press C in a world to open it.
 
 ## Install
 
-Download Chroma Studio 1.1.0 from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge. Choose the file for your Minecraft line and loader, such as `1.1.0+mc1.21.1-fabric`, and put the jar in the instance's `mods` folder. Every line has the same 1.1.0 features.
+Download Chroma Studio from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge. Choose the file for your Minecraft line and loader, such as `1.3.0+mc26.3-fabric` or `1.2.1+mc1.21.1-fabric`, and put the jar in the instance's `mods` folder. 26.3 has 1.3.0. The other lines have 1.2.1, which has the same features apart from the [[Axiom]] tools.
 
 | Minecraft Java | Java | Fabric API minimum | NeoForge minimum |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Download Chroma Studio 1.1.0 from [Modrinth](https://modrinth.com/mod/chroma-stu
 
 Fabric needs Fabric Loader 0.18.4 or newer and Fabric API. NeoForge needs no other required mod. Use versions of every dependency made for your Minecraft line, at or above the minimums in the table. You don't need to install Chroma Studio on the server.
 
-Mod Menu is optional on Fabric. Use its release for your Minecraft line. It adds a way to open the settings from the mod list. Litematica and its dependencies are optional for [[schematic placements|Export and Litematica]]. Forgematica provides that integration on NeoForge. Recipe viewers are optional for [[recipe lookup|Resource packs and modded blocks]].
+Mod Menu is optional on Fabric. Use its release for your Minecraft line. It adds a way to open the settings from the mod list. Litematica and its dependencies are optional for [[schematic placements|Export and Litematica]]. Forgematica provides that integration on NeoForge. Recipe viewers are optional for [[recipe lookup|Resource packs and modded blocks]]. On 26.3 with Fabric, Axiom is optional for the [[Axiom]] tools.
 
 ## The window
 

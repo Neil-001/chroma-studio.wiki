@@ -60,6 +60,18 @@ Unquoted palette names can have spaces. If a name ends in a layout, format or `p
 
 Place loads a file from the export folder into Litematica or Forgematica, with or without the extension. It creates a schematic placement, rather than world blocks. [[Export and Litematica]] explains the folder, naming and origin.
 
+## Axiom
+
+```
+/chroma axiom block
+/chroma axiom recolour <palette>
+/chroma axiom remap "<from palette>" <to palette>
+/chroma axiom scatter <palette>
+/chroma axiom gradient <x|y|z> <saved gradient>
+```
+
+Since Chroma Studio 1.3.0, on 26.3 with Fabric. `block` makes Axiom's active block the Match target and opens Match. The others copy a script for Axiom's Script Brush, as the Axiom buttons on the Palettes and Gradient tabs do. Palettes are named as the Palettes tab shows them, ignoring case. Put the From palette of `remap` in double quotes when its name has spaces. Without Axiom, each answers that it needs the Axiom mod. [[Axiom]] explains each one.
+
 ## Debug the index
 
 ```
