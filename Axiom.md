@@ -26,7 +26,7 @@ Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the
 
 Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it in Axiom. A brush shows its stroke while you hold the button, and sends it to Axiom when you let go. A tool with Apply shows the result in the world first, outlined, and changes nothing until you press Apply.
 
-A stroke or Apply changes exactly what you saw, or nothing. When you let go of a stroke or press Apply, the tool works its change out again from the world and the tool masks as they are then, and sends it only if it comes out the same. Otherwise nothing changes, and the panel says "Nothing changed:" and why: some blocks or the tool masks changed meanwhile, the masks failed, you changed world or dimension, the block index was rebuilt, or you left the editor or the tool partway. After a refused Apply the preview goes away: use the tool again for a fresh one. Picking another Axiom tool puts a preview away at once, and it comes back when you return to the Chroma tool. A stroke still held then sends nothing. If another tool's preview, such as Axiom's Text tool's, is showing in the world, a Chroma preview can't show. The panel says so: put that tool away, then use the Chroma tool again.
+A stroke or Apply changes exactly what you saw, or nothing. When you let go of a stroke or press Apply, the tool works its change out again from the world and the tool masks as they are then, and sends it only if it comes out the same. Otherwise nothing changes, and the panel says "Nothing changed:" and why: some blocks or the tool masks changed meanwhile, the masks failed, you changed world or dimension, the block index was rebuilt, or you left the editor or the tool partway. After a refused Apply the preview goes away: use the tool again for a fresh one. Picking another Axiom tool puts a preview away at once, and a stroke still held then sends nothing. The preview comes back when you return to the Chroma tool, unless Axiom's option to clear a tool when swapping clears it. If another tool's preview, such as Axiom's Text tool's, is showing in the world, a Chroma preview can't show. The panel says so: go back to that tool and finish or cancel it, then use the Chroma tool again.
 
 Undo any change with Axiom's own undo, under Edit or with its key. One undo takes back one stroke or one Apply. Chroma Studio's own Undo buttons don't touch world blocks.
 
@@ -62,7 +62,7 @@ Match:
 
 **Whole build.** Tick it, then right-click any block of the build. The build shows recoloured in the world, with the blocks that will change outlined. The panel says how many blocks will change and how many kinds of block the build will have. Press Apply, or Axiom's confirm key, to send it to Axiom. Cancel, or Axiom's delete key, clears it. Right-click another block to choose another build. A build bigger than 100,000 blocks takes only the part nearest where you clicked.
 
-Leaving the editor or picking another tool hides the preview, and it comes back when you return. Changing world or dimension clears it.
+Leaving the editor or picking another tool hides the preview, and it comes back when you return, unless Axiom clears the tool on a swap. Changing world or dimension clears it.
 
 The brush remembers its palette, mode, From, Match, radius and Whole build between sessions.
 
@@ -88,7 +88,7 @@ Stairs, slabs, walls, fences, fence gates and trapdoors take their step's block 
 
 Only the build joined to the first block changes, between the two ends and within the reach. A build bigger than 100,000 blocks takes only the part nearest the start.
 
-Leaving the editor or picking another tool hides the preview, and it comes back when you return. The tool's choices last for the game session.
+Leaving the editor or picking another tool hides the preview, and it comes back when you return, unless Axiom clears the tool on a swap. The tool's choices last for the game session.
 
 ### Shade brush
 
