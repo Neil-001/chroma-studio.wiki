@@ -26,7 +26,7 @@ Open Axiom's editor and look in its Tools window. Chroma's five tools sit at the
 
 Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it in Axiom. A brush shows its stroke while you hold the button, and sends it to Axiom when you let go. A tool with Apply shows the result in the world first, outlined, and changes nothing until you press Apply.
 
-A stroke or Apply changes everything you saw, or nothing. Nothing changes if anything moved in the meantime: you changed world or dimension, the block index was rebuilt, you left the editor or the tool, the tool masks now keep some blocks out or stopped answering, or a block that would change has changed. The panel then says "Nothing changed:" and why. Try again.
+A stroke or Apply changes everything you saw, or nothing. Nothing changes if anything moved in the meantime: you changed world or dimension, the block index was rebuilt, you left the editor or the tool, the tool masks now keep some blocks out or stopped answering, or a block that would change has changed. The panel then says "Nothing changed:" and why. Try again. Leaving the editor or switching tool partway simply clears what was pending.
 
 Undo any change with Axiom's own undo, under Edit or with its key. One undo takes back one stroke or one Apply. Chroma Studio's own Undo buttons don't touch world blocks.
 
@@ -72,7 +72,7 @@ The brush remembers its palette, mode, From, Match, radius and Whole build betwe
 
 Choose a gradient in the list. It has the one on Chroma Studio's [[Gradient]] tab now, as "On the Gradient tab now", and each one you saved there. With none, the panel says how to make one and has a button that opens Chroma Studio. The gradient's steps show as swatches. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
-Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. When the ends are nearly in line, within about 20° of the build's length, height or depth, the gradient is straightened to run along it, so its bands lie square to the build, and the panel says so. Ends further apart in another direction keep the slant, and blocks past either end stay as they are. The result shows in the world, with the blocks it covers outlined. The panel gives the length, the blocks to a step, and how many blocks change. Right-click another block to move the nearer end there.
+Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. When the ends are nearly in line, within about 20° of east–west, north–south or up–down, the gradient is straightened to run that way, so its bands lie square to a build that does too, and the panel says so. Ends further apart in another direction keep the slant, and blocks past either end stay as they are. The result shows in the world, with the blocks it covers outlined. The panel gives the length, the blocks to a step, and how many blocks change. Right-click another block to move the nearer end there.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -133,9 +133,9 @@ Right-click a block to make its face the Match target, as the X key does. It cop
 
 ## Tool masks
 
-The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, they change only blocks inside it. Their panels say "Follows Axiom's tool masks", and how many blocks a mask keeps out. Axiom applies masks only while its Tool Masks window is open, docked or minimised. Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again.
+The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, they change only blocks inside it. Their panels say "Follows Axiom's tool masks", and the gradient tool and Whole build also say how many blocks a mask keeps out. Axiom applies the masks you set under Tool Masks only while that window is open, docked or minimised. Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again.
 
-The masks fail safe. If Chroma Studio can't read them, or they stop answering, or a mask script fails, the tools change nothing and the panel says why. Only on an Axiom with no tool masks at all do they change every block they reach, and the panel says that first.
+The masks fail safe. If Chroma Studio can't read them, or they stop answering, or a mask script fails, the tools change nothing and the panel says why. Only on an Axiom where Chroma Studio finds no tool masks at all do they change every block they reach, and the panel says that first.
 
 ## Chroma Studio's window in the editor
 
@@ -205,6 +205,6 @@ Hover a greyed-out control for its reason.
 ## Limits
 
 - The Axiom features are on Minecraft 26.3 with Fabric only, as Axiom has no NeoForge release. The other Minecraft lines don't have them.
-- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor, tool masks and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, every Axiom feature is off for the session, greyed out with the reason, and a message says so once.
+- They were made and tested with Axiom 6.1.5 for 26.3. Another Axiom version may work differently. Where Chroma Studio uses parts of Axiom outside its public interface (the hotbars, leaving and returning to the editor, tool masks and the tools' icons), each part turns itself off if it has changed, with a reason or, for the icons, Axiom's pencil. If the tools can't be added to an Axiom version at all, the Axiom features are off for the session, greyed out with the reason, and a message says so once.
 - None of it has been tested on a multiplayer server yet. There, Axiom's own permissions apply. On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
 - Shade steps between concrete and terracotta can swap one for the other, as few blocks share their hues.
