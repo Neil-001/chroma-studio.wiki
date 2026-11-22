@@ -180,7 +180,7 @@ For a gradient, **Along** chooses the axis, x, y or z. The gradient starts where
 
 Paint air lets a script fill air and cave air. It starts off for a gradient and on for a scatter. Axiom's Script Brush never runs a script on void air, so void air stays empty.
 
-A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. It paints the other solid full blocks the brush reaches, logs included, on any build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
+A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. Within the brush, it paints every solid full block it doesn't leave alone, logs included, on any build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
 
 The dialog says what the script changes, its size, and, under Details, the rules it follows. Two limits:
 
