@@ -79,7 +79,7 @@ A build bigger than 100,000 blocks takes only the part nearest where you clicked
 
 Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way.
 
-The Gradient tab's gradient shows in the list once you've opened that tab this session. When the list has no gradient the tool can use, the panel offers Open Gradient tab. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+The Gradient tab's gradient shows in the list once you've opened that tab this session. When the chosen gradient has fewer than two blocks the tool can use and the Gradient tab has no steps on show, the panel offers Open Gradient tab. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -180,7 +180,7 @@ For a gradient, **Along** chooses the axis, x, y or z. The gradient starts where
 
 Paint air lets a script fill air and cave air. It starts off for a gradient and on for a scatter. Axiom's Script Brush never runs a script on void air, so void air stays empty.
 
-A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. It paints any other solid block the brush reaches, logs included, not only one build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
+A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. It paints the other solid full blocks the brush reaches, logs included, on any build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
 
 The dialog says what the script changes, its size, and, under Details, the rules it follows. Two limits:
 
@@ -202,7 +202,7 @@ A hotbar fill can put a palette or gradient's blocks past the ninth into the Axi
 ## Limits
 
 - The Axiom features need Minecraft 26.3 with Fabric. The other Minecraft lines don't have them.
-- They were tested only with Axiom 6.1.5, and not on a multiplayer server. Chroma Studio reaches some parts of Axiom outside its public interface: the hotbars, leaving and returning to the editor, the tool masks and the tools' icons. If one of those has changed in another Axiom version, the hotbars and the editor's state turn off with a reason, the tools change nothing while the masks can't be read, and the icons fall back to Axiom's pencil or show another icon. If the tools can't be added at all, every Axiom feature is off for the session and a message says so.
+- They were tested only with Axiom 6.1.5, and not on a multiplayer server. Chroma Studio reaches some parts of Axiom outside its public interface: the hotbars, leaving and returning to the editor, the tool masks and the tools' icons. Each part can fail on its own in another Axiom version: the hotbars and the editor's state turn off with a reason, the tools change nothing while the masks can't be read, and the icons fall back to Axiom's pencil or show another icon. If the tools can't be added at all, every Axiom feature is off for the session and a message says so.
 - On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
 - If Axiom's hotbars stop taking changes partway through a fill and Chroma Studio can't put them back, some slots stay changed. The message names up to three of them, the log lists them all, and Undo puts them back once Axiom's hotbars take changes again. See [[Hotbar fill]].
 - Some shade steps go only one way. With Any building block, sandstone and cut sandstone have no darker step, and terracotta and pink terracotta both darken to red terracotta. Steps between concrete and terracotta can swap one for the other, as few blocks share their hues.

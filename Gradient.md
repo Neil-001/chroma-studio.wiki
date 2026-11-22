@@ -61,7 +61,7 @@ Your choice stays while you swap other steps, and when you close and reopen the 
 
 Saved… opens your saved gradients. Since Chroma Studio 1.2.0, type a name and press Save gradient to keep the gradient as it is now: its stops, its choices, the Kind filter, and the block on every step, with the ones you swapped in. Saving under a name already used asks before it replaces the gradient. Save gradient is greyed out while the blocks are still being chosen.
 
-Click a saved gradient to load it. It comes back with the very blocks it was saved with, even if your filters or settings have changed since. Your swaps keep their amber corner. Change anything afterwards and the steps are chosen again, keeping your swaps where they still pass the filters. A block that is no longer in the game makes the gradient choose its blocks again on load.
+Click a saved gradient to load it. It comes back with the very blocks it was saved with, even if your filters or settings have changed since. Your swaps keep their amber corner. Change the stops, the steps or a setting afterwards and the steps are chosen again, and your swaps clear as in [Swap a step](#swap-a-step). A block that is no longer in the game makes the gradient choose its blocks again on load.
 
 Right-click a saved gradient, or press the cross that shows when you point at it, to delete it. Saved gradients are kept in `config/chromastudio/gradients.json`. Other mods can read them through Chroma Studio's API.
 
