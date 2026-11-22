@@ -14,7 +14,7 @@ The colour comes from the texture index. World lighting and shaders don't change
 
 While [[Capture|Palettes]] is armed, X marks its corners instead of sampling a colour.
 
-In [[Axiom]]'s editor, which hides the crosshair, X reads the block under the mouse instead. The Chroma eyedropper tool in Axiom's tool list does the same with a click.
+In [[Axiom]]'s editor, which hides the crosshair, X reads the block under the mouse instead. The Chroma eyedropper tool in Axiom's editor does the same when you right-click a block.
 
 ## Screen picker
 

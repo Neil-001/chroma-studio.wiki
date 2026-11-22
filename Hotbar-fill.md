@@ -16,6 +16,8 @@ Shulker boxes in the dialog chooses where the blocks past the ninth go. It is th
 
 A shulker box needs a free slot too. One that has none is dropped at your feet with its blocks inside.
 
+In 1.3.0, the dialog shows a row for each place the blocks go with its count, and warns above Fill when some may drop at your feet. Its Overflow controls are greyed out for a fill of nine blocks or fewer.
+
 The reply says how many blocks went into the hotbar, into slots and into boxes, and how many blocks or boxes were dropped.
 
 In creative, the mod uses inventory packets, and drops with the packet the creative inventory uses. The game accepts about 70 such drops at once. Any beyond that are left out, and the reply says how many. On 1.21.1 the mod can't tell how many the server will take, so it sends them one every two seconds instead, which the server keeps up with even at half speed; the last ones land a while after the reply. Undo forgets any still waiting. A server running far behind, or your own drops from the creative inventory in between, can still cost a stack.
@@ -24,13 +26,13 @@ For operators in survival, it sends `/item replace` commands as the player, and 
 
 ## Axiom's hotbars
 
-Since Chroma Studio 1.3.0, on 26.3 with Fabric and [[Axiom]], a fill can put the blocks past the ninth into Axiom's extra hotbars instead. Turn on Axiom hotbars in the fill dialog, or Axiom hotbars in a hotbar fill in [[Settings]]. It starts off. While it takes blocks, Shulker boxes is greyed out.
+With [[Axiom]] on 26.3 with Fabric, a fill can put the blocks past the ninth into Axiom's extra hotbars instead. Turn on Axiom hotbars under Overflow in the fill dialog, or Axiom hotbars in a hotbar fill in [[Settings]]. It starts off.
 
-The first nine blocks go into the hotbar you hold. The rest go nine to each into the Axiom hotbars after it, in order. Before you press Fill, the dialog names those hotbars and says how many of their slots now hold something it will replace. The reply says which blocks went into which hotbar. Straight after a fill or Undo, when a second Fill would replace something, the dialog says how many slots. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll.
+The first nine blocks go into the hotbar you hold, and the rest nine to each into the Axiom hotbars after it. The dialog names those hotbars, and warns above Fill when it will replace what some of their slots hold. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll. Undo puts back what the fill replaced, even after you have switched to another hotbar.
 
-It needs creative mode, and Axiom must be on in this world. On a server, the server must allow Axiom's hotbars. With a version of Axiom whose hotbars Chroma Studio doesn't know, the setting is greyed out and the blocks past the ninth go by the Shulker boxes choice. If Axiom's hotbars stop taking changes partway, Chroma puts back what it wrote. When it can't, the message names up to three of the slots still changed, with what they held, and says how many more there are. The log lists them all. Fill then waits until Undo has put them back. Press Undo again if Axiom's hotbars still aren't taking changes.
+It needs creative mode, and Axiom must be on in this world, as on a server that allows Axiom's hotbars. With an Axiom version whose hotbars Chroma Studio doesn't know, the option is greyed out and the blocks past the ninth go by the Shulker boxes choice.
 
-Undo puts back what the fill replaced in Axiom's hotbars, even after you have switched to another one. When it can't reach them, as outside creative mode, it is greyed out with the reason.
+If Axiom's hotbars stop taking changes partway, Chroma Studio puts back what it wrote. When it can't, the message names up to three of the slots still changed, with what they held, and the log lists them all. Fill then waits until Undo has put them back. Press Undo again if Axiom's hotbars still aren't taking changes.
 
 ## Undo
 

@@ -69,4 +69,4 @@ Right-click a saved gradient, or press the cross that shows when you point at it
 
 Fill hotbar, Copy list, Save as palette and Export all use the blocks on show, with the ones you swapped in. These buttons sit along the bottom of the tab with Saved… and Swap ends. When the window is too narrow for all of them on one line, as it is at its smallest in some languages, they take a second line.
 
-Fill hotbar opens [[Hotbar fill]]. Copy list copies the block ids with their state properties, one per line. Save as palette makes a new editable palette. Export opens the [[export dialog|Export and Litematica]], starting with a strip.
+Fill hotbar opens [[Hotbar fill]]. Copy list copies the block ids with their state properties, one per line. Save as palette makes a new editable palette. Export opens the [[export dialog|Export and Litematica]], starting with a strip. On 26.3 with Fabric and Axiom, Axiom script makes a script for Axiom's Script Brush from the gradient, and Axiom's editor gets a [[gradient tool|Axiom#gradient-tool]].

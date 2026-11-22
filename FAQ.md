@@ -6,7 +6,7 @@ No. Chroma runs on your client. Matching, palettes and exports work on a server 
 
 ## Does it build the palette in the world?
 
-Chroma exports schematics. Export and place loads a placement into Litematica or Forgematica. That doesn't place world blocks. WorldEdit's Send asks the server to run the shown command. With Axiom, Chroma's tools in Axiom's editor change blocks when you use them, through Axiom, and Axiom's undo takes each change back. See [[Axiom]].
+Chroma exports schematics. Export and place loads a placement into Litematica or Forgematica. That doesn't place world blocks. WorldEdit's Send asks the server to run the shown command. With Axiom, Chroma's tools in Axiom's editor change blocks when you use them, through Axiom, so Axiom's undo takes each change back. See [[Axiom]].
 
 ## Why is a bookshelf a poor match for its average colour?
 

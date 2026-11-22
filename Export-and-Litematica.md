@@ -49,7 +49,7 @@ You can also load a file through Litematica's own menus.
 
 ## Axiom
 
-Since Chroma Studio 1.3.0, with Axiom installed, the export dialog adds "In Axiom's editor: File > Import Schematic." under a `.litematic` export. Axiom reads that file, not `.nbt`, and lets you place it with its own tools and undo. See [[Axiom]].
+With Axiom installed, on 26.3 with Fabric, the export dialog says below the saved path how to bring a `.litematic` into Axiom's editor: File > Import Schematic. Axiom reads `.litematic`, not `.nbt`, and you place it with Axiom's own tools and undo. See [[Axiom]].
 
 ## Commands
 

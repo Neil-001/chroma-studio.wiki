@@ -12,7 +12,7 @@ Type a hex code, RGB values from 0 to 255, or HSL values. HSL uses hue from 0 to
 
 Click the item slot to match the block in your hand. Scroll over the slot to step through your hotbar. It takes a click on the held block, rather than a dragged item.
 
-Block closes the window so you can point at a block and press X. The window returns on that block's face. Screen lets you click a colour in the game picture. [[Eyedropper and screen picker]] explains the difference.
+Block closes the window so you can point at a block and press X. The window returns on that block's face. Screen lets you click a colour in the game picture. [[Eyedropper and screen picker]] explains the difference. On 26.3 with Fabric and Axiom, the Axiom button at the end of the hex row matches [[Axiom's active block|Axiom#axioms-active-block-in-match]].
 
 Dye… opens a list of dyeable items in the target colour. Click one to get it. It needs creative mode or operator rights. The list includes leather armour, leather horse armour and wolf armour, plus items other mods put in `minecraft:dyeable`.
 
