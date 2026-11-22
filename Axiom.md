@@ -22,7 +22,7 @@ Open Axiom's editor. Chroma's five tools are the last five in its Tools window, 
 | Chroma build sampler | Turns a build into a palette | No |
 | Chroma eyedropper | Makes a block's colour the Match target | No |
 
-Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it. A brush shows its stroke while you hold the button and sends it when you let go. A tool with Apply shows its result in the world first, with the blocks that change outlined, and changes nothing until you press Apply or Axiom's confirm key. Cancel, or Axiom's delete key, clears the preview.
+Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it. A brush shows its stroke while you hold the button and sends it when you let go. A tool with Apply shows its result in the world first, with the blocks it covers outlined, and changes nothing until you press Apply or Axiom's confirm key. Cancel, or Axiom's delete key, clears the preview.
 
 The panels of the three tools that change blocks end the same way: a line on the tool masks, one status line, and the buttons. The status line says what to do next, what will change, or, after a change, how many blocks changed. Hover it for details, such as how many blocks a mask keeps out.
 
@@ -38,7 +38,7 @@ The tools wait for Chroma Studio to finish reading the blocks' colours, which ta
 
 Choose a palette, then a mode.
 
-**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs with the same facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. Glass becomes one of the palette's see-through blocks, so windows stay windows. A block stays as it is when the palette has no block of its shape, or already has that block.
+**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs with the same facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. Glass becomes one of the palette's see-through blocks, so windows stay windows. A block stays as it is when the palette has no block of its shape. With Keep shading, a block the palette already has stays too.
 
 To recolour a whole build at once, tick **Whole build** and right-click any block of the build. The build shows recoloured in the world. The status line counts the blocks that change and those that stay because the palette already has them. Press Apply to send it. Right-click another block to choose another build.
 
@@ -52,7 +52,7 @@ To recolour a whole build at once, tick **Whole build** and right-click any bloc
 From:
 
 - **This build**, the default, changes the blocks joined to the one you use the tool on. A build ends at the ground and at loose blocks such as grass and torches. Its darkest and lightest blocks set the range the palette is spread over. Open **Build materials** to see the build's blocks from darkest to lightest.
-- **Any block but the ground** changes every block except the ground, such as grass, dirt and bedrock, shaded against every block in the game. A small palette then keeps fewer distinct blocks than with This build.
+- **Any block but the ground** changes any block the brush can recolour except the ground, such as grass, dirt and bedrock, shaded against every block in the game. A small palette then keeps fewer distinct blocks than with This build.
 - **A palette**, such as one you [sampled](#build-sampler) from the build, changes only the blocks it lists and their stairs, slabs and other shapes, on any build the brush reaches.
 
 Match:
@@ -79,7 +79,7 @@ A build bigger than 100,000 blocks takes only the part nearest where you clicked
 
 Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way.
 
-The Gradient tab's gradient shows in the list once you've opened that tab this session. Until then, the panel offers a button that opens it. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+The Gradient tab's gradient shows in the list once you've opened that tab this session. When the list has no gradient the tool can use, the panel offers Open Gradient tab. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
 
 | Control | Choices | What it does |
 |---|---|---|
@@ -87,7 +87,7 @@ The Gradient tab's gradient shows in the list once you've opened that tab this s
 | Reach | 1 to 64, starting at 16 | How far from the line between the ends a block can be and still change. |
 | Only blocks like the first | On | Changes only the material of the block you started on, with its stairs, slabs and walls. Off, the gradient also takes the ground and other materials joined to the build. |
 
-With Only blocks like the first, start on the build, not the ground. The gradient spreads through that material from every block of it on the straight line between the ends, so a band of trim across a wall doesn't cut the wall off. A part of that material that reaches the line only through another material stays as it is, and so does a build beyond a gap in the line. If you start on a block that isn't a full block, such as a pane or stairs, only blocks like it take the gradient.
+With Only blocks like the first, start on the build, not the ground. The gradient spreads through that material from every block of it on the straight line between the ends, so a band of trim across a wall doesn't cut the wall off. A part of that material that reaches the line only through another material stays as it is, and so does a build beyond a gap in the line. Blocks like the first are its material in every shape, such as stone bricks with their stairs, slabs and walls, and a glass with its pane.
 
 When the two ends are nearly in line, within about 20° of straight across or straight up, the gradient runs straight, so its bands lie square to the build. Ends further off line keep the slant. Blocks past either end stay as they are.
 
@@ -180,11 +180,11 @@ For a gradient, **Along** chooses the axis, x, y or z. The gradient starts where
 
 Paint air lets a script fill air and cave air. It starts off for a gradient and on for a scatter. Axiom's Script Brush never runs a script on void air, so void air stays empty.
 
-A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks that face a way, as a script can't reshape a block. It paints any other solid block the brush reaches, logs included, not only one build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
+A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. It paints any other solid block the brush reaches, logs included, not only one build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
 
 The dialog says what the script changes, its size, and, under Details, the rules it follows. Two limits:
 
-- **Servers.** A server can refuse a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Every scatter and gradient script is longer, and so are most recolour scripts. The dialog warns above Copy when a script is over. A From palette sampled from your build makes a recolour script much shorter, and the palette brush and gradient tool do the same work without that limit.
+- **Servers.** A server can refuse a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Every scatter and gradient script is longer, and so are most recolour scripts. The dialog warns above Copy when a script is over. A From palette sampled from your build makes a recolour script much shorter. The palette brush and the gradient tool have no such limit.
 - **Clipboard.** A script over 40 KB is too long to copy safely, so Copy is greyed out. Choose a From palette or a smaller palette.
 
 `/chroma axiom recolour <palette>`, `remap "<from palette>" <to palette>`, `scatter <palette>` and `gradient <x|y|z> <saved gradient>` copy the same scripts. Recolour and remap use Keep shading. See [[Keys and commands]].
@@ -202,7 +202,7 @@ A hotbar fill can put a palette or gradient's blocks past the ninth into the Axi
 ## Limits
 
 - The Axiom features need Minecraft 26.3 with Fabric. The other Minecraft lines don't have them.
-- They were tested only with Axiom 6.1.5, and not on a multiplayer server. Chroma Studio reaches some parts of Axiom outside its public interface: the hotbars, leaving and returning to the editor, the tool masks and the tools' icons. If one of those has changed in another Axiom version, that part turns off with a reason, and the icons fall back to Axiom's pencil. If the tools can't be added at all, every Axiom feature is off for the session and a message says so.
+- They were tested only with Axiom 6.1.5, and not on a multiplayer server. Chroma Studio reaches some parts of Axiom outside its public interface: the hotbars, leaving and returning to the editor, the tool masks and the tools' icons. If one of those has changed in another Axiom version, the hotbars and the editor's state turn off with a reason, the tools change nothing while the masks can't be read, and the icons fall back to Axiom's pencil or show another icon. If the tools can't be added at all, every Axiom feature is off for the session and a message says so.
 - On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
-- If Axiom's hotbars stop taking changes partway through a fill and Chroma Studio can't put them back, some slots stay changed. The message says which, and Undo puts them back once Axiom's hotbars take changes again. See [[Hotbar fill]].
+- If Axiom's hotbars stop taking changes partway through a fill and Chroma Studio can't put them back, some slots stay changed. The message names up to three of them, the log lists them all, and Undo puts them back once Axiom's hotbars take changes again. See [[Hotbar fill]].
 - Some shade steps go only one way. With Any building block, sandstone and cut sandstone have no darker step, and terracotta and pink terracotta both darken to red terracotta. Steps between concrete and terracotta can swap one for the other, as few blocks share their hues.

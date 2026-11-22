@@ -36,10 +36,10 @@ If Axiom's hotbars stop taking changes partway, Chroma Studio puts back what it 
 
 ## Undo
 
-Press Undo in the hotbar dialog to restore every slot the last fill touched, in any mode. That includes the slots it used for blocks and shulker boxes, and a stack `/give` added to. Only the most recent fill can be undone, including one that failed partway and couldn't put everything back. Leaving the world forgets it. Undo still needs creative mode or operator rights.
+Press Undo in the hotbar dialog to restore every slot the last fill touched, whatever the Shulker boxes choice. That includes the slots it used for blocks and shulker boxes, and a stack `/give` added to. Only the most recent fill can be undone, including one that failed partway and couldn't put everything back. Leaving the world forgets it. Undo still needs creative mode or operator rights, and for Axiom's hotbars, creative mode and Axiom on in this world.
 
 Undo restores the saved contents of those slots, so it also replaces items you move into them after the fill. It doesn't collect what the fill dropped. Those items stay on the ground, and you pick them up as usual once you have room.
 
 ![The hotbar strip names the blocks just filled into its slots.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/08-eyedropper.jpg)
 
-A strip above the hotbar names each filled slot for a few seconds, then fades. When the palette had more than nine blocks, its first line says which Shulker boxes choice the fill used.
+A strip above the hotbar names each filled slot for a few seconds, then fades. When the palette had more than nine blocks, its first line says where the rest went: by the Shulker boxes choice, or into Axiom's hotbars.

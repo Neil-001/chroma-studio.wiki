@@ -2,8 +2,8 @@ Chroma estimates a block's colour from textures, so some matches and exports nee
 
 - X reads indexed, unshaded texture colour. It doesn't sample actual light or shaders. Use Screen for the rendered appearance.
 - All biomes shows tint ranges but matches where you stand. It doesn't choose the best biome for each candidate.
-- Chests, banners, shulker boxes and heads have no drawing block model. Their indexed colour is a particle-texture guess. They start excluded from Match, and Gradient never uses them.
-- Bells also start excluded by Chests and banners. Their model shows only the support frame, so its colour doesn't represent the actual bell. Gradient leaves bells out too.
+- Chests, banners, shulker boxes and heads have no drawing block model. Their indexed colour is a particle-texture guess. They start excluded, and Chests and banners under More… brings them into Match and Gradient.
+- Bells also start excluded by Chests and banners. Their model shows only the support frame, so its colour doesn't represent the actual bell.
 - The texture badge measures colour spread. Wool, gravel and granite can look different from their Grainy label.
 - The index keeps at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
 - A pack edited in place can retain stale cached pixels. Press Refresh in Settings' Block index group to read the textures afresh. See [[Resource packs and modded blocks]].
@@ -13,7 +13,7 @@ Chroma estimates a block's colour from textures, so some matches and exports nee
 - On Linux, file dialogs on 26.2, 1.21.11 and 1.21.1 need a dialog program such as zenity or kdialog. Use the path field to import an image or palette file if the dialog cannot open.
 - Schematics are upright and one block deep, with no side beyond 256. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 along a side.
 - Exports keep block states but don't include entities or block-entity contents. An unknown block or invalid state is left out. Vanilla `.nbt` gaps leave existing world blocks alone.
-- Hotbar fill uses one item per entry. It doesn't encode placed-state properties or weights into those items. Overflow has space for one 27-entry shulker box and needs a free inventory slot.
+- Hotbar fill uses one item per entry. It doesn't encode placed-state properties or weights into those items. Each shulker box holds 27 entries and needs a free inventory slot.
 - The Dye panel can't discover extra dyeable items from server recipes. It has the six vanilla targets plus the `minecraft:dyeable` tag's items.
 - Material sets follow names and a table of exceptions. They don't guarantee every mod's related blocks will group together.
 - EMI lookup is untested on every supported Minecraft line. JEI and REI are the tested recipe integrations.

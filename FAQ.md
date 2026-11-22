@@ -34,7 +34,7 @@ A pack edited under the same id can keep its cached pixels. Press Refresh beside
 
 ## Why are chests missing?
 
-Their colour is a guess from a particle texture. Turn Chests and banners on under More… to include them in Match. Gradient still leaves out blocks without a drawing model.
+Their colour is a guess from a particle texture. Turn Chests and banners on under More… to include them in Match and Gradient.
 
 ## Why doesn't R open a recipe?
 
