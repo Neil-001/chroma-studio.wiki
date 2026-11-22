@@ -34,7 +34,7 @@ The tools wait for Chroma Studio to finish reading the blocks' colours, which ta
 
 ## Palette brush
 
-![The palette brush's preview of a whole stone house recoloured into Desert, with the count of blocks that change, and Apply and Cancel.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build.png)
+![The palette brush with Whole build: a right-click previews a brick tower, its wall and a stone house recoloured into Desert, and Apply changes 877 blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build-recolour.gif)
 
 Choose a palette, then a mode.
 
@@ -75,7 +75,7 @@ A build bigger than 100,000 blocks takes only the part nearest where you clicked
 
 ## Gradient tool
 
-![The gradient tool's preview of the Tower gradient across a sixty-block stone brick wall, at the default blend of 75%, before Apply.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-wall.png)
+![The gradient tool: right-clicks at the top and the foot of a brick tower lay the Tower gradient down it, and Apply changes 251 blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-two-ends.gif)
 
 Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way.
 
@@ -97,7 +97,7 @@ The blend scatters the next step's blocks in a fixed pattern, so the same build,
 
 ## Shade brush
 
-![A stone-brick tower brushed darker, on the left, and then lighter again, on the right, back to plain stone bricks with no moss.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-round-trip.png)
+![The shade brush on a stone brick wall: a darker stroke along its foot, then a lighter stroke along its top.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-wall.gif)
 
 Each block the brush touches becomes its next shade darker or lighter: a block close to it in hue and texture, mined with the same tool. Stone bricks darken to tuff bricks, then deepslate bricks, and lighten to polished andesite, then smooth stone. Brushing again steps again. Brushing the other way usually steps back. A plain block never turns mossy, cracked, chiseled or infested. Stairs, slabs, walls and fences keep their shape, facing and half.
 
@@ -118,7 +118,7 @@ The brush leaves these as they are: air, liquids, the ground, see-through blocks
 
 ## Build sampler
 
-![The build sampler after Whole build on a stone house, listing its 914 blocks of eight kinds with their counts and shares.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler.png)
+![The build sampler with Whole build: a right-click lists a tower's 914 blocks of 11 kinds, Save as palette keeps them, and Open in Chroma Studio shows the new palette.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler-to-palette.gif)
 
 The sampler turns a build into a weighted palette. It never changes a block.
 
@@ -164,7 +164,7 @@ The Axiom button in Match's hex row makes Axiom's active block, the one its tool
 
 ## Script Brush scripts
 
-![The Axiom script dialog for the Nether palette: what the script recolours, its size, the server note, and how many kinds of block stay because the palette already has them.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
+![The Axiom script dialog for the Medieval palette: Mode, From and Match, what the script changes, its size, and the server warning above Copy.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
 
 Axiom's Script Brush runs a small script for each block it touches. Press **Axiom script** in the Palettes toolbar or along the bottom of the Gradient tab, choose the options, and press Copy. Then open the Script Brush in Axiom's editor and paste the script into it.
 
@@ -193,7 +193,7 @@ The dialog says what the script changes, its size, and, under Details, the rules
 
 A hotbar fill can put a palette or gradient's blocks past the ninth into the Axiom hotbars after the one you hold, nine to each. Turn on Axiom hotbars under Overflow in the fill dialog, or in [[Settings]]. See [[Hotbar fill]].
 
-![The fill dialog before a 22-block fill, with Axiom hotbars on, naming Axiom hotbars 2 to 3 for the blocks past the ninth.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
+![The fill dialog for a 25-block palette with Axiom hotbars on: 9 blocks to the hotbar and 16 to Axiom hotbars 2 to 3.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
 
 ## Import an exported schematic
 
