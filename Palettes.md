@@ -79,4 +79,4 @@ Export opens the export dialog with this layout and arrangement. Keep its dimens
 
 Export opens [[Export and Litematica]]. WorldEdit opens the [[WorldEdit]] command builder. Hotbar opens [[Hotbar fill]] with Fill and Undo. On 26.3 with Fabric and Axiom, Axiom script makes a script for Axiom's Script Brush from the palette. See [[Axiom]].
 
-At narrow window sizes, the toolbar uses icons. Hover one to see its action. Controls that can't apply stay visible with a tooltip explaining why.
+At narrow window sizes, the toolbar uses icons. Hover one for its name. Controls that can't apply stay visible with a tooltip explaining why.

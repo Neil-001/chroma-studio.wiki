@@ -53,7 +53,7 @@ The badge is always the mean difference in OKLab, even if matching uses another 
 
 Click a step to open a slim list under the strip. It holds up to twenty blocks that come next closest to that step's colour, each with its ΔE in OKLab. They come from the same filtered blocks the gradient chooses from, and blocks other steps use are left out. Scroll the list with the wheel. Click outside it or press Escape to close it.
 
-Click a block in the list to keep it on that step. The other steps are chosen again around it, so no block appears twice, and the badge shows the new mean. An amber corner on the icon marks a step you chose. Its turn-back button puts the gradient's own block back, and so do a right-click on the step and the first line of its list.
+Click a block in the list to keep it on that step. The other steps are chosen again around it, so no block appears twice, and the badge shows the new mean. An amber corner on the icon marks a step you chose. Undo swap puts the gradient's own block back. It is the turn-back button on the step and the first line of its list, and a right-click on the step does the same.
 
 Your choice stays while you swap other steps, and when you close and reopen the window. It clears when you change the stops, the steps, the easing, the hue arc, Spread or a filter, when a matching setting changes, and when the block index is rebuilt.
 
