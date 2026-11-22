@@ -148,7 +148,7 @@ The tools never ignore a mask. If Chroma Studio can't read the masks, or a mask 
 - A Lua mask script that doesn't compile stops the tools too, though Axiom's own brushes then go unmasked. Fix the script, or use the Mask tab.
 - An invalid expression on the Mask tab makes Axiom keep the last mask that worked, and the tools do the same.
 
-Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again. The shade brush's status line says when a mask keeps the block you point at out. It doesn't ask a Lua mask for that.
+Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again. The shade brush's status line says when a mask keeps the block you point at out. It can't ask a Lua mask before the stroke, so under one the new shade's tooltip says the block changes if the mask's script allows it.
 
 Axiom gives each run of a mask its own noise seed. A mask script that uses `getSimplexNoise` or `getVoronoiEdgeNoise` needs a seed of its own as the fourth argument, such as `getSimplexNoise(x*0.7, y*0.7, z*0.7, 42) > 0.5`. Without one it can answer differently each time it's checked, and the tools then refuse the stroke.
 
