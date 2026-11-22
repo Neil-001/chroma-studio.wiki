@@ -118,7 +118,7 @@ The brush leaves these as they are: air, liquids, the ground, see-through blocks
 
 ## Build sampler
 
-![The build sampler with Whole build: a right-click lists a tower's 914 blocks of 11 kinds, Save as palette keeps them, and Open in Chroma Studio shows the new palette.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler-to-palette.gif)
+![The build sampler with Whole build: a right-click on a tower lists the build's 914 blocks of 11 kinds, Save as palette keeps them, and Open in Chroma Studio shows the new palette.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler-to-palette.gif)
 
 The sampler turns a build into a weighted palette. It never changes a block.
 

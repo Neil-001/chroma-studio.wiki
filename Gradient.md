@@ -18,7 +18,7 @@ The initial stops are `#1F2A44` and `#E9D8A6`. Stops and the tab's choices last 
 |---|---|
 | Steps | 2 to 32, starting at 9 |
 | Easing | Linear, Smooth, Ease in or Ease out. Smooth is the default. |
-| Hue arc | Shortest or Longest, starting on Shortest |
+| Hue direction | Shortest or Longest, starting on Shortest |
 | Spread | Prefers textures as busy as the ends. Off by default. |
 | Kind | The Match tab's kind filter. It starts on All kinds. |
 | More… | Opens the rest of the Match tab's filters. The number on the button counts the ones that are on. |

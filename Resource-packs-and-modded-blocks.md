@@ -8,7 +8,7 @@ Technical blocks adds blocks outside those ordinary tabs. Creative-only blocks i
 
 Most results use one row per block, choosing its closest retained state. List states separately changes that. States that use the same face textures share an entry. States per block starts at eight and allows 1 to 8, so the index doesn't cover every possible state variation.
 
-Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models in 26.3 and 26.2 and match normally. In 1.21.11 and 1.21.1 they have none, so they're guessed from their particle texture like chests and need Chests and banners on. Gradient excludes blocks whose model draws nothing and all blocks covered by Chests and banners, including bells.
+Blocks drawn without a block model use their particle texture as a guess. Match leaves them out unless Chests and banners is on. Bells also need that filter because their model shows only the support frame. Signs and beds have block models in 26.3 and 26.2 and match normally. In 1.21.11 and 1.21.1 they have none, so they're guessed from their particle texture like chests and need Chests and banners on. Gradient leaves out blocks whose model draws nothing, and takes the blocks Chests and banners covers, bells included, only while that filter is on.
 
 Custom tint code or unusual models can produce approximate colours. If a texture can't be read, the index can fall back to the block's map colour. Material sets use block-id naming rules, so a custom family can be incomplete.
 

@@ -23,7 +23,7 @@ Dye… opens a list of dyeable items in the target colour. Click one to get it. 
 | Face | Side picks the best of the four sides. Any picks the best of all six. Top, Bottom, North, South, West and East choose one face. Side is the default. |
 | Colour difference | OKLab is the default. CIEDE2000, CIE76, sRGB and Map colour are also available. A smaller ΔE means a closer match. The number has a different scale for each method. |
 | Viewing distance | Chooses how much texture detail matters. Drag or scroll the slider. It starts at 24 blocks. See [[Texture and viewing distance]]. |
-| Biome | Here uses where you stand. Chosen lets you pick a biome. All uses where you stand and shows tinted blocks' ranges. See [[Biome tints]]. |
+| Biome tint | Here uses where you stand. Chosen lets you pick a biome. All uses where you stand and shows tinted blocks' ranges. See [[Biome tints]]. |
 | Shading | Compares faces with the game's usual face darkening. It starts off. |
 | Find biome | Finds five biomes that bring a tinted target block closest to the last flat colour you matched. |
 | Grid | Shows the results as texture tiles instead of rows. |
