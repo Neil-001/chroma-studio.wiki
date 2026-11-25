@@ -70,7 +70,7 @@ Place loads a file from the export folder into Litematica or Forgematica, with o
 /chroma axiom gradient <x|y|z> <saved gradient>
 ```
 
-These need [[Axiom]] on 26.3 with Fabric. `block` makes Axiom's active block the Match target and opens Match. The others copy a script for Axiom's Script Brush, as Axiom script on the Palettes and Gradient tabs does. Palettes are named as the Palettes tab shows them, ignoring case. Put the From palette of `remap` in double quotes when its name has spaces. Without Axiom, each says to install it, and on NeoForge that Axiom runs on Fabric only. The Axiom page explains each script.
+These need [[Axiom]] on 26.3 with Fabric. `block` makes Axiom's active block the Match target and opens Match. The others copy a script for Axiom's Script Brush, as Axiom script on the Palettes and Gradient tabs does. Palettes are named as the Palettes tab shows them, ignoring case. Put the From palette of `remap` in double quotes when its name has spaces. Without Axiom, and on NeoForge, Chroma Studio doesn't add them. The Axiom page explains each script.
 
 ## Debug the index
 

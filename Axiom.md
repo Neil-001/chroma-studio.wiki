@@ -6,7 +6,7 @@ The tools change blocks only when you use them, and only through Axiom. Each str
 
 ## Install
 
-Put Chroma Studio, Axiom and Fabric API in the same Fabric instance's `mods` folder. Chroma Studio 1.3.0 was made with Axiom 6.1.5. Axiom has no NeoForge release, so on NeoForge, and on Fabric without Axiom, the Axiom controls are greyed out with the reason.
+Put Chroma Studio, Axiom and Fabric API in the same Fabric instance's `mods` folder. Chroma Studio 1.3.0 was made with Axiom 6.1.5. Axiom has no NeoForge release, so on NeoForge, and on Fabric without Axiom, Chroma Studio shows none of the Axiom controls, settings or commands. If Axiom is installed but its version isn't supported, or the tools stop after an error, the controls stay and are greyed out with the reason.
 
 Chroma Studio adds nothing on the server. To use Axiom's editor there, the server needs what Axiom itself needs.
 

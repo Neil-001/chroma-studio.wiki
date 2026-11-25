@@ -117,7 +117,7 @@ These lines appear on indexed block items in inventory tooltips. They use the cu
 |---|---|---|
 | Chroma Studio keys | | Key binds… opens the game's key binds at Chroma Studio, where Look up a block's recipe and the mod's other keys are set. |
 | Litematica placement | Where you look | Where you look or Where you stand. Looking falls back to your position when no block is in reach. |
-| Axiom hotbars in a hotbar fill | Off | Puts the blocks past the ninth into Axiom's hotbars, on 26.3 with Fabric. See [[Hotbar fill]]. Greyed out without Axiom, or with an Axiom whose hotbars Chroma Studio doesn't know. |
+| Axiom hotbars in a hotbar fill | Off | Puts the blocks past the ninth into Axiom's hotbars, on 26.3 with Fabric. See [[Hotbar fill]]. Shown only with Axiom. Greyed out with an Axiom whose hotbars Chroma Studio doesn't know. |
 
 The [[Axiom]] palette brush also keeps its last palette, mode, From, Match, radius and Whole build in the settings file, without rows of their own. Reset and Undo for Integrations cover those too.
 
