@@ -75,19 +75,21 @@ A build bigger than 100,000 blocks takes only the part nearest where you clicked
 
 ## Gradient tool
 
-![The gradient tool: right-clicks at the top and the foot of a brick tower lay the Tower gradient down it, and Apply changes 251 blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-two-ends.gif)
+![The gradient tool previews a gradient across a wall, swaps the ends, then applies and undoes the change.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-two-ends.gif)
 
-Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way.
+Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way. The steps along the top of the panel show which end comes next, and the strip under the list shows the steps from start to end in the order they'll be painted.
 
-The Gradient tab's gradient shows in the list once you've opened that tab this session. When the chosen gradient has fewer than two blocks the tool can use and the Gradient tab has no steps on show, the panel offers Open Gradient tab. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+The Gradient tab's gradient shows in the list once you've opened that tab this session. **Open Gradient tab** opens that tab to make or change one. A gradient with fewer than two blocks the tool can use is marked in the list and can't be applied. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+
+With both ends set, the panel says how many blocks will change, how many already have their step's block, and how long the gradient is. Hover the **(?)** after the count for more, such as whether it runs straight. After Apply, Undo in Axiom puts the blocks back.
 
 | Control | Choices | What it does |
 |---|---|---|
-| Blend | 0 to 100%, starting at 75% | How far neighbouring steps fade into each other. 0% gives hard bands. |
-| Reach | 1 to 64, starting at 16 | How far from the line between the ends a block can be and still change. |
-| Only blocks like the first | On | Changes only the material of the block you started on, with its stairs, slabs and walls. Off, the gradient also takes the ground and other materials joined to the build. |
+| Blend between steps | 0 to 100%, starting at 75% | How far neighbouring steps fade into each other. 0% gives hard bands. |
+| Reach from the line | 1 to 64 blocks, starting at 16 | How far from the line between the ends a block can be and still change. |
+| Only the first block's material | On | Changes only the material of the block you started on, with its stairs, slabs and walls. Off, the gradient also takes the ground and other materials joined to the build. |
 
-With Only blocks like the first, start on the build, not the ground. The gradient spreads through that material from every block of it on the straight line between the ends, so a band of trim across a wall doesn't cut the wall off. A part of that material that reaches the line only through another material stays as it is, and so does a build beyond a gap in the line. Blocks like the first are its material in every shape, such as stone bricks with their stairs, slabs and walls, and a glass with its pane.
+With Only the first block's material, start on the build, not the ground. The gradient spreads through that material from every block of it on the straight line between the ends, so a band of trim across a wall doesn't cut the wall off. A part of that material that reaches the line only through another material stays as it is, and so does a build beyond a gap in the line. Blocks like the first are its material in every shape, such as stone bricks with their stairs, slabs and walls, and a glass with its pane.
 
 When the two ends are nearly in line, within about 20° of straight across or straight up, the gradient runs straight, so its bands lie square to the build. Ends further off line keep the slant. Blocks past either end stay as they are.
 
