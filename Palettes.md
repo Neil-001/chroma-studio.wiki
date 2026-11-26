@@ -57,9 +57,9 @@ On Linux, the system dialogs for image and palette imports on 26.2, 1.21.11 and 
 
 ![Analyse's lightness strip and findings for the Medieval palette.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/06-analyse.jpg)
 
-Analyse replaces the entries with a lightness strip and findings. It looks for darks, highlights, lightness gaps, a hue harmony, chroma balance, an accent and texture variety. It also reports palettes with fewer than three or more than twelve entries.
+Analyse replaces the entries with the palette's blocks, darkest first, and a card for each finding. Point at a block to see its name. It looks for darks, highlights, lightness gaps, a hue harmony, chroma balance, an accent and texture variety. It also reports palettes with fewer than three or more than twelve entries.
 
-A finding with a suggested colour has Fix. It opens Match on that colour and a suitable filter, ready for you to choose a block. It doesn't edit the palette automatically. Size findings have no suggested colour or Fix button.
+Point at a finding to dim the blocks it isn't about. Findings about darks, highlights or the accent show the block concerned, an arrow and the suggested colour, with a line saying whether to go lighter or darker. Find blocks opens Match on the suggested colour and a suitable filter, ready for you to choose a block. It doesn't edit the palette automatically. Size findings have no suggested colour or Find blocks button.
 
 Show on Explore outlines the palette's blocks on [[Explore]]. Back or Escape returns to the entries. Analyse treats each entry equally, regardless of its weight.
 
