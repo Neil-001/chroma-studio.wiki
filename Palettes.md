@@ -67,11 +67,13 @@ Show on Explore outlines the palette's blocks on [[Explore]]. Back or Escape ret
 
 ![The Medieval palette drawn as a 3D wall.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/05-diorama.jpg)
 
-Diorama replaces the entries with a 16 by 9 wall, one block deep. Flat tiles the selected face textures. 3D draws the block models. Drag the 3D view to turn it: the wall follows the cursor, so dragging down shows more of its top and dragging right brings its left side round.
+Diorama replaces the entries with a 16 by 9 wall, one block deep. Flat tiles the selected face textures. 3D draws the block models. Drag the 3D view to turn it: the wall follows the cursor, so dragging down shows more of its top and dragging right brings its left side round. Double-click it to return to the starting angle.
+
+The legend beside the wall lists each block's share of the wall, largest first. Point at a legend entry in either view to see its name, share and block count. In Flat view you can also point at a wall tile. All tiles of that block gain an outline and the others dim.
 
 The 3D view is orthographic by default, with far blocks as big as near ones. Set Diorama projection to Perspective in [[Settings]] to draw near blocks bigger and far ones smaller, with a field of view of 50°. The wall sits a little further back in that view, so its near end stays in the picture. The flat view doesn't change.
 
-Noise clusters makes patches of similar blocks. Height gradient runs through the palette order from bottom to top. Random dither mixes blocks throughout the wall. All three respect weights. Reroll changes the arrangement.
+Noise clusters makes patches of similar blocks. Height gradient runs through the palette order from bottom to top. Random dither mixes blocks throughout the wall. All three respect weights. Click the layout button for the next layout or right-click it for the previous one. Reroll changes the arrangement.
 
 Export opens the export dialog with this layout and arrangement. Keep its dimensions to reproduce the wall. Back or Escape returns to the entries.
 
