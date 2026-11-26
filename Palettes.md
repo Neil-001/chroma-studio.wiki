@@ -35,7 +35,7 @@ The preview under the controls shows the blocks Generate will save, ordered by h
 
 Random fills in a random colour and harmony and updates the preview. It doesn't save anything until you press Generate. Small random hue changes make each Random differ.
 
-Generate chooses only blocks that pass all of the Match tab's filters, as [[Gradient]] does. If none pass, the preview says so and Generate stays greyed out until you loosen them. Image uses the default Full cubes only, Solid blocks only, Opaque blocks only and Survival blocks only filters in Settings, and Match's extra session filters don't apply to it. Both use the settings' face, viewing distance, biome, colour difference and shading. Side uses North in these tools. Any compares candidate faces but uses Top when reading a held block's colour. Each block id appears at most once, so the answer can have fewer blocks than requested.
+Generate chooses only blocks that pass all of the Match tab's filters, as [[Gradient]] does. If none pass, the preview says so and Generate stays greyed out until you loosen them. Generate and Image use the settings' face, viewing distance, biome, colour difference and shading to rank eligible blocks. Side uses North in these tools. Any compares candidate faces but uses Top when reading a held block's colour. Each block id appears at most once, so the answer can have fewer blocks than requested.
 
 ## Capture
 
@@ -51,7 +51,11 @@ You can also give six absolute integer coordinates with `/chroma capture x1 y1 z
 
 Image opens a file picker through Browse… or takes a file path in its File field. It accepts PNG, JPEG, GIF and BMP. Type a path if the system dialog doesn't open.
 
-It groups the image's main colours and matches them to blocks. Colours starts at six and allows 2 to 32. Pixels less than half opaque are ignored. The new palette takes the image's file name.
+Image groups the main colours in pixels that are at least half opaque. Palette size starts at six and allows 2 to 32. Image uses every active [[Match]] filter, just like Generate and [[Gradient]]. The dialog shows the number of active filters. If no blocks qualify, loosen the filters in Match.
+
+The preview shows the image and its matched blocks. Each swatch pairs the image colour on the left with the block colour on the right. Each row rates the match as Close, Fair or Loose. Point at a row or a colour in the strip to see both hex values and the colour difference (ΔE). Scroll the list to see more matches.
+
+The palette name starts as the file name. You can edit it before choosing Create palette. The button becomes available when the dialog shows a valid preview. If the image cannot be read, the file field turns red and the dialog explains why.
 
 On Linux, the system dialogs for image and palette imports on 26.2, 1.21.11 and 1.21.1 need a dialog program such as zenity or kdialog. The path fields work on every version.
 
