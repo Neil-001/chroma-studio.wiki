@@ -36,7 +36,9 @@ The window also saves its position, width, height and fullscreen mode without se
 
 Every other colour in the window comes from the one base colour: the title bar, panels, rows, borders and muted text. Text is near-black on a light colour and near-white on a dark one, so it stays readable whatever you pick. Buttons, text fields and tooltips are Minecraft's own and keep their look.
 
-The Custom colour row opens a small picker with a colour square, a hue bar and Hex, RGB and HSL fields. The window and the settings screen change as you pick. A fullscreen window keeps Minecraft's blurred backdrop on Default and fills with the window colour on the others.
+The Custom colour row opens a small picker with a colour square, a hue bar and Hex, RGB and HSV fields. The window and the settings screen change as you pick, while the picker keeps its own dark frame so it stays readable. Old and New swatches compare the starting colour with the new one, and clicking Old goes back to it. After you click the square, the arrow keys move its marker and Page Up and Page Down change the hue. Hold Shift for bigger steps. A fullscreen window keeps Minecraft's blurred backdrop on Default and fills with the window colour on the others.
+
+A field you type in shows its format below. A value it can't read turns red with a note, and Done stays greyed until you fix it. Done or Enter keeps the new colour. Cancel or Escape restores the colour you started with. Clicking outside the picker leaves it open.
 
 ## Matching
 
