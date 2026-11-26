@@ -164,7 +164,7 @@ The Axiom button in Match's hex row makes Axiom's active block, the one its tool
 
 ## Script Brush scripts
 
-![The Axiom script dialog for the Medieval palette: Mode, From and Match, what the script changes, its size, and the server warning above Copy.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
+![The Axiom script dialog for the Medieval palette: Mode, From and Match, what the script changes, its length against the server limit with what to do about it, and the rules below a line.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
 
 Axiom's Script Brush runs a small script for each block it touches. Press **Axiom script** in the Palettes toolbar or along the bottom of the Gradient tab, choose the options, and press Copy. Then open the Script Brush in Axiom's editor and paste the script into it.
 
@@ -182,9 +182,9 @@ Paint air lets a script fill air and cave air. It starts off for a gradient and 
 
 A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. Within the brush, it paints every solid full block it doesn't leave alone, logs included, on any build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
 
-The dialog says what the script changes, its size, and, under Details, the rules it follows. Two limits:
+The dialog says what the script changes and how long it is, then lists the rules it follows below a line. Scroll through the details if the list is too long to fit. Two limits:
 
-- **Servers.** A server can refuse a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Every scatter and gradient script is longer, and so are most recolour scripts. The dialog warns above Copy when a script is over. A From palette sampled from your build makes a recolour script much shorter. The palette brush and the gradient tool have no such limit.
+- **Servers.** A server can refuse a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Every scatter and gradient script is longer, and so are most recolour scripts. When a script is over, the dialog shows its length in orange with what to do instead. A From palette sampled from your build makes a recolour script much shorter. The palette brush and the gradient tool have no such limit.
 - **Clipboard.** A script over 40 KB is too long to copy safely, so Copy is greyed out. Choose a From palette or a smaller palette.
 
 `/chroma axiom recolour <palette>`, `remap "<from palette>" <to palette>`, `scatter <palette>` and `gradient <x|y|z> <saved gradient>` copy the same scripts. Recolour and remap use Keep shading. See [[Keys and commands]].
