@@ -97,7 +97,7 @@ The blend scatters the next step's blocks in a fixed pattern, so the same build,
 
 ## Shade brush
 
-![The shade brush on a stone brick wall: a darker stroke along its foot, then a lighter stroke along its top.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-wall.gif)
+![The shade brush darkens stone bricks. Undo restores the wall.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-wall.gif)
 
 Each block the brush touches becomes its next shade darker or lighter: a block close to it in hue and texture, mined with the same tool. Stone bricks darken to tuff bricks, then deepslate bricks, and lighten to polished andesite, then smooth stone. Brushing again steps again. Brushing the other way usually steps back. A plain block never turns mossy, cracked, chiseled or infested. Stairs, slabs, walls and fences keep their shape, facing and half.
 
