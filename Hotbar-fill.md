@@ -40,6 +40,4 @@ Press Undo in the hotbar dialog to restore every slot the last fill touched, wha
 
 Undo restores the saved contents of those slots, so it also replaces items you move into them after the fill. It doesn't collect what the fill dropped. Those items stay on the ground, and you pick them up as usual once you have room.
 
-![The hotbar strip names the blocks just filled into its slots.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/08-eyedropper.jpg)
-
-A strip above the hotbar names each filled slot for a few seconds, then fades. When the palette had more than nine blocks, its first line says where the rest went: by the Shulker boxes choice, or into Axiom's hotbars.
+A notice at the top of the screen says how many blocks went into the hotbar, then fades. Scroll the hotbar to see each block's name. When a palette fills Axiom's hotbars, the notice names the hotbars that took the rest. The fill dialog reports where the rest went otherwise.

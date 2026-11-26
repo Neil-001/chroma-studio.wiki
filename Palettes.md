@@ -39,7 +39,9 @@ Generate chooses only blocks that pass all of the Match tab's filters, as [[Grad
 
 ## Capture
 
-Capture closes the window. Press X on the first corner and the opposite corner of a box. An outline shows the box while you aim. If you point at no block, the corner is your own block position.
+Capture closes the window. Press X on the first corner and the opposite corner of a box. An outline shows the box while you aim, a blue outline marks the first corner, and the prompt at the top shows the box's size. If you point at no block, the prompt says so and the corner is your own block position.
+
+When the capture finishes, Palettes opens on the new palette. The confirmation waits until you close the window, and gives the box size and the key that opens it again.
 
 Capture counts the block states in loaded chunks inside the inclusive box, leaving out air. It keeps the twelve most common by default. Captured blocks in Settings allows 1 to 64. Weights express their relative frequency, rather than their raw counts. State properties stay as placed.
 

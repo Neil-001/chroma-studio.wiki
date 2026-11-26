@@ -6,7 +6,7 @@ The eyedropper reads a block's indexed texture, while the screen picker reads th
 
 Look at a block within reach and press X. The mod reads the face you hit, the state as placed and the tint at that position. It makes that face the Match target and copies the average colour's hex code.
 
-The readout shows the block name, differing state properties, face and hex. It lasts four seconds by default. Change Readout time in [[Settings]] to keep it longer.
+The readout at the top of the screen shows the block, a swatch of the colour, the name, differing state properties, the face and the hex code, and says when the hex was copied. It lasts four seconds by default and pauses while a screen covers it. Change Readout time in [[Settings]] to keep it longer.
 
 Shift and X also opens Match. The Block button in Match closes the window and makes the next successful X press bring it back.
 
@@ -18,7 +18,7 @@ In [[Axiom]]'s editor, which hides the crosshair, X reads the block under the mo
 
 ## Screen picker
 
-Press Screen in Match. The Chroma window steps aside. Move the cursor to see a magnifier and hex preview, then left-click to choose the colour. Escape or another mouse button cancels.
+Press Screen in Match. The Chroma window steps aside. A reticle marks the pointer, and a magnifier beside it outlines the pixels the picker averages and shows their hex code. Left-click to choose the colour. Escape or another mouse button cancels.
 
 The picker averages a 3 by 3 square of physical screen pixels. It reads the last displayed frame, so lighting, shaders and anything visible there can affect the result. Use it to match the appearance of a build in its lighting. Use X to match the block texture itself.
 
