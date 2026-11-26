@@ -2,27 +2,30 @@ Settings controls the window, matching defaults, index and palette tools.
 
 Open it with the cog at the top-right of the Chroma screen, from Mod Menu on Fabric, or from the mod list's Config button on NeoForge.
 
-The search bar at the top filters the rows as you type. It looks in each setting's name and its tooltip, and every word has to be there. A group's heading stays while any of its rows match. Escape clears the search, and closes the screen when there is nothing to clear.
+The search bar at the top filters the rows as you type. It looks in each setting's name and its tooltip, and every word has to be there. A group's heading stays while any of its rows match, and a line under the results counts them. The × button or Escape clears the search. Escape closes the screen when there is nothing to clear.
 
-Each group has Undo and Reset. Reset puts the group back to its defaults. Undo puts it back to what it was when you opened the screen, and is greyed while nothing in the group has changed. Reset all and Undo all at the bottom do the same for every setting. Reset all asks first. Neither touches Minecraft's key binds.
+The button beside the search bar names the group that fills most of the list. Click it to jump to another group.
 
-Changes apply straight away and save when the settings screen closes. Right-click an option to step backward. In this scrolling list the wheel always scrolls. Click into a number first to change it with the wheel.
+Each group has Undo and Reset. Reset puts the group back to its defaults, and is greyed while every row shown in the group already matches them. Undo puts it back to what it was when you opened the screen, and is greyed while nothing in the group has changed. A blue bar and the word changed mark a row that differs from its default. Reset all and Undo all at the bottom do the same for every setting. Reset all lists the changed settings and asks first. Neither touches Minecraft's key binds.
 
-Key binds… opens Minecraft's key binding screen at Chroma Studio. [[Keys and commands]] lists the defaults.
+Changes apply straight away and save when the settings screen closes. Hover a control for what it does. Right-click an option to step backward. In this scrolling list the wheel always scrolls, one row at a time. Click into a number first to change it with the wheel. Each number shows its range beside the field.
+
+Key binds… on the first row opens Minecraft's key binding screen at Chroma Studio. [[Keys and commands]] lists the defaults.
 
 ## Keys and window
 
 | Setting | Default | What it does |
 |---|---|---|
+| Chroma Studio keys | | Key binds… opens the game's key binds at Chroma Studio, where Look up a block's recipe and the mod's other keys are set. |
 | Remember the window | On | Restores position, size and mode. |
 | Start tab | Match | First tab opened in a session. Later openings use the last tab. |
 | Pinned window opacity | 0.8 | Opacity from 0.2 to 1. |
 | Pin and fullscreen buttons | Default | Default puts the fullscreen button next to close. Flipped puts the pin button there instead. |
 | Window colour | Default | Default, Warm, Vanilla, Dark or Custom. Colours the window, a pinned tab and this screen. |
-| Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. Greyed unless Window colour is Custom. |
+| Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. While Window colour isn't Custom, the button reads Use custom… and switches Window colour to Custom first. |
 | Colour sliders | OKLCH | OKLCH, RGB or HSL. The space of the sliders on Match. The RGB or HSL field shows OKLCH instead. Matching doesn't change. |
 
-The window also saves its position, width, height and fullscreen mode without separate rows. Their defaults are centred, 400 by 220 GUI pixels and windowed. Reset and Undo for Keys and window cover those too.
+The window also saves its position, width, height and fullscreen mode without separate rows. Their defaults are centred, 400 by 220 GUI pixels and windowed. Reset and Undo for Keys and window cover those too, though they don't make Reset light up.
 
 ### Window colour
 
@@ -38,7 +41,7 @@ Every other colour in the window comes from the one base colour: the title bar, 
 
 The Custom colour row opens a small picker with a colour square, a hue bar and Hex, RGB and HSV fields. The window and the settings screen change as you pick, while the picker keeps its own dark frame so it stays readable. Old and New swatches compare the starting colour with the new one, and clicking Old goes back to it. After you click the square, the arrow keys move its marker and Page Up and Page Down change the hue. Hold Shift for bigger steps. A fullscreen window keeps Minecraft's blurred backdrop on Default and fills with the window colour on the others.
 
-A field you type in shows its format below. A value it can't read turns red with a note, and Done stays greyed until you fix it. Done or Enter keeps the new colour. Cancel or Escape restores the colour you started with. Clicking outside the picker leaves it open.
+A field you type in shows its format below. A value it can't read turns red with a note, and Done stays greyed until you fix it. Done or Enter keeps the new colour. Cancel or Escape restores the colour you started with. If you opened the picker with Use custom…, the window stays on Custom. Use Undo in Keys and window to restore the theme you had when you opened Settings. Clicking outside the picker leaves it open.
 
 ## Matching
 
@@ -117,7 +120,6 @@ These lines appear on indexed block items in inventory tooltips. They use the cu
 
 | Setting | Default | What it does |
 |---|---|---|
-| Chroma Studio keys | | Key binds… opens the game's key binds at Chroma Studio, where Look up a block's recipe and the mod's other keys are set. |
 | Litematica placement | Where you look | Where you look or Where you stand. Looking falls back to your position when no block is in reach. |
 | Axiom hotbars in a hotbar fill | Off | Puts the blocks past the ninth into Axiom's hotbars, on 26.3 with Fabric. See [[Hotbar fill]]. Shown only with Axiom. Greyed out with an Axiom whose hotbars Chroma Studio doesn't know. |
 
