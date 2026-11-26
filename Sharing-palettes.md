@@ -2,7 +2,7 @@ Share copies a palette as one line of text, while its JSON file also keeps tags 
 
 ## Share strings
 
-Press Share in Palettes. Send the copied line to someone. They open Import, paste it and press Import. The result is an editable palette.
+Press Share in Palettes. Send the copied line to someone. They open Import and paste it, with Paste or the usual paste key. The dialog shows the palette's name and block count once it reads the string, or says what's wrong. Import stays greyed out until the field holds a readable share string or a file path. Press it to add the palette as an editable one.
 
 ```
 chroma1:stone,andesite*3,oak_log[axis=y]/Castle
@@ -34,7 +34,7 @@ The chain block is `minecraft:chain` on 1.21.1 and `minecraft:iron_chain` on the
 
 Your palettes save automatically in `<game>/config/chromastudio/palettes/`, one JSON file each. Names are based on the palette name, with a numbered suffix when needed. Copy a file to share all its entries, weights, tags and notes. Back up the whole folder to keep your palettes.
 
-Import takes a JSON file's path, or Browse… opens the system file dialog. On Linux, see [[Palettes]] if the dialog doesn't open. Paste a share string into the field, rather than the contents of a JSON file. There is no separate JSON export button. Use the palette's saved file.
+Import takes a JSON file's path, or Choose file… opens the system file dialog. On Linux, see [[Palettes]] if the dialog doesn't open. Paste a share string into the field, rather than the contents of a JSON file. There is no separate JSON export button. Use the palette's saved file.
 
 A file looks like this:
 
