@@ -126,9 +126,9 @@ Choose **Brush** and sweep over the blocks you want, or **Whole build** and righ
 
 Stairs, slabs, walls and other shapes count as their material's full block. Air, liquids and blocks that hold items or text never count.
 
-The panel lists the sample, most common first, with each block's count and share. Press **x** beside a block to leave it out. It stays out until you put it back from the Left out list or press Clear.
+The panel lists the sample, most common first, with each block's count and share. The list keeps its order while you hold the button and sorts again when you let go. Hover a block in the list to show where it is in the world. Untick a block, or click its name, to leave it out of the palette. It stays in the list, greyed, and shows red in the world until you tick it again or press Clear.
 
-Type a name and press **Save as palette**. Each block's weight is its count, scaled down to fit when a block was counted more than 999 times, and every block keeps at least 1, so a rare accent isn't lost. Saving never replaces a palette: a name already in use gets another. **Open in Chroma Studio** saves first if needed and shows the palette on the [[Palettes]] tab. Clear empties the sample and keeps what you saved.
+Type a name and press **Save as palette**. Each block's weight is its count, scaled down to fit when a block was counted more than 999 times, and every block keeps at least 1, so a rare accent isn't lost. Saving never replaces a palette: a name already in use gets another. **Open in Chroma Studio** saves first if needed and shows the palette on the [[Palettes]] tab. Clear empties the sample and keeps what you saved. Undo, which appears after Clear, brings the sample back until you sample again.
 
 The sample stays while you switch tools. In another world or dimension, it starts over with the first block you sample there.
 
