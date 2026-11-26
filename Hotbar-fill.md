@@ -16,7 +16,7 @@ Shulker boxes in the dialog chooses where the blocks past the ninth go. It is th
 
 A shulker box needs a free slot too. One that has none is dropped at your feet with its blocks inside.
 
-In 1.3.0, the dialog shows a row for each place the blocks go with its count, and warns above Fill when some may drop at your feet. Its Overflow controls are greyed out for a fill of nine blocks or fewer.
+In 1.3.0, the dialog shows a row for each place the blocks go, with its count and the blocks themselves. Hover a block for its name. Blocks that may drop at your feet get a row of their own and a warning. For a fill of nine blocks or fewer, the overflow settings are greyed out.
 
 The reply says how many blocks went into the hotbar, into slots and into boxes, and how many blocks or boxes were dropped.
 
@@ -26,9 +26,9 @@ For operators in survival, it sends `/item replace` commands as the player, and 
 
 ## Axiom's hotbars
 
-With [[Axiom]] on 26.3 with Fabric, a fill can put the blocks past the ninth into Axiom's extra hotbars instead. Turn on Axiom hotbars under Overflow in the fill dialog, or Axiom hotbars in a hotbar fill in [[Settings]]. It starts off.
+With [[Axiom]] on 26.3 with Fabric, a fill can put the blocks past the ninth into Axiom's extra hotbars instead. Turn on Axiom hotbars in the fill dialog, or Axiom hotbars in a hotbar fill in [[Settings]]. It starts off.
 
-The first nine blocks go into the hotbar you hold, and the rest nine to each into the Axiom hotbars after it. The dialog names those hotbars, and warns above Fill when it will replace what some of their slots hold. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll. Undo puts back what the fill replaced, even after you have switched to another hotbar.
+The first nine blocks go into the hotbar you hold, and the rest nine to each into the Axiom hotbars after it. The dialog names those hotbars and notes that shulker boxes are off. It warns when the fill will replace something other than the block it would put in a slot. To reach them, open Axiom's menu with its key, Left Alt by default, and scroll. Undo puts back what the fill replaced, even after you have switched to another hotbar.
 
 It needs creative mode, and Axiom must be on in this world, as on a server that allows Axiom's hotbars. With an Axiom version whose hotbars Chroma Studio doesn't know, the option is greyed out and the blocks past the ninth go by the Shulker boxes choice.
 
@@ -36,7 +36,7 @@ If Axiom's hotbars stop taking changes partway, Chroma Studio puts back what it 
 
 ## Undo
 
-Press Undo in the hotbar dialog to restore every slot the last fill touched, whatever the Shulker boxes choice. That includes the slots it used for blocks and shulker boxes, and a stack `/give` added to. Only the most recent fill can be undone, including one that failed partway and couldn't put everything back. Leaving the world forgets it. Undo still needs creative mode or operator rights, and for Axiom's hotbars, creative mode and Axiom on in this world.
+Press Undo in the hotbar dialog to restore every slot the last fill touched, whatever the Shulker boxes choice. That includes the slots it used for blocks and shulker boxes, and a stack `/give` added to. The reply says whether your inventory was restored too. Only the most recent fill can be undone, including one that failed partway and couldn't put everything back. Leaving the world forgets it. Undo still needs creative mode or operator rights, and for Axiom's hotbars, creative mode and Axiom on in this world.
 
 Undo restores the saved contents of those slots, so it also replaces items you move into them after the fill. It doesn't collect what the fill dropped. Those items stay on the ground, and you pick them up as usual once you have room.
 

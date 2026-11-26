@@ -197,9 +197,9 @@ The dialog says what the script changes and how long it is, then lists the rules
 
 ## Hotbar fills into Axiom's hotbars
 
-A hotbar fill can put a palette or gradient's blocks past the ninth into the Axiom hotbars after the one you hold, nine to each. Turn on Axiom hotbars under Overflow in the fill dialog, or in [[Settings]]. See [[Hotbar fill]].
+A hotbar fill can put a palette or gradient's blocks past the ninth into the Axiom hotbars after the one you hold, nine to each. Turn on Axiom hotbars in the fill dialog, or in [[Settings]]. See [[Hotbar fill]].
 
-![The fill dialog for a 25-block palette with Axiom hotbars on: 9 blocks to the hotbar and 16 to Axiom hotbars 2 to 3.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
+![The fill dialog shows nine blocks going to the current hotbar and five to Axiom hotbar 2.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
 
 ## Import an exported schematic
 
