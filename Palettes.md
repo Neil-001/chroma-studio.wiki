@@ -6,7 +6,7 @@ Palettes keeps ordered block lists and gives you tools to make, inspect and use 
 
 Your palettes sit above the Presets section on the left. Type in the search field above the list to keep only the palettes and presets whose name or tags contain every word you type. Case doesn't matter. The list says No palettes match when none do. A palette the search hides stays selected.
 
-New starts an empty palette. Rename changes its name. Each palette needs its own name, so the name dialog refuses an empty name or one another of your palettes uses, ignoring case. Delete asks before removing the palette and its file. Import reads a [[share string or JSON file|Sharing palettes]]. Share copies a share string. Copy makes an editable copy.
+New starts an empty palette. Rename changes its name. Each palette needs its own name, so the name dialog refuses an empty name or one another of your palettes uses, ignoring case. Delete shows the palette’s name and block count before removing it and its file. Cancel has focus when the question opens, so pressing Enter immediately keeps the palette. Import reads a [[share string or JSON file|Sharing palettes]]. Share copies a share string. Copy makes an editable copy.
 
 The ten presets are Medieval, Gothic, Rustic wood, Modern clean, Desert, Nether, End, Ocean, Cherry and Industrial. They are read-only. Copy one to change it.
 

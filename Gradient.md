@@ -63,11 +63,11 @@ Your choice stays while you swap other steps, and when you close and reopen the 
 
 ## Save and load
 
-Saved… opens your saved gradients. Since Chroma Studio 1.2.0, type a name and press Save gradient to keep the gradient as it is now: its stops, its choices, the Kind filter, and the block on every step, with the ones you swapped in. The strip beside the name previews the gradient. If the name is taken, the matching row lights up and the button reads Replace gradient. Confirming saves the gradient shown when the confirmation opened. Save gradient is greyed out while the blocks are being chosen or the name is empty.
+Saved… opens your saved gradients. Since Chroma Studio 1.2.0, type a name and press Save gradient to keep the gradient as it is now: its stops, its choices, the Kind filter, and the block on every step, with the ones you swapped in. The strip beside the name previews the gradient. If the name is taken, the matching row lights up and the button reads Replace gradient. The confirmation shows the saved and current gradients side by side. Confirming saves the gradient shown when the confirmation opened. Save gradient is greyed out while the blocks are being chosen or the name is empty.
 
 Click a saved gradient to load it. It comes back with the very blocks it was saved with, even if your filters or settings have changed since. Your swaps keep their white corner. Change the stops, the steps or a setting afterwards and the steps are chosen again, and your swaps clear as in [Swap a step](#swap-a-step). A block that is no longer in the game makes the gradient choose its blocks again on load.
 
-Right-click a saved gradient, or press the cross that shows when you point at it, to delete it. Point at a shortened name to read it below the list. If it doesn’t fit there, a tooltip shows the full name. Saved gradients are kept in `config/chromastudio/gradients.json`. Other mods can read them through Chroma Studio's API.
+Right-click a saved gradient, or press the cross that shows when you point at it, to delete it. Both the delete and replace questions start with Cancel selected. Cancel, Escape, the close button, or a click outside the question inside the Chroma window returns to the list and keeps the name you typed. Point at a shortened name to read it below the list. If it doesn’t fit there, a tooltip shows the full name. Saved gradients are kept in `config/chromastudio/gradients.json`. Other mods can read them through Chroma Studio's API.
 
 ## Use it
 
