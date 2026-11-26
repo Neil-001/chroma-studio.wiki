@@ -14,19 +14,21 @@ Click the item slot to match the block in your hand. Scroll over the slot to ste
 
 Block closes the window so you can point at a block and press X. The window returns on that block's face. Screen lets you click a colour in the game picture. [[Eyedropper and screen picker]] explains the difference. On 26.3 with Fabric and Axiom, the Axiom button at the end of the hex row matches [[Axiom's active block|Axiom#axioms-active-block-in-match]].
 
-Dye… opens a list of dyeable items in the target colour. Click one to get it. It needs creative mode or operator rights. The list includes leather armour, leather horse armour and wolf armour, plus items other mods put in `minecraft:dyeable`.
+Dye… opens a list of dyeable items in the target colour, which its first line names. Click one to get it. It needs creative mode or operator rights. The list includes leather armour, leather horse armour and wolf armour, plus items other mods put in `minecraft:dyeable`.
 
 ## How to compare
+
+The face, colour difference and biome tint buttons show their names, such as Face: Side, when the row has room. In longer languages they show only the value.
 
 | Control | What it does |
 |---|---|
 | Face | Side picks the best of the four sides. Any picks the best of all six. Top, Bottom, North, South, West and East choose one face. Side is the default. |
 | Colour difference | OKLab is the default. CIEDE2000, CIE76, sRGB and Map colour are also available. A smaller ΔE means a closer match. The number has a different scale for each method. |
-| Viewing distance | Chooses how much texture detail matters. Drag or scroll the slider. It starts at 24 blocks. See [[Texture and viewing distance]]. |
-| Biome tint | Here uses where you stand. Chosen lets you pick a biome. All uses where you stand and shows tinted blocks' ranges. See [[Biome tints]]. |
+| Viewing distance | Chooses how much texture detail matters. Drag or scroll the slider. It reads 24 blocks away at first. See [[Texture and viewing distance]]. |
+| Biome tint | Here uses where you stand. Chosen lets you pick a biome. The biome button shows it; clicking the button switches to Chosen and opens the list. All uses where you stand and shows tinted blocks' ranges. See [[Biome tints]]. |
 | Shading | Compares faces with the game's usual face darkening. It starts off. |
 | Find biome | Finds five biomes that bring a tinted target block closest to the last flat colour you matched. |
-| Grid | Shows the results as texture tiles instead of rows. |
+| Grid | Shows the results as texture tiles with block icons and colour differences instead of rows. |
 
 ## Filters
 
@@ -36,7 +38,9 @@ On 1.21.1, Shelf has no matches because that version has no shelves. It has no p
 
 Cube lists full cubes. Solid lists blocks you can't walk through. Opaque lists blocks you can't see through. These start off unless you change their defaults in Settings.
 
-More… opens the remaining filters. Its button lights up while one of them narrows the results.
+More… opens the remaining filters. Its button lights up and counts them, such as More… (2), while they narrow the results.
+
+More…, Dye…, Find biome and the biome list open above the results. At least two rows stay visible below and update as you change settings. Press Escape or × to close a panel.
 
 | Filter | Choices |
 |---|---|
@@ -71,7 +75,7 @@ The list starts at twelve results. Settings allows 3 to 60. It normally keeps on
 | R while hovering | Opens its recipe in an installed recipe viewer |
 | Arrow beside the row | Opens its material set |
 
-Adding to a preset or with no palette selected starts an editable palette. Getting an item doesn't reproduce every state property, such as a log's placed orientation.
+The line under the results says which palette + adds to, or that it starts a new one for a preset. Adding with no palette selected also starts an editable palette. When Analyse's Find blocks opens Match, that line also links back to the palette. Getting an item doesn't reproduce every state property, such as a log's placed orientation.
 
 ## Material sets
 
