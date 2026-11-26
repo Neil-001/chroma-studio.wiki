@@ -101,18 +101,18 @@ The blend scatters the next step's blocks in a fixed pattern, so the same build,
 
 Each block the brush touches becomes its next shade darker or lighter: a block close to it in hue and texture, mined with the same tool. Stone bricks darken to tuff bricks, then deepslate bricks, and lighten to polished andesite, then smooth stone. Brushing again steps again. Brushing the other way usually steps back. A plain block never turns mossy, cracked, chiseled or infested. Stairs, slabs, walls and fences keep their shape, facing and half.
 
-Point at a block to see in the status line what it becomes, or why it stays.
+Point at a block to see it under Pointed block, beside the block it becomes or why it stays. Last stroke below it counts the blocks your last stroke changed.
 
 | Control | Choices | What it does |
 |---|---|---|
 | Darker or Lighter | Darker | The way each stroke shades. |
 | Radius | 0 to 16, starting at 3 | The brush's size. |
-| Step | 1 to 5, starting at 3 | How far each stroke shades. A small step stays closest to the block's own colour and texture. |
-| Strength | 10 to 100%, starting at 100% | The share of blocks under the brush a stroke changes. Below 100%, strokes blend like an airbrush. |
-| Shades | Any building block, or a palette | The blocks it may use. A palette keeps the shading to your build's materials. |
+| Shade step | 1 to 5, starting at 3 | How far each stroke shades. A small step stays closest to the block's own colour and texture. |
+| Coverage | 10 to 100%, starting at 100% | The share of blocks under the brush a stroke changes. Below 100%, strokes blend like an airbrush. |
+| Palette | Any building block, or one of your palettes | The blocks it may use. A palette keeps the shading to your build's materials. |
 | Block shapes | All | The shapes it changes: Block, Slab, Stairs, Wall, Fence and Fence gate. |
 
-Any building block means plain blocks from the Building blocks and Coloured blocks tabs, without lights, storage blocks such as blocks of iron or coal, copper that weathers, blocks that fall, and chiseled blocks. With Shades set to a palette, a step goes to the palette's next block that way, however far, as long as the hue stays close: with Desert, sandstone darkens to yellow terracotta.
+Any building block means plain blocks from the Building blocks and Coloured blocks tabs, without lights, storage blocks such as blocks of iron or coal, copper that weathers, blocks that fall, and chiseled blocks. With Palette set to one of your palettes, a step goes to the palette's next block that way, however far, as long as the hue stays close: with Desert, sandstone darkens to yellow terracotta.
 
 The brush leaves these as they are: air, liquids, the ground, see-through blocks, doors, trapdoors, blocks that hold items, and full blocks that face a way, such as logs, pillars and glazed terracotta. It also leaves a block with no shade close enough that way, and a waterlogged block whose shade can't keep the water. The tool's choices last for the game session.
 
@@ -148,7 +148,7 @@ The tools never ignore a mask. If Chroma Studio can't read the masks, or a mask 
 - A Lua mask script that doesn't compile stops the tools too, though Axiom's own brushes then go unmasked. Fix the script, or use the Mask tab.
 - An invalid expression on the Mask tab makes Axiom keep the last mask that worked, and the tools do the same.
 
-Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again. The shade brush's status line says when a mask keeps the block you point at out. It can't ask a Lua mask before the stroke, so under one the new shade's tooltip says the block changes if the mask's script allows it.
+Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again. The shade brush's preview says when a mask keeps the block you point at out. It can't ask a Lua mask before the stroke, so under one the preview says the block changes if the mask's script allows it.
 
 Axiom gives each run of a mask its own noise seed. A mask script that uses `getSimplexNoise` or `getVoronoiEdgeNoise` needs a seed of its own as the fourth argument, such as `getSimplexNoise(x*0.7, y*0.7, z*0.7, 42) > 0.5`. Without one it can answer differently each time it's checked, and the tools then refuse the stroke.
 
