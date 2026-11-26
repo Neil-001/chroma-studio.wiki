@@ -4,15 +4,15 @@ Palettes keeps ordered block lists and gives you tools to make, inspect and use 
 
 ## The list and entries
 
-Your palettes sit above the Presets section on the left. Type in the search field above the list to keep only the palettes and presets whose name or tags contain every word you type. Case doesn't matter. The list says No palettes match when none do. A palette the search hides stays selected.
+Your palettes sit above the Presets section on the left, each with its number of blocks. Type in the search field above the list to keep only the palettes and presets whose name or tags contain every word you type. Case doesn't matter. The list says No palettes match when none do. A palette the search hides stays selected.
 
 New starts an empty palette. Rename changes its name. Each palette needs its own name, so the name dialog refuses an empty name or one another of your palettes uses, ignoring case. Delete shows the palette’s name and block count before removing it and its file. Cancel has focus when the question opens, so pressing Enter immediately keeps the palette. Import reads a [[share string or JSON file|Sharing palettes]]. Share copies a share string. Copy makes an editable copy.
 
-The ten presets are Medieval, Gothic, Rustic wood, Modern clean, Desert, Nether, End, Ocean, Cherry and Industrial. They are read-only. Copy one to change it.
+The ten presets are Medieval, Gothic, Rustic wood, Modern clean, Desert, Nether, End, Ocean, Cherry and Industrial. The header marks presets Read-only when there is room for the badge. Press Copy to edit in the header, or Copy below the list, to change one.
 
-On the right, each entry shows its icon, name, state properties and colour. Use the arrows to move it up or down, its number to change the weight, or its remove button to delete it from the list. Weights start at 1. The spinner allows 1 to 999. The wheel scrolls the list, so click into a weight first to change it with the wheel. A weight of 3 makes a block occur about three times as often as one with weight 1 in a mixed wall or WorldEdit pattern.
+The header above the entries shows the palette's name, with a block count when space permits. Each entry shows its icon, name, state properties, colour, weight and share. Share is the entry's weight as a percentage of the palette's total. Use the arrows at the left of a row to move it up or down, the weight field to change its weight, or the remove button at the right to delete it from the list. Preset weights show as plain numbers. Weights start at 1. The spinner allows 1 to 999. The wheel scrolls the list, so click into a weight first to change it with the wheel. A weight of 3 makes a block occur about three times as often as one with weight 1 in a mixed wall or WorldEdit pattern.
 
-Enter tags separated by commas and any notes you want to keep. Edits save automatically. Names, tags and notes can be any length. Unknown blocks stay in a palette so you can bring it back to a game that has them. Exports leave those blocks out and report them.
+Enter tags separated by commas in Tags and anything you want to keep in Notes. Hover a field to read all of it. Edits save automatically. Names, tags and notes can be any length. Unknown blocks stay in a palette so you can bring it back to a game that has them. Exports leave those blocks out and report them.
 
 Add blocks with + on a Match result. Adding while a preset is selected starts an editable palette. See [[Sharing palettes]] for the saved files.
 
@@ -89,4 +89,4 @@ Export opens the export dialog with this layout and arrangement. Keep its dimens
 
 Export opens [[Export and Litematica]]. WorldEdit opens the [[WorldEdit]] command builder. Hotbar opens [[Hotbar fill]] with Fill and Undo. On 26.3 with Fabric and Axiom, Axiom script makes a script for Axiom's Script Brush from the palette. See [[Axiom]].
 
-At narrow window sizes, the toolbar uses icons. Hover one for its name. Controls that can't apply stay visible with a tooltip explaining why.
+When the toolbar doesn't fit on one row, it wraps into two rows of labelled buttons. If two rows don't fit either, it shows only icons. Hover one for its name. With no palette picked, or an empty one, the entries area says which tools need one. Controls that can't apply stay visible with a tooltip explaining why.
