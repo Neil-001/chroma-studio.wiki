@@ -34,13 +34,13 @@ The tools wait for Chroma Studio to finish reading the blocks' colours, which ta
 
 ## Palette brush
 
-![The palette brush with Whole build: a right-click previews a brick tower, its wall and a stone house recoloured into Desert, and Apply changes 877 blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build-recolour.gif)
+![The palette brush outlines a house, previews its new colours, and recolours it. Undo restores the original blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build-recolour.gif)
 
 Choose a palette, then a mode.
 
 **Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs with the same facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. Glass becomes one of the palette's see-through blocks, so windows stay windows. A block stays as it is when the palette has no block of its shape. With Keep shading, a block the palette already has stays too.
 
-To recolour a whole build at once, tick **Whole build** and right-click any block of the build. The build shows recoloured in the world. The status line counts the blocks that change and those that stay because the palette already has them. Press Apply to send it. Right-click another block to choose another build.
+To recolour a whole build at once, tick **Whole build**. Pointing at a build outlines all of it. Right-click any block of the build, and it shows recoloured in the world. The status line counts the blocks that change. Hover it to see how many stay because the palette already has them. Press Apply to send it. Right-click another block to choose another build.
 
 | Control | Choices | What it does |
 |---|---|---|
