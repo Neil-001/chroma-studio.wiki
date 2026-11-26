@@ -20,6 +20,8 @@ Add blocks with + on a Match result. Adding while a preset is selected starts an
 
 Generate starts with the Match target's colour. Type another hex colour or press In hand for the held block's colour. Choose a Harmony and a number of Colours, six by default. Generate also spreads lightness around the seed automatically. There is no separate lightness-ramp control.
 
+The preview under the controls shows the blocks Generate will save, ordered by hue, each with its colour. Point at a block to see its name. Generate saves exactly those blocks. Cancel closes the dialog without saving.
+
 | Harmony | Hues used |
 |---|---|
 | Similar | The seed and nearby hues, 15° either side |
@@ -31,9 +33,9 @@ Generate starts with the Match target's colour. Type another hex colour or press
 | Square | Four hues 90° apart |
 | Monochromatic | The same hue at different lightnesses |
 
-Roll makes a palette from a random colour and harmony. Small random hue changes make repeated generations differ.
+Random fills in a random colour and harmony and updates the preview. It doesn't save anything until you press Generate. Small random hue changes make each Random differ.
 
-Generate and Image use the default Full cubes only, Solid blocks only, Opaque blocks only and Survival blocks only filters in Settings. They also use the settings' face, viewing distance, biome, colour difference and shading. Side uses North in these tools. Any compares candidate faces but uses Top when reading a held block's colour. Match's extra session filters don't apply. Each block id appears at most once, so the answer can have fewer blocks than requested.
+Generate chooses only blocks that pass all of the Match tab's filters, as [[Gradient]] does. If none pass, the preview says so and Generate stays greyed out until you loosen them. Image uses the default Full cubes only, Solid blocks only, Opaque blocks only and Survival blocks only filters in Settings, and Match's extra session filters don't apply to it. Both use the settings' face, viewing distance, biome, colour difference and shading. Side uses North in these tools. Any compares candidate faces but uses Top when reading a held block's colour. Each block id appears at most once, so the answer can have fewer blocks than requested.
 
 ## Capture
 
