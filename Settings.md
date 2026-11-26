@@ -1,6 +1,6 @@
 Settings controls the window, matching defaults, index and palette tools.
 
-Open it with the cog at the top-right of the Chroma screen, from Mod Menu on Fabric, or from the mod list's Config button on NeoForge.
+Click the cog to open Settings. By default it sits in the top-right corner while windowed and in the title bar while fullscreen. You can also open Settings from Mod Menu on Fabric or the mod list’s Config button on NeoForge.
 
 The search bar at the top filters the rows as you type. It looks in each setting's name and its tooltip, and every word has to be there. A group's heading stays while any of its rows match, and a line under the results counts them. The × button or Escape clears the search. Escape closes the screen when there is nothing to clear.
 
@@ -21,6 +21,7 @@ Key binds… on the first row opens Minecraft's key binding screen at Chroma Stu
 | Start tab | Match | First tab opened in a session. Later openings use the last tab. |
 | Pinned window opacity | 0.8 | Opacity from 0.2 to 1. |
 | Pin and fullscreen buttons | Default | Default puts the fullscreen button next to close. Flipped puts the pin button there instead. |
+| Settings button | Corner | Choose Corner or Title bar for the cog while windowed. Fullscreen always puts it in the title bar. |
 | Window colour | Default | Default, Warm, Vanilla, Dark or Custom. Colours the window, a pinned tab and this screen. |
 | Custom colour | `#243447` | The colour Custom builds on. Click it to pick one. While Window colour isn't Custom, the button reads Use custom… and switches Window colour to Custom first. |
 | Colour sliders | OKLCH | OKLCH, RGB or HSL. The space of the sliders on Match. The RGB or HSL field shows OKLCH instead. Matching doesn't change. |
