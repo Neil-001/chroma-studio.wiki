@@ -134,7 +134,11 @@ The sample stays while you switch tools. In another world or dimension, it start
 
 ## Eyedropper tool
 
-Right-click a block to make its face the Match target, as the X key does. The panel shows the block picked with its colour, and Open Chroma Studio opens Match.
+Point at a block. **Under the pointer** shows its name, the face you’re pointing at and that face’s average colour. An outline marks the block in the world.
+
+Right-click to set the face colour as the Match target and copy its hex code. **Picked colour** shows the swatch and up to three other materials that pass your Match filters. Use **Copy hex** to copy the code again, or **Find matches in Chroma Studio** to open Match with this pick.
+
+Select any of the last five colours under **Recent picks** to use it again.
 
 ## Tool masks
 
