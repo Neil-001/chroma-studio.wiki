@@ -2,6 +2,8 @@ Export writes a palette as a schematic, and Litematica can load it as a selected
 
 Open Export from Palettes or Gradient. Diorama's Export starts with the wall you see. Select Layout and Format, then press Export. You don't need creative mode, operator rights or Litematica to save a file.
 
+Click Layout for the next layout and right-click for the previous one. Below the settings, a preview draws the layout in the palette's colours, with its size in blocks. Hover over a block in the preview to see its name. Noise clusters, Height gradient and Random dither have Reroll, which tries another random arrangement. A size the layout sets itself shows auto, and a setting that doesn't apply shows a dash.
+
 ## Formats and layouts
 
 `.litematic` is for Litematica and Forgematica. Its metadata has the palette name, your player name as author, and the share string as description. `.nbt` is a vanilla structure file. Both preserve block-state properties. Neither contains entities, inventories or other block-entity data.
@@ -15,7 +17,7 @@ Open Export from Palettes or Gradient. Diorama's Export starts with the wall you
 | Height gradient | A wall running through palette order from bottom to top, with weights setting the shares |
 | Random dither | A wall of randomly mixed blocks, by weight |
 
-All layouts are upright, one block deep. Width runs east, and height runs upward. Diorama layouts start at 16 by 9. Height and Width allow up to 256 where they apply. Patch allows 1 to 16. Gap adds one block of air between entries in Strip, Wall and Patch grid. It doesn't apply to the mixed walls.
+All layouts are upright, one block deep. Width runs east, and height runs upward. Diorama layouts start at 16 by 9. Height and Width allow up to 256 where they apply. Patch size allows 1 to 16. Gap adds one block of air between entries in Strip, Wall and Patch grid. It doesn't apply to the mixed walls.
 
 Weights affect the three mixed walls. Strip, Wall and Patch grid give each entry the same space.
 
@@ -43,7 +45,7 @@ This loads a schematic placement. It doesn't put blocks into the world. Use Lite
 
 Use Litematica with MaLiLib on Fabric, or Forgematica with MaFgLib on NeoForge. The integration is the same on every supported Minecraft line. Install releases made for your Minecraft line.
 
-Export and place stays greyed out without Litematica or Forgematica, for `.nbt`, or outside a world. If loading fails, Chroma reports the error and keeps the exported file.
+Export and place stays greyed out without Litematica or Forgematica, for `.nbt`, or outside a world. The dialog says why below the buttons. If loading fails, Chroma reports the error and keeps the exported file.
 
 You can also load a file through Litematica's own menus.
 
