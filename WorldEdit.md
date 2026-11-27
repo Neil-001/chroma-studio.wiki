@@ -1,15 +1,15 @@
-WorldEdit turns a palette's entries and weights into a command you can copy or send.
+**WorldEdit** in **Palettes** opens a command builder. It converts a palette's entries and weights into a command for copying or sending.
 
-Open WorldEdit from Palettes. Choose `//set`, `//replace`, `//walls`, `//outline` or `//overlay` from the row at the top. For `//replace`, enter the blocks to replace in the Replace field, such as `stone,andesite`. The field is greyed out for the other commands.
+The command selector offers `//set`, `//replace`, `//walls`, `//outline`, and `//overlay`. The **Replace** field accepts blocks such as `stone,andesite` for `//replace`. It is disabled for the other commands.
 
-The command preview wraps between block IDs and colours the command, the blocks to replace, the shares and the block names differently. It keeps block-state properties. A palette of stone with weight 7 and andesite with weight 3 gives:
+The preview wraps between block IDs and uses different colours for the command, blocks to replace, shares, and block names. The command retains block-state properties. Stone with weight 7 and andesite with weight 3 produce:
 
 ```
-//set 70%stone,30%andesite
+	//set 70%stone,30%andesite
 ```
 
-Entries that all have weight 1 use an unweighted pattern, such as `stone,andesite`. Other weights become whole percentages. Every entry gets at least 1%. With more than 100 entries, the pattern uses the weights directly, so it can't express their shares as percentages adding to 100.
+When all entries have weight 1, the pattern has no weights, for example `stone,andesite`. Other weights become whole percentages, with at least 1% per entry. For more than 100 entries, the pattern uses the weights directly instead of percentages that add to 100.
 
-If the command doesn't fit the preview, hover over it to see the whole command. A command too long for that scrolls in the preview instead. Copy always copies the whole command. Send sends it as chat, as if you typed it.
+Hovering over a command that does not fit the preview shows the whole command. Longer commands scroll in the preview. **Copy** copies the whole command. **Send** sends it as chat, as if you typed it.
 
-Sending needs WorldEdit on the server or in your singleplayer game, a suitable selection and permission for the command. Chroma doesn't check those for you. WorldEdit handles the command and any changes to blocks. Use WorldEdit's own undo for those changes.
+Sending requires WorldEdit on the server or in the singleplayer game, a suitable selection, and permission for the command. Chroma Studio does not check these conditions. WorldEdit handles the command and block changes. WorldEdit's undo reverses those changes.

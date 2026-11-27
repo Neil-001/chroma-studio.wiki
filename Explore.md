@@ -1,15 +1,15 @@
-Explore plots the matching blocks by hue and lightness so you can see where their colours fall.
+Explore plots matching blocks by hue and lightness.
 
 ![Blocks plotted by hue and lightness, with a palette's blocks outlined.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/07-explore.jpg)
 
-Hue runs across the plot from 0° to 360°. Drag sideways past either end to carry on around the colour wheel. The plot never shows more than one full turn, so each block appears once. Lightness increases upward. Gridlines mark hue and lightness values, and the corner labels show the range in view. Each dot has the average colour of its matched face at the current viewing distance and biome. Bigger dots have more chroma.
+Hue runs across the plot from 0° to 360°. Dragging sideways past either end continues around the colour wheel. The plot shows at most one full turn, so each block appears once. Lightness increases upward. Gridlines mark hue and lightness values, and corner labels show the visible range. Each dot shows the matched face's average colour at the current viewing distance and biome. Larger dots have more chroma.
 
-Scroll to zoom around the pointer. Drag to pan. While zoomed, a minimap in the corner shows the visible range. Click the minimap to jump to another hue. The footer counts the blocks in view. Reset view returns to the full plot.
+The mouse wheel zooms around the pointer, and dragging pans the plot. A minimap shows the visible range while zoomed. Clicking it moves to another hue. The footer counts blocks in view. **Reset view** restores the full plot.
 
-Hover a dot to see its block's icon, name, hex code and lightness, chroma and hue. When several blocks share a spot, the tooltip names them. Click a dot to open Match on that block.
+A dot's tooltip shows the block's icon, name, hex code, lightness, chroma, and hue. When blocks share a spot, the tooltip names them. Clicking a dot opens [[Match]] on that block.
 
-The [[Match]] filters apply here too. The Chroma minimum and maximum controls change the same chroma filter as Match. An empty maximum, shown as ∞, allows any chroma. If the range leaves no blocks, press Reset chroma.
+The [[Match]] filters apply to the plot. The chroma minimum and maximum controls change the same filter as Match. An empty maximum, shown as `∞`, allows any chroma. **Reset chroma** restores the range if no blocks remain.
 
-In Palettes, open Analyse and press Show on Explore to outline that palette's blocks and dim the rest. The footer counts them, and while zoomed it counts how many are in view. Clear highlight removes the outlines. Filters can still leave a highlighted block out of the plot.
+**Show on Explore** in a palette's **Analyse** panel outlines its blocks and dims the rest. The footer counts highlighted blocks and, while zoomed, those in view. **Clear highlight** removes the outlines. Filters can exclude highlighted blocks from the plot.
 
-A pinned Explore tab keeps the plot over the game with a line for the block count, chroma range and highlights.
+A pinned Explore tab displays the plot over the game, with a line for the block count, chroma range, and highlights.

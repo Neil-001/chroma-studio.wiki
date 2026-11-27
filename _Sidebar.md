@@ -1,5 +1,7 @@
 - [[Home]]
 - [[Getting started]]
+- [[Installation requirements]]
+- [[Window and controls]]
 - [[Match]]
 - [[Explore]]
 - [[Gradient]]

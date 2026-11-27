@@ -1,41 +1,39 @@
-These answers cover the common first questions about Chroma Studio.
-
 ## Does the server need it?
 
-No. Chroma runs on your client. Matching, palettes and exports work on a server without it. Getting items, dyeing and hotbar fill need creative mode or operator rights. The [[Axiom]] tools need what Axiom itself needs on that server.
+No. Chroma Studio runs on your client. Matching, palettes, and exports work on a server without it. Getting items, dyeing, and hotbar fill require creative mode or operator rights. The [[Axiom]] tools have Axiom's server requirements.
 
 ## Does it build the palette in the world?
 
-Chroma exports schematics. Export and place loads a placement into Litematica or Forgematica. That doesn't place world blocks. WorldEdit's Send asks the server to run the shown command. With Axiom, Chroma's tools in Axiom's editor change blocks when you use them, through Axiom, so Axiom's undo takes each change back. See [[Axiom]].
+Chroma Studio exports schematics. **Export and place** loads a placement into Litematica or Forgematica without placing world blocks. WorldEdit's **Send** asks the server to run the displayed command. Chroma Studio's tools in Axiom's editor change blocks through Axiom, which provides undo. See [[Export and Litematica]], [[WorldEdit]], and [[Axiom]].
 
 ## Why is a bookshelf a poor match for its average colour?
 
-It contains several different colours. Up close, matching compares their shares. Increase the viewing distance if you care about how the whole block looks from farther away. See [[Texture and viewing distance]].
+A bookshelf contains several colours. At close viewing distances, matching compares their shares. A greater viewing distance compares how the whole block looks from farther away. See [[Texture and viewing distance]].
 
 ## Why does grass change colour?
 
-The biome changes its tint. Use Chosen to compare in your intended biome. All shows the range but still scores where you stand. See [[Biome tints]].
+The biome changes its tint. **Chosen** compares blocks in a selected biome. **All biomes** shows the range but scores blocks where you stand. See [[Biome tints]].
 
 ## Why is my list empty?
 
-Wait for the index to finish, then try Reset filters under More…. Too many filters can leave no candidates. For a gradient, try another Kind or fewer steps.
+The index may still be building, or filters may leave no candidates. **Reset filters** under **More…** clears them. A gradient may need another **Kind** or fewer steps. See [[Match]] and [[Gradient]].
 
 ## Why can't I change a preset?
 
-Presets are read-only. Press Copy to make your own editable version. Adding a Match result while a preset is selected also starts an editable palette.
+Presets are read-only. **Copy** makes an editable version. Adding a Match result while a preset is selected also starts an editable palette. See [[Palettes]].
 
 ## Where are my palettes and schematics?
 
-Palettes are in `<game>/config/chromastudio/palettes/`. Schematics use the Export folder override, Litematica's folder when available, or `<game>/schematics/`. See [[Sharing palettes]] and [[Export and Litematica]].
+Palettes are in `<game>/config/chromastudio/palettes/`. Schematics use the **Export folder** override, Litematica's folder when available, or `<game>/schematics/`. See [[Sharing palettes]] and [[Export and Litematica]].
 
 ## Why didn't a changed texture update?
 
-A pack edited under the same id can keep its cached pixels. Press Refresh beside Reset in Settings' Block index group. It reads every texture afresh. See [[Resource packs and modded blocks]].
+A pack edited under the same ID can retain cached pixels. **Refresh** in the **Block index** settings reads every texture afresh. See [[Resource packs and modded blocks]].
 
 ## Why are chests missing?
 
-Their colour is a guess from a particle texture. Turn Chests and banners on under More… to include them in Match and Gradient.
+Their colour is a guess from a particle texture. **Chests and banners** under **More…** includes them in Match and Gradient. See [[Resource packs and modded blocks]].
 
 ## Why doesn't R open a recipe?
 
-Install a recipe viewer for your Minecraft line, hover a Match result, and check Look up a block's recipe in the game's key binds. JEI and REI have tested integrations.
+Recipe lookup requires a viewer for your Minecraft line and a hovered Match result. The **Look up a block's recipe** binding determines which key opens recipes. JEI and REI have tested integrations. See [[Resource packs and modded blocks]].

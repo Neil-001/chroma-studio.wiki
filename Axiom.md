@@ -1,214 +1,239 @@
-With [Axiom](https://modrinth.com/mod/axiom), the building editor, Chroma Studio adds five tools to Axiom's editor, copies palettes and gradients as Script Brush scripts, and fills Axiom's hotbars. This needs Chroma Studio 1.3.0 on Minecraft 26.3 with Fabric.
+Chroma Studio integrates with [Axiom](https://modrinth.com/mod/axiom), a building editor, on Minecraft 26.3 with Fabric. The integration requires Chroma Studio 1.3.0.
 
-![The palette brush's preview of a stone house recoloured into the Desert palette, keeping its shading. The outlined blocks change on Apply.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-house-desert.png)
+Chroma Studio adds editor tools, Script Brush scripts from palettes and gradients, and hotbar fills. Only the editor tools change world blocks directly. Axiom handles their permissions, server checks, and undo. Each stroke or **Apply** that changes blocks creates one history entry.
 
-The tools change blocks only when you use them, and only through Axiom. Each stroke or Apply is one entry in Axiom's history, Axiom's undo takes it back, and Axiom's permissions and server checks decide whether it's allowed. The rest of Chroma Studio still places nothing.
+![A stone house previewed in the Desert palette, with its shading preserved.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-house-desert.png)
 
-## Install
+## Requirements
 
-Put Chroma Studio, Axiom and Fabric API in the same Fabric instance's `mods` folder. Chroma Studio 1.3.0 was made with Axiom 6.1.5. Axiom has no NeoForge release, so on NeoForge, and on Fabric without Axiom, Chroma Studio shows none of the Axiom controls, settings or commands. If Axiom is installed but its version isn't supported, or the tools stop after an error, the controls stay and are greyed out with the reason.
+Chroma Studio, Axiom, and Fabric API belong in the same Fabric instance's `mods` folder. See [[Getting started]] for installation steps. Chroma Studio 1.3.0 was built against Axiom 6.1.5.
 
-Chroma Studio adds nothing on the server. To use Axiom's editor there, the server needs what Axiom itself needs.
+Axiom controls, settings, and commands are absent on NeoForge and on Fabric without Axiom. An unsupported Axiom version or an integration error leaves the affected controls greyed out. Their tooltips give the reason.
 
-## Using the tools
+Chroma Studio has no server component. Axiom's own server requirements apply to its editor.
 
-Open Axiom's editor. Chroma's five tools are the last five in its Tools window, each with its own icon. Hover one for its name. A tool's options show under Tool Options.
+## Tool controls
 
-| Tool | What it does | Changes blocks |
+Chroma Studio's tools appear at the end of Axiom's **Tools** window. Each tool has an icon and a name on hover. Its controls appear under **Tool Options**.
+
+| Tool | Effect | Changes blocks |
 |---|---|---|
-| Chroma palette brush | Recolours a build into a palette keeping its shading, or scatters a palette | Yes |
-| Chroma gradient | Lays a gradient across a build between two ends | Yes |
-| Chroma shade brush | Turns blocks a shade darker or lighter | Yes |
-| Chroma build sampler | Turns a build into a palette | No |
-| Chroma eyedropper | Makes a block's colour the Match target | No |
+| Chroma palette brush | Recolours a build while preserving its shading, or scatters palette blocks | Yes |
+| Chroma gradient | Applies a gradient between two endpoints on a build | Yes |
+| Chroma shade brush | Makes blocks darker or lighter | Yes |
+| Chroma build sampler | Creates a palette from a build | No |
+| Chroma eyedropper | Sets the Match target to a block's face colour | No |
 
-Use a tool with Axiom's use-tool button, the right mouse button unless you rebound it. A brush shows its stroke while you hold the button and sends it when you let go. A tool with Apply shows its result in the world first, with the blocks it covers outlined, and changes nothing until you press Apply or Axiom's confirm key. Cancel, or Axiom's delete key, clears the preview.
+Axiom's **Use Tool** binding activates a tool. The default is the right mouse button. A brush previews its stroke while you hold the button and submits the changes on release.
 
-The panels of the three tools that change blocks end the same way: a line on the tool masks, one status line, and the buttons. The status line says what to do next, what will change, or, after a change, how many blocks changed. Hover it for details, such as how many blocks a mask keeps out.
+Tools with **Apply** preview their changes in the world and outline the affected blocks. **Apply** or Axiom's confirm key submits those changes. **Cancel** or Axiom's delete key clears the preview.
 
-A stroke or Apply changes exactly what you saw, or nothing. When you let go or press Apply, the tool works the change out again from the world, its options and the tool masks as they are then, and sends it only if the result is the same. If not, nothing changes and the status line says why, such as the blocks or options having changed, or you having left the editor partway. Use the tool again for a fresh preview.
+The tools that change blocks show the mask state, a status line, and action buttons. The status line describes the next action, the pending changes, or the number of blocks changed. Its tooltip includes details such as the number of blocks excluded by a mask.
 
-Leaving the editor or picking another tool drops a stroke and hides a preview. The preview comes back when you return to the tool, unless Axiom's option to clear a tool when swapping is on. Changing world or dimension clears it. If another tool's preview is showing, as Axiom's Text tool's can, a Chroma preview can't show: finish or cancel that tool first.
+Before submitting, a tool recalculates its changes from the current world, options, and tool masks. A stroke or **Apply** changes exactly the previewed blocks or changes nothing. If the result differs, the status line explains why. Changed blocks, changed options, or an interrupted editor visit can cause a refusal. Another use of the tool creates a fresh preview.
 
-The tools wait for Chroma Studio to finish reading the blocks' colours, which takes a moment after you join a world or change resource packs.
+Leaving the editor or choosing another tool cancels a stroke and hides a preview. Returning restores the preview unless Axiom's option to clear tools on swap is on. A world or dimension change clears the preview. Another tool's preview, such as Axiom's Text tool, can prevent a Chroma Studio preview from appearing until that preview is finished or cancelled.
+
+The tools wait for the block colour index after you join a world or change resource packs.
 
 ## Palette brush
 
-![The palette brush outlines a house, previews its new colours, and recolours it. Undo restores the original blocks.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build-recolour.gif)
+![The palette brush previews a house in another palette. Apply recolours the house, and Undo restores it.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/palette-brush-whole-build-recolour.gif)
 
-Choose a palette, then a mode.
+**Recolour** replaces each affected block with a palette block of the same shape. Stairs, slabs, walls, fences, doors, and trapdoors keep their facing and half. Glass becomes a transparent palette block. A block stays unchanged if the palette lacks its shape. With **Keep shading**, blocks already in the palette also stay unchanged.
 
-**Recolour** gives each block the brush touches a block of the palette in the same shape. Stairs stay stairs with the same facing and half, and the same goes for slabs, walls, fences, doors and trapdoors. Glass becomes one of the palette's see-through blocks, so windows stay windows. A block stays as it is when the palette has no block of its shape. With Keep shading, a block the palette already has stays too.
+**Whole build** outlines the build under the pointer. Right-click selects that build and previews the recolour. The status line counts the changes. Its tooltip counts blocks preserved because the palette already contains them. **Apply** submits the preview. Another right-click selects another build.
 
-To recolour a whole build at once, tick **Whole build**. Pointing at a build outlines all of it. Right-click any block of the build, and it shows recoloured in the world. The status line counts the blocks that change. Hover it to see how many stay because the palette already has them. Press Apply to send it. Right-click another block to choose another build.
-
-| Control | Choices | What it does |
+| Control | Choices and default | Effect |
 |---|---|---|
-| Whole build | Off | Recolour only. Recolours the whole build you right-click, with a preview and Apply. |
-| Radius | 0 to 16, starting at 4 | The brush's size. Greyed out with Whole build. |
-| From | This build, Any block but the ground, or a palette | Which blocks change, and what sets the shading. |
-| Match | Keep shading or Closest colour | How each block chooses its palette block. |
+| **Whole build** | Off | Available in Recolour mode. Previews the whole selected build before Apply. |
+| **Radius** | 0 to 16, default 4 | Brush radius. Unavailable with Whole build. |
+| **From** | This build, Any block but the ground, or a palette. Default This build. | Blocks eligible for recolouring and the reference range for shading. |
+| **Match** | Keep shading or Closest colour | Method for choosing each replacement. |
 
-From:
+**From** has these choices:
 
-- **This build**, the default, changes the blocks joined to the one you use the tool on. A build ends at the ground and at loose blocks such as grass and torches. Its darkest and lightest blocks set the range the palette is spread over. Open **Build materials** to see the build's blocks from darkest to lightest.
-- **Any block but the ground** changes any block the brush can recolour except the ground, such as grass, dirt and bedrock, shaded against every block in the game. A small palette then keeps fewer distinct blocks than with This build.
-- **A palette**, such as one you [sampled](#build-sampler) from the build, changes only the blocks it lists and their stairs, slabs and other shapes, on any build the brush reaches.
+- **This build** affects blocks connected to the starting block. The search stops at the ground and loose blocks such as grass and torches. The build's darkest and lightest blocks set the shading range. **Build materials** lists the materials from darkest to lightest.
+- **Any block but the ground** affects eligible blocks except ground such as grass, dirt, and bedrock. Shading uses the range of all indexed blocks. A small palette preserves fewer distinct materials than with **This build**.
+- A palette affects only its listed materials and their shapes on any build within reach. A [sampled palette](#build-sampler) can restrict changes to a build's existing materials.
 
-Match:
+**Match** has these choices:
 
-- **Keep shading** hands the build's shades, darkest to lightest, to the palette's blocks in order, so the build's light and dark parts stay light and dark. The build's main material goes to one of the palette's main blocks. When the palette already has the main material, the other materials keep their difference from it, so a grey trim stays grey.
-- **Closest colour** gives each block the palette block nearest in colour. With a small palette, much of a build can become one block.
+- **Keep shading** maps the build's shades to palette blocks in lightness order. Light and dark areas retain their relative lightness. The build's main material maps to a main palette block. If the palette already contains that material, other materials retain their colour differences from it. A grey trim stays grey.
+- **Closest colour** chooses the nearest palette colour for each block. With a small palette, many materials can become the same block.
 
-**Scatter** paints the palette's blocks at random inside the brush, each as often as its weight says, into air too unless a [tool mask](#tool-masks) limits it. It places whole blocks: stairs and slabs go in as their material's full block, and blocks with none, such as lanterns and flowers, are left out, as are blocks that fall or hold items. The panel lists what it left out. Leaves go in persistent, so they don't decay.
+**Scatter** places random palette blocks within the brush, including in air unless a [tool mask](#tool-masks) excludes air. Each block's weight sets its frequency. Scatter converts stairs and slabs to their material's full block. It excludes blocks without a full-block equivalent, such as lanterns and flowers. Falling blocks and blocks that hold items are also excluded. The panel lists the exclusions. Leaves are persistent and do not decay.
 
-What the palette brush never changes:
+The palette brush preserves these blocks:
 
-- Air and liquids, in Recolour.
+- Air and liquids in **Recolour** mode.
 - Blocks that hold items or text, such as chests and signs.
-- In Scatter, blocks you put something in, such as a potted plant, and either half of a door or tall plant.
-- A block with water in it, unless its new block keeps the water.
+- Filled blocks such as potted plants, and both halves of doors and tall plants, in **Scatter** mode.
+- Waterlogged blocks whose replacements cannot retain the water.
 
-A door changes as a whole. Where the brush reaches one half, the other half changes too, and if a tool mask or the edge of the build keeps one half out, neither changes.
+A door changes as a pair, even if the brush reaches only one half. If a tool mask or the build boundary excludes either half, both halves stay unchanged.
 
-A build bigger than 100,000 blocks takes only the part nearest where you clicked. The brush remembers its palette, mode, From, Match, radius and Whole build between sessions.
+The build search stops at 100,000 blocks and keeps the area nearest your click. The palette, mode, **From**, **Match**, radius, and **Whole build** choices persist between sessions.
 
 ## Gradient tool
 
-![The gradient tool previews a gradient across a wall, swaps the ends, then applies and undoes the change.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-two-ends.gif)
+![A gradient preview across a wall, followed by Swap ends, Apply, and Undo.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/gradient-tool-two-ends.gif)
 
-Choose a gradient: the one on the [[Gradient]] tab now, or one you saved there. Right-click the block where the gradient starts, then the block where it ends. Each block of the build takes the step for where it sits along the line between the two ends. The result shows in the world, and Apply sends it. Right-click another block to move the nearer end there, and press **Swap ends** to run the gradient the other way. The steps along the top of the panel show which end comes next, and the strip under the list shows the steps from start to end in the order they'll be painted.
+The gradient list contains saved gradients and the current [[Gradient]] tab result. The current result appears after you open that tab during the session. **Open Gradient tab** opens the tab for edits.
 
-The Gradient tab's gradient shows in the list once you've opened that tab this session. **Open Gradient tab** opens that tab to make or change one. A gradient with fewer than two blocks the tool can use is marked in the list and can't be applied. Steps that aren't full blocks, or that this game lacks, are left out, and the panel says how many.
+Successive right-clicks set the start and end blocks. Each build block receives the gradient step at its position along the line between those endpoints. The world preview shows the result before **Apply**. Further right-clicks move the nearer endpoint. **Swap ends** reverses the steps.
 
-With both ends set, the panel says how many blocks will change, how many already have their step's block, and how long the gradient is. Hover the **(?)** after the count for more, such as whether it runs straight. After Apply, Undo in Axiom puts the blocks back.
+The panel's top row shows which endpoint comes next. The strip below the list shows the steps in application order. Unavailable blocks and steps without a full block are excluded and counted. A gradient with fewer than two usable blocks is marked and cannot be applied.
 
-| Control | Choices | What it does |
+With both endpoints set, the panel shows the gradient length, the pending changes, and the blocks already matching their assigned steps. The **(?)** tooltip adds details such as whether the gradient is straight. Axiom's **Undo** restores applied blocks.
+
+| Control | Choices and default | Effect |
 |---|---|---|
-| Blend between steps | 0 to 100%, starting at 75% | How far neighbouring steps fade into each other. 0% gives hard bands. |
-| Reach from the line | 1 to 64 blocks, starting at 16 | How far from the line between the ends a block can be and still change. |
-| Only the first block's material | On | Changes only the material of the block you started on, with its stairs, slabs and walls. Off, the gradient also takes the ground and other materials joined to the build. |
+| **Blend between steps** | 0 to 100%, default 75% | Width of the transition between neighbouring steps. At 0%, bands have hard edges. |
+| **Reach from the line** | 1 to 64 blocks, default 16 | Maximum distance from the endpoint line for an affected block. |
+| **Only the first block's material** | On | Restricts changes to the starting material and its shapes. Off includes the ground and other connected materials. |
 
-With Only the first block's material, start on the build, not the ground. The gradient spreads through that material from every block of it on the straight line between the ends, so a band of trim across a wall doesn't cut the wall off. A part of that material that reaches the line only through another material stays as it is, and so does a build beyond a gap in the line. Blocks like the first are its material in every shape, such as stone bricks with their stairs, slabs and walls, and a glass with its pane.
+With **Only the first block's material** on, a start block on the ground selects the ground's material. The search starts at each matching material block on the straight line between the endpoints. Trim across a wall therefore does not stop the search through the wall's material. Parts connected to the line only through another material stay unchanged. A gap in the line excludes a build beyond the gap. Material shapes include stairs, slabs, walls, and the pane corresponding to a glass block.
 
-When the two ends are nearly in line, within about 20° of straight across or straight up, the gradient runs straight, so its bands lie square to the build. Ends further off line keep the slant. Blocks past either end stay as they are.
+Endpoints within about 20° of horizontal or vertical produce straight bands square to the build. Other endpoints retain their slant. Blocks beyond either endpoint stay unchanged.
 
-Stairs, slabs, walls, fences, fence gates and trapdoors take their step's block in the same shape. When the step's material has no such shape, as concrete has no stairs, the shape comes from the block of that shape closest in colour. A glass pane changes only in a gradient of glass. Doors, blocks that hold items, and waterlogged blocks whose new block can't keep the water stay as they are.
+Stairs, slabs, walls, fences, fence gates, and trapdoors keep their shapes. If a step's material lacks that shape, the tool uses the closest-coloured block with the required shape. Glass panes change only in a glass gradient. Doors, blocks that hold items, and waterlogged blocks that cannot retain their water stay unchanged.
 
-The blend scatters the next step's blocks in a fixed pattern, so the same build, ends and settings always give the same blocks. A build bigger than 100,000 blocks takes only the part nearest the start. The tool's choices last for the game session.
+Blending uses a fixed scatter pattern. The same build, endpoints, and settings produce the same result. The build search stops at 100,000 blocks nearest the start. The tool's choices persist for the game session.
 
 ## Shade brush
 
-![The shade brush darkens stone bricks. Undo restores the wall.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-wall.gif)
+![The shade brush darkens stone bricks, and Undo restores the wall.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/shade-brush-wall.gif)
 
-Each block the brush touches becomes its next shade darker or lighter: a block close to it in hue and texture, mined with the same tool. Stone bricks darken to tuff bricks, then deepslate bricks, and lighten to polished andesite, then smooth stone. Brushing again steps again. Brushing the other way usually steps back. A plain block never turns mossy, cracked, chiseled or infested. Stairs, slabs, walls and fences keep their shape, facing and half.
+The shade brush replaces each block with a darker or lighter block close in hue and texture, mined with the same tool. Stone bricks darken to tuff bricks, then deepslate bricks. They lighten to polished andesite, then smooth stone. Each stroke advances another step. The opposite direction usually reverses a step.
 
-Point at a block to see it under Pointed block, beside the block it becomes or why it stays. Last stroke below it counts the blocks your last stroke changed.
+Plain blocks never become mossy, cracked, chiseled, or infested. Stairs, slabs, walls, and fences retain their shape, facing, and half.
 
-| Control | Choices | What it does |
+**Pointed block** shows the block under the pointer and its replacement, or the reason it stays unchanged. **Last stroke** counts the blocks changed by the previous stroke.
+
+| Control | Choices and default | Effect |
 |---|---|---|
-| Darker or Lighter | Darker | The way each stroke shades. |
-| Radius | 0 to 16, starting at 3 | The brush's size. |
-| Shade step | 1 to 5, starting at 3 | How far each stroke shades. A small step stays closest to the block's own colour and texture. |
-| Coverage | 10 to 100%, starting at 100% | The share of blocks under the brush a stroke changes. Below 100%, strokes blend like an airbrush. |
-| Palette | Any building block, or one of your palettes | The blocks it may use. A palette keeps the shading to your build's materials. |
-| Block shapes | All | The shapes it changes: Block, Slab, Stairs, Wall, Fence and Fence gate. |
+| **Darker or Lighter** | Darker | Direction of the shade change. |
+| **Radius** | 0 to 16, default 3 | Brush radius. |
+| **Shade step** | 1 to 5, default 3 | Size of the shade change. Smaller steps stay closer in colour and texture. |
+| **Coverage** | 10 to 100%, default 100% | Share of blocks changed per stroke. Lower coverage blends successive strokes. |
+| **Palette** | Any building block, or one of your palettes | Available replacement blocks. A palette restricts shading to its materials. |
+| **Block shapes** | All | Eligible shapes. Choices are Block, Slab, Stairs, Wall, Fence, and Fence gate. |
 
-Any building block means plain blocks from the Building blocks and Coloured blocks tabs, without lights, storage blocks such as blocks of iron or coal, copper that weathers, blocks that fall, and chiseled blocks. With Palette set to one of your palettes, a step goes to the palette's next block that way, however far, as long as the hue stays close: with Desert, sandstone darkens to yellow terracotta.
+**Any building block** uses plain blocks from the **Building blocks** and **Coloured blocks** creative tabs. It excludes lights, storage blocks such as iron and coal blocks, weathering copper, falling blocks, and chiseled blocks.
 
-The brush leaves these as they are: air, liquids, the ground, see-through blocks, doors, trapdoors, blocks that hold items, and full blocks that face a way, such as logs, pillars and glazed terracotta. It also leaves a block with no shade close enough that way, and a waterlogged block whose shade can't keep the water. The tool's choices last for the game session.
+With a palette selected, a step uses the next palette block in the chosen direction if its hue is close enough. Distance in lightness does not prevent the step. In the Desert palette, sandstone darkens to yellow terracotta.
+
+The brush preserves these blocks:
+
+- Air, liquids, the ground, and transparent blocks.
+- Doors, trapdoors, and blocks that hold items.
+- Full blocks with a facing, such as logs, pillars, and glazed terracotta.
+- Blocks without a suitable shade in the chosen direction.
+- Waterlogged blocks whose replacements cannot retain the water.
+
+The tool's choices persist for the game session.
 
 ## Build sampler
 
-![The build sampler with Whole build: a right-click on a tower lists the build's 914 blocks of 11 kinds, Save as palette keeps them, and Open in Chroma Studio shows the new palette.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler-to-palette.gif)
+![The build sampler lists a tower's materials, saves a palette, and opens the palette in Chroma Studio.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/build-sampler-to-palette.gif)
 
-The sampler turns a build into a weighted palette. It never changes a block.
+The sampler creates a weighted palette from a build without changing blocks.
 
-Choose **Brush** and sweep over the blocks you want, or **Whole build** and right-click a build to take every block joined to it. Each block counts once, however often you pass over it. Radius goes from 0 to 16, starting at 3. Whole build never spreads into the ground or plants. With Brush, tick Include the ground and plants to count them too. A build bigger than 100,000 blocks adds only the part nearest where you clicked.
+**Brush** samples blocks under the brush. **Whole build** samples the build connected to the block you right-click. Each block counts once, even across repeated passes. **Radius** ranges from 0 to 16 and defaults to 3. **Whole build** excludes the ground and plants. **Include the ground and plants** includes them in **Brush** mode. A build search stops at 100,000 blocks nearest your click.
 
-Stairs, slabs, walls and other shapes count as their material's full block. Air, liquids and blocks that hold items or text never count.
+Stairs, slabs, walls, and other shapes count as their material's full block. Air, liquids, and blocks that hold items or text never count.
 
-The panel lists the sample, most common first, with each block's count and share. The list keeps its order while you hold the button and sorts again when you let go. Hover a block in the list to show where it is in the world. Untick a block, or click its name, to leave it out of the palette. It stays in the list, greyed, and shows red in the world until you tick it again or press Clear.
+The sample list shows each block's count and share, most common first. The order stays fixed during a stroke and sorts on release. Hovering a row highlights that material in the world. Its checkbox or name toggles inclusion in the palette. An excluded row stays greyed out and its blocks appear red until included again or cleared.
 
-Type a name and press **Save as palette**. Each block's weight is its count, scaled down to fit when a block was counted more than 999 times, and every block keeps at least 1, so a rare accent isn't lost. Saving never replaces a palette: a name already in use gets another. **Open in Chroma Studio** saves first if needed and shows the palette on the [[Palettes]] tab. Clear empties the sample and keeps what you saved. Undo, which appears after Clear, brings the sample back until you sample again.
+**Save as palette** saves under the entered name. Each block's weight starts as its count. If the largest count exceeds 999, all weights scale down together, with a minimum of 1. A name already in use receives a different name, so saving never replaces another palette.
 
-The sample stays while you switch tools. In another world or dimension, it starts over with the first block you sample there.
+**Open in Chroma Studio** saves if necessary and opens the palette on the [[Palettes]] tab. **Clear** empties the sample and preserves saved palettes. **Undo** restores a cleared sample until the next sample action.
+
+The sample persists between tools. In another world or dimension, the first valid sample starts a new sample.
 
 ## Eyedropper tool
 
-Point at a block. **Under the pointer** shows its name, the face you’re pointing at and that face’s average colour. An outline marks the block in the world.
+**Under the pointer** shows the pointed block, its face, and that face's average colour. An outline marks the block in the world.
 
-Right-click to set the face colour as the Match target and copy its hex code. **Picked colour** shows the swatch and up to three other materials that pass your Match filters. Use **Copy hex** to copy the code again, or **Find matches in Chroma Studio** to open Match with this pick.
+Right-click sets the Match target to that face colour and copies its hex code. **Picked colour** shows the swatch and up to three other materials that pass the Match filters. **Copy hex** copies the code again. **Find matches in Chroma Studio** opens Match with the picked colour.
 
-Select any of the last five colours under **Recent picks** to use it again.
+**Recent picks** keeps the last five colours. Selecting a colour reuses it.
 
 ## Tool masks
 
-The palette brush, the gradient tool and the shade brush keep to Axiom's tool masks, as Axiom's own brushes do. Set a mask under Tool Masks in Axiom's menu bar, such as only air or only existing blocks. With a selection, the tools change only blocks inside it.
+The palette brush, gradient tool, and shade brush respect Axiom's tool masks and selection. **Tool Masks** in Axiom's menu bar controls masks such as air-only or existing-block-only. A selection restricts changes to blocks inside it.
 
-Axiom applies tool masks only while its Tool Masks window is open, docked or minimised. The line above each panel's status says whether they're on. While the window is closed, only the selection limits the tools.
+Tool masks apply while the **Tool Masks** window is open, docked, or minimised. When the window is closed, only the selection applies. Each tool's mask status line shows whether tool masks apply.
 
-The tools never ignore a mask. If Chroma Studio can't read the masks, or a mask fails during a stroke or Apply, nothing changes and the status line says why. While the window is open:
+If Chroma Studio cannot read a mask, or a mask fails during a stroke or **Apply**, the tool changes nothing. The status line gives the reason. While **Tool Masks** is open, these rules apply:
 
-- A Lua mask script with an error stops the tools. Fix the script, or close the error under Tool Masks.
-- A Lua mask script that doesn't compile stops the tools too, though Axiom's own brushes then go unmasked. Fix the script, or use the Mask tab.
-- An invalid expression on the Mask tab makes Axiom keep the last mask that worked, and the tools do the same.
+- A Lua runtime error stops the tools until the script is fixed or the error is closed under **Tool Masks**.
+- A Lua compile error stops the tools until the script is fixed or the **Mask** tab is selected. Axiom's own brushes run without a mask after a compile error.
+- An invalid **Mask** expression retains Axiom's last valid mask. Chroma Studio uses that mask too.
 
-Axiom doesn't tell a tool when a mask changes, so a preview isn't redrawn then, but Apply checks the masks again. The shade brush's preview says when a mask keeps the block you point at out. It can't ask a Lua mask before the stroke, so under one the preview says the block changes if the mask's script allows it.
+Axiom does not notify tools when a mask changes. The preview stays unchanged, but **Apply** checks the masks again. The shade brush's preview identifies pointed blocks excluded by a mask. Lua masks cannot be checked before a stroke, so their preview is conditional on the script allowing the change.
 
-Axiom gives each run of a mask its own noise seed. A mask script that uses `getSimplexNoise` or `getVoronoiEdgeNoise` needs a seed of its own as the fourth argument, such as `getSimplexNoise(x*0.7, y*0.7, z*0.7, 42) > 0.5`. Without one it can answer differently each time it's checked, and the tools then refuse the stroke.
+Axiom gives each mask run a new noise seed. Calls to `getSimplexNoise` or `getVoronoiEdgeNoise` need an explicit fourth argument for repeatable results. For example, `getSimplexNoise(x*0.7, y*0.7, z*0.7, 42) > 0.5` uses seed `42`. Without an explicit seed, a mask can return different answers during rechecks and cause the tool to refuse a stroke.
 
 ## Chroma Studio's window in the editor
 
-Open Chroma Studio's window in Axiom's editor and the window leaves the editor first, as Axiom's own key does, since the editor's 3D view is too small for it. Close the window and the editor comes back, with your selection, tool, views and camera as they were. It doesn't come back if you left creative mode, opened another screen or opened the editor yourself in between. If it doesn't come back, press Axiom's editor key.
+Opening Chroma Studio temporarily leaves Axiom's editor because its 3D view is too small for the window. Closing Chroma Studio returns to the editor with the selection, tool, views, and camera preserved.
 
-In the editor, X reads the block under the mouse, since the editor hides the crosshair. See [[Eyedropper and screen picker]].
+The editor does not reopen if you leave creative mode, open another screen, or reopen the editor yourself in between. Axiom's editor key opens the editor if automatic return fails.
+
+In the editor, **X** reads the block under the mouse because the editor hides the crosshair. See [[Eyedropper and screen picker]].
 
 ## Axiom's active block in Match
 
-The Axiom button in Match's hex row makes Axiom's active block, the one its tools paint with, the Match target. Axiom says which block is active only while its editor is open, so the button takes the last active block seen there, and its tooltip names it. Until you've opened the editor this session, it is greyed out. `/chroma axiom block` does the same and opens Match.
+The **Axiom** button in Match's hex row sets the target to Axiom's active block, the block its tools paint with. Axiom reports the active block only while its editor is open. The button uses the last active block read there. Its tooltip names that block. The button is unavailable until you open the editor during the session. `/chroma axiom block` performs the same action and opens Match.
 
 ## Script Brush scripts
 
-![The Axiom script dialog for the Medieval palette: Mode, From and Match, what the script changes, its length against the server limit with what to do about it, and the rules below a line.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
+![The Axiom script dialog shows palette options, affected blocks, script length, and script rules.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/script-dialog.png)
 
-Axiom's Script Brush runs a small script for each block it touches. Press **Axiom script** in the Palettes toolbar or along the bottom of the Gradient tab, choose the options, and press Copy. Then open the Script Brush in Axiom's editor and paste the script into it.
+Axiom's **Script Brush** runs a script for each block it touches. **Axiom script** on the Palettes toolbar or Gradient tab opens the script dialog. **Copy** copies the generated script for pasting into Axiom's **Script Brush**.
 
-For a palette:
+Palette scripts have these controls:
 
-| Control | Choices | What it does |
+| Control | Choices | Effect |
 |---|---|---|
-| Mode | Recolour or Scatter | As the palette brush's Recolour and Scatter. |
-| From | Any block but the ground, or a palette | Recolour only. Which blocks change. |
-| Match | Keep shading or Closest colour | Recolour only. As in the palette brush. |
+| **Mode** | Recolour or Scatter | Same modes as the palette brush. |
+| **From** | Any block but the ground, or a palette | Eligible blocks in Recolour mode. |
+| **Match** | Keep shading or Closest colour | Same replacement methods as the palette brush, in Recolour mode. |
 
-For a gradient, **Along** chooses the axis, x, y or z. The gradient starts where you stand when you copy it, two blocks to a step. In the Script Brush, Bottom and Top move its ends on y, from -64 to 319, and Length sets its length on x or z, running the other way when negative. Blend, from 0 to 2, mixes neighbouring steps at their edges. Beyond its ends, the script keeps painting its first or last step.
+For gradient scripts, **Along** selects the `x`, `y`, or `z` axis. The gradient starts at your position when copied, with two blocks per step. In the Script Brush, **Bottom** and **Top** set the `y` endpoints from -64 to 319. **Length** sets the length on `x` or `z`. Negative lengths reverse the direction. **Blend**, from 0 to 2, mixes neighbouring steps at their boundaries. Beyond the endpoints, the script continues with the first or last step.
 
-Paint air lets a script fill air and cave air. It starts off for a gradient and on for a scatter. Axiom's Script Brush never runs a script on void air, so void air stays empty.
+**Paint air** allows changes to air and cave air. It defaults to off for gradients and on for scatter. Axiom's Script Brush never runs on void air.
 
-A script leaves alone the blocks its tool would. A gradient script also leaves stairs, slabs, walls, the ground, plants and blocks with a facing, such as glazed terracotta, as a script can't reshape a block. Within the brush, it paints every solid full block it doesn't leave alone, logs included, on any build. A script can't see Axiom's tool masks, so when a mask cuts a door in two, a recolour script still changes both halves.
+A script preserves the same protected blocks as its tool. Gradient scripts also preserve stairs, slabs, walls, the ground, plants, and blocks with a facing such as glazed terracotta. Scripts cannot choose replacements with corresponding shapes. Within the brush, a gradient script changes every other solid full block, including logs, on any build.
 
-The dialog says what the script changes and how long it is, then lists the rules it follows below a line. Scroll through the details if the list is too long to fit. Two limits:
+Scripts cannot read Axiom's tool masks. If a mask admits one half of a door, a recolour script still changes both halves.
 
-- **Servers.** A server can refuse a script over 1,000 characters, as it counts them, from a player without permission to import blocks. Every scatter and gradient script is longer, and so are most recolour scripts. When a script is over, the dialog shows its length in orange with what to do instead. A From palette sampled from your build makes a recolour script much shorter. The palette brush and the gradient tool have no such limit.
-- **Clipboard.** A script over 40 KB is too long to copy safely, so Copy is greyed out. Choose a From palette or a smaller palette.
+The dialog describes affected blocks, script length, and the script's rules. Long rule lists scroll. Script limits are as follows:
 
-`/chroma axiom recolour <palette>`, `remap "<from palette>" <to palette>`, `scatter <palette>` and `gradient <x|y|z> <saved gradient>` copy the same scripts. Recolour and remap use Keep shading. See [[Keys and commands]].
+- A server can refuse scripts over 1,000 characters from players without block-import permission. The server determines the character count. Every scatter and gradient script exceeds the limit, as do most recolour scripts. The dialog marks excessive length in orange and offers alternatives. A sampled **From** palette shortens recolour scripts. The palette brush and gradient tool do not have this script limit.
+- **Copy** is unavailable for scripts over 40 KB. A **From** palette or a smaller palette reduces script size.
+
+The [[Axiom commands|Keys and commands#axiom]] copy the same scripts. The `recolour` and `remap` commands use **Keep shading**.
 
 ## Hotbar fills into Axiom's hotbars
 
-A hotbar fill can put a palette or gradient's blocks past the ninth into the Axiom hotbars after the one you hold, nine to each. Turn on Axiom hotbars in the fill dialog, or in [[Settings]]. See [[Hotbar fill]].
+With **Axiom hotbars** on in the fill dialog or [[Settings]], blocks after the ninth fill successive Axiom hotbars. Each hotbar receives nine entries, starting after the active hotbar. See [[Hotbar fill]].
 
-![The fill dialog shows nine blocks going to the current hotbar and five to Axiom hotbar 2.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
+![The fill dialog assigns nine blocks to the current hotbar and five to Axiom hotbar 2.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/axiom/hotbar-fill-axiom.png)
 
 ## Import an exported schematic
 
-[[Export|Export and Litematica]] a palette or gradient as `.litematic`, then in Axiom's editor choose File > Import Schematic. The export dialog says so below the saved path. Axiom puts the schematic on its clipboard to place with its own tools and undo.
+Axiom's **File** menu includes **Import Schematic**, which accepts exported `.litematic` files. The [[export dialog|Export and Litematica]] shows that action below the saved path. Axiom loads the schematic onto its clipboard for placement with its own tools and undo.
 
 ## Limits
 
-- The Axiom features need Minecraft 26.3 with Fabric. The other Minecraft lines don't have them.
-- They were tested only with Axiom 6.1.5, and not on a multiplayer server. Chroma Studio reaches some parts of Axiom outside its public interface: the hotbars, leaving and returning to the editor, the tool masks and the tools' icons. Each part can fail on its own in another Axiom version: the hotbars and the editor's state turn off with a reason, the tools change nothing while the masks can't be read, and the icons fall back to Axiom's pencil or show another icon. If the tools can't be added at all, every Axiom feature is off for the session and a message says so.
-- On a slow server, the editor might not come back after the window closes. Press Axiom's editor key then.
-- If Axiom's hotbars stop taking changes partway through a fill and Chroma Studio can't put them back, some slots stay changed. The message names up to three of them, the log lists them all, and Undo puts them back once Axiom's hotbars take changes again. See [[Hotbar fill]].
-- Some shade steps go only one way. With Any building block, sandstone and cut sandstone have no darker step, and terracotta and pink terracotta both darken to red terracotta. Steps between concrete and terracotta can swap one for the other, as few blocks share their hues.
+The integration has these limits:
+
+- Axiom features require Minecraft 26.3 with Fabric. Other supported Minecraft versions do not include them.
+- Testing covers Axiom 6.1.5 and excludes multiplayer servers.
+- Hotbars, editor return, tool masks, and tool icons use Axiom internals outside its public interface. Each can fail independently in another version. Hotbars and editor return disable themselves with a reason. Unreadable masks prevent changes. Icons can fall back to Axiom's pencil or show another icon. Failure to register the tools disables every Axiom feature for the session and displays a message.
+- On a slow server, automatic editor return can fail. Axiom's editor key remains available.
+- If an Axiom hotbar fill fails and rollback fails, some slots stay changed. The message names up to three slots, and the log lists all affected slots. **Undo** restores them once Axiom accepts changes again. See [[Hotbar fill]].
+- Some shade steps are irreversible. With **Any building block**, sandstone and cut sandstone have no darker step. Terracotta and pink terracotta both darken to red terracotta. Concrete and terracotta can replace each other because few blocks share their hues.

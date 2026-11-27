@@ -1,56 +1,56 @@
-Share copies a palette as one line of text, while its JSON file also keeps tags and notes.
+**Share** copies a palette as one line of text. A palette's JSON file also contains its tags and notes.
 
 ## Share strings
 
-Press Share in Palettes. Send the copied line to someone. They open Import and paste it, with Paste or the usual paste key. The dialog shows the palette's name and block count once it reads the string, or says what's wrong. Import stays greyed out until the field holds a readable share string or a file path. Press it to add the palette as an editable one.
+In **Palettes**, **Share** copies the string. The **Import** dialog accepts a string through **Paste** or the usual paste key. It shows the palette's name and block count when it reads the string, or explains an error. **Import** is disabled until the field contains a readable share string or file path. Import adds the palette as an editable palette.
 
 ```
-chroma1:stone,andesite*3,oak_log[axis=y]/Castle
+	chroma1:stone,andesite*3,oak_log[axis=y]/Castle
 ```
 
-The exact entry form is `block_id[property=value,property=value]*weight`. Properties and weight are optional. Entries have commas between them. A `/` after the entries starts the optional name.
+The entry form is `block_id[property=value,property=value]*weight`. Properties and weight are optional. Commas separate entries. A `/` after the entries starts the optional name.
 
 - `chroma1:` is the format prefix.
-- Minecraft blocks can omit `minecraft:`. Modded blocks keep their namespace.
-- Properties go inside brackets. Commas inside brackets separate properties.
-- The weight follows the closing bracket when there are properties. It must be a whole number from 1 up. Leaving it out means 1.
-- The first `/` starts the name. A slash inside a block id is written as `%2F`.
-- Tags and notes aren't in the string.
+- Minecraft blocks can omit `minecraft:`. Modded blocks retain their namespace.
+- Properties go inside brackets, separated by commas.
+- The weight follows the closing bracket when properties are present. It must be a whole number of at least 1. The default is 1.
+- The first `/` starts the name. A slash inside a block ID is written as `%2F`.
+- Share strings do not include tags or notes.
 
-Examples:
+These strings show entries, weights, properties, and a modded block ID:
 
 ```
-chroma1:stone,andesite
-chroma1:stone*7,andesite*3/Walls
-chroma1:oak_log[axis=x]*2,oak_planks/Timber
-chroma1:example:stone%2Fpolished*2/Modded stone
+	chroma1:stone,andesite
+	chroma1:stone*7,andesite*3/Walls
+	chroma1:oak_log[axis=x]*2,oak_planks/Timber
+	chroma1:example:stone%2Fpolished*2/Modded stone
 ```
 
-The last example represents `example:stone/polished`. It needs a mod that supplies that block. Import keeps unknown ids so the palette can travel between instances.
+The last example represents `example:stone/polished` and requires a mod that supplies that block. Import retains unknown IDs so palettes can move between instances.
 
-The chain block is `minecraft:chain` on 1.21.1 and `minecraft:iron_chain` on the newer supported versions, so share strings use `chain` or `iron_chain` accordingly. The Industrial preset already uses the right id for each version.
+The chain block is `minecraft:chain` on 1.21.1 and `minecraft:iron_chain` on newer supported versions. Share strings use `chain` or `iron_chain` accordingly. The Industrial preset uses the appropriate ID for each version.
 
 ## JSON files
 
-Your palettes save automatically in `<game>/config/chromastudio/palettes/`, one JSON file each. Names are based on the palette name, with a numbered suffix when needed. Copy a file to share all its entries, weights, tags and notes. Back up the whole folder to keep your palettes.
+Palettes save automatically as individual JSON files in `<game>/config/chromastudio/palettes/`. File names are based on palette names, with numbered suffixes when needed. A file contains its palette's entries, weights, tags, and notes. The folder can be backed up or files shared.
 
-Import takes a JSON file's path, or Choose file… opens the system file dialog. On Linux, see [[Palettes]] if the dialog doesn't open. Paste a share string into the field, rather than the contents of a JSON file. There is no separate JSON export button. Use the palette's saved file.
+**Import** accepts a JSON file path. **Choose file…** opens the system file dialog. On Linux, see [[Palettes]] if the dialog does not open. The field accepts a share string, but not JSON file contents. There is no separate JSON export button.
 
 A file looks like this:
 
 ```json
-{
-  "format": 1,
-  "name": "Timber",
-  "tags": ["wood", "warm"],
-  "notes": "Logs for the frame.",
-  "entries": [
-    {"block": "minecraft:oak_log", "properties": "axis=x", "weight": 2},
-    {"block": "minecraft:oak_planks", "properties": "", "weight": 1}
-  ]
-}
+	{
+		"format": 1,
+		"name": "Timber",
+		"tags": ["wood", "warm"],
+		"notes": "Logs for the frame.",
+		"entries": [
+			{"block": "minecraft:oak_log", "properties": "axis=x", "weight": 2},
+			{"block": "minecraft:oak_planks", "properties": "", "weight": 1}
+		]
+	}
 ```
 
-The format number must be 1. Properties are a string of comma-separated pairs. A missing optional field uses its default. Unknown block ids remain in the palette, but tools that need an installed block leave them out.
+The format number must be 1. Properties are a string of comma-separated pairs. A missing optional field uses its default. Unknown block IDs remain in the palette, but tools that need an installed block omit them.
 
-These are palette files. [[Export|Export and Litematica]] writes schematics instead.
+[[Export|Export and Litematica]] writes schematics rather than palette files.

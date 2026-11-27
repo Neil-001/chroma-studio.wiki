@@ -1,23 +1,23 @@
-Chroma estimates a block's colour from textures, so some matches and exports need a check in the game.
+Chroma Studio estimates block colours from textures. These limits can affect matches and exports:
 
-- X reads indexed, unshaded texture colour. It doesn't sample actual light or shaders. Use Screen for the rendered appearance.
-- All biomes shows tint ranges but matches where you stand. It doesn't choose the best biome for each candidate.
-- Chests, banners, shulker boxes and heads have no drawing block model. Their indexed colour is a particle-texture guess. They start excluded, and Chests and banners under More… brings them into Match and Gradient.
-- Bells also start excluded by Chests and banners. Their model shows only the support frame, so its colour doesn't represent the actual bell.
-- The texture badge measures colour spread. Wool, gravel and granite can look different from their Grainy label.
-- The index keeps at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
-- A pack edited in place can retain stale cached pixels. Press Refresh in Settings' Block index group to read the textures afresh. See [[Resource packs and modded blocks]].
-- Capture reads loaded chunks only. Its box can contain at most 4,000,000 blocks. Unloaded areas don't count. On 1.21.11 and 1.21.1, water in front of the capture outline hides it.
-- Image ignores pixels less than half opaque. It samples large images before extracting colours.
-- On Linux, file dialogs on 26.2, 1.21.11 and 1.21.1 need a dialog program such as zenity or kdialog. Use the path field to import an image or palette file if the dialog cannot open.
-- Schematics are upright and one block deep, with no side beyond 256. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 along a side.
-- Exports keep block states but don't include entities or block-entity contents. An unknown block or invalid state is left out. Vanilla `.nbt` gaps leave existing world blocks alone.
-- Hotbar fill uses one item per entry. It doesn't encode placed-state properties or weights into those items. Each shulker box holds 27 entries and needs a free inventory slot.
-- The Dye panel can't discover extra dyeable items from server recipes. It has the six vanilla targets plus the `minecraft:dyeable` tag's items.
-- Material sets follow names and a table of exceptions. They don't guarantee every mod's related blocks will group together.
+- **X** reads indexed, unshaded texture colour. It does not sample actual light or shaders. **Screen** samples the rendered appearance.
+- **All biomes** shows tint ranges but matches where you stand. It does not choose the best biome for each candidate.
+- Chests, banners, shulker boxes, and heads have no drawing block model. Their indexed colour is a particle texture guess. They start excluded. **Chests and banners** under **More…** includes them in Match and Gradient.
+- **Chests and banners** also excludes bells by default. Their model shows only the support frame, whose colour does not represent the bell.
+- The texture badge measures colour spread. Wool, gravel, and granite can look different from their **Grainy** label.
+- The index retains at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
+- A pack edited in place can retain stale cached pixels. **Refresh** in the **Block index** settings reads textures afresh. See [[Resource packs and modded blocks]].
+- Capture reads loaded chunks only, and its box can contain at most 4,000,000 blocks. Unloaded areas do not count. On 1.21.11 and 1.21.1, water in front of the capture outline hides it.
+- **Image** ignores pixels less than half opaque. It samples large images before extracting colours.
+- On Linux, file dialogs on 26.2, 1.21.11, and 1.21.1 require a dialog program such as `zenity` or `kdialog`. The path field also accepts image and palette files.
+- Schematics are upright and one block deep, with no side beyond 256 blocks. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 blocks along a side.
+- Exports keep block states but do not include entities or block-entity contents. Unknown blocks and invalid states are left out. Gaps in vanilla `.nbt` files leave existing world blocks alone.
+- Hotbar fill uses one item per entry. Items do not encode placed-state properties or weights. Each shulker box holds 27 entries and requires a free inventory slot.
+- The **Dye** panel cannot discover extra dyeable items from server recipes. It includes the six vanilla targets and items in the `minecraft:dyeable` tag.
+- Material sets follow names and a table of exceptions. They do not guarantee that every mod's related blocks group together.
 - EMI lookup is untested on every supported Minecraft line. JEI and REI are the tested recipe integrations.
 - The nine translations beyond English were generated by a program. Corrections are welcome.
 
-Chroma has no server component, accounts or structure import, and places nothing directly. WorldEdit's Send action asks the server to run the command as chat. Litematica placement loads a schematic for that mod's tools. Chroma's tools in Axiom's editor hand their changes to Axiom. Those integrations handle any changes to blocks. The [[Axiom]] page has the limits of that integration.
+Chroma Studio has no server component, accounts, or structure import. WorldEdit's **Send** action asks the server to run a chat command. Litematica placement loads a schematic for that mod's tools. Chroma Studio's tools in Axiom's editor hand changes to Axiom. Those integrations handle changes to blocks. See [[Axiom]] for its integration limits.
 
-[Report a problem](https://github.com/Neil-001/chroma-studio/issues) with the loader, mod version, resource packs and steps to reproduce it. `/chroma debug <block id>` can provide the indexed textures and colours for a surprising result.
+A [problem report](https://github.com/Neil-001/chroma-studio/issues) needs the loader, mod version, resource packs, and steps to reproduce the problem. `/chroma debug <block id>` provides indexed textures and colours for a surprising result.

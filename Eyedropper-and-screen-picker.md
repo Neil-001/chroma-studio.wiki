@@ -1,29 +1,29 @@
-The eyedropper reads a block's indexed texture, while the screen picker reads the picture on your screen.
+The eyedropper reads a block's indexed texture. The screen picker reads the picture on the screen.
 
 ![A grass block's sampled top colour and the hotbar labels.](https://raw.githubusercontent.com/Neil-001/chroma-studio/main/listing/gallery/08-eyedropper.jpg)
 
 ## Eyedropper
 
-Look at a block within reach and press X. The mod reads the face you hit, the state as placed and the tint at that position. It makes that face the Match target and copies the average colour's hex code.
+**X** samples a block within reach. The eyedropper reads the targeted face, the placed state, and the tint at that position. It makes the face the Match target and copies the average colour's hex code.
 
-The readout at the top of the screen shows the block, a swatch of the colour, the name, differing state properties, the face and the hex code, and says when the hex was copied. It lasts four seconds by default and pauses while a screen covers it. Change Readout time in [[Settings]] to keep it longer.
+The readout at the top of the screen shows the block, colour swatch, name, differing state properties, face, and hex code. It also reports when the hex code was copied. The readout lasts four seconds by default and pauses while a screen covers it. **Readout time** in [[Settings]] changes its duration.
 
-Shift and X also opens Match. The Block button in Match closes the window and makes the next successful X press bring it back.
+**Shift + X** also opens Match. The **Block** button in Match closes the window. The next successful **X** sample reopens it.
 
-The colour comes from the texture index. World lighting and shaders don't change it. The target keeps the tint at the sampled position, even if you choose another candidate biome afterward. Water and lava can be sampled too.
+The colour comes from the texture index. World lighting and shaders do not change it. The target keeps the tint at the sampled position even when the candidate biome changes. Water and lava can also be sampled.
 
-While [[Capture|Palettes]] is armed, X marks its corners instead of sampling a colour.
+While [[Capture|Palettes]] is armed, **X** marks its corners instead of sampling a colour.
 
-In [[Axiom]]'s editor, which hides the crosshair, X reads the block under the mouse instead. The Chroma eyedropper tool in Axiom's editor does the same when you right-click a block.
+In [[Axiom]]'s editor, which hides the crosshair, **X** reads the block under the mouse. Right-clicking a block with the Chroma eyedropper tool in Axiom's editor does the same.
 
 ## Screen picker
 
-Press Screen in Match. The Chroma window steps aside. A reticle marks the pointer, and a magnifier beside it outlines the pixels the picker averages and shows their hex code. Left-click to choose the colour. Escape or another mouse button cancels.
+**Screen** in Match opens the screen picker. A reticle marks the pointer. A magnifier outlines the pixels the picker averages and shows their hex code. Left-click selects the colour. **Escape** or another mouse button cancels the picker.
 
-The picker averages a 3 by 3 square of physical screen pixels. It reads the last displayed frame, so lighting, shaders and anything visible there can affect the result. Use it to match the appearance of a build in its lighting. Use X to match the block texture itself.
+The picker averages a 3 by 3 square of physical screen pixels from the last displayed frame. Lighting, shaders, and anything visible in that frame can affect the result. The screen picker matches a build's appearance in its lighting. The eyedropper matches the block texture.
 
 ## Dyeing
 
-Dye… in Match gives a new item in the current colour. It offers leather helmet, chestplate, leggings, boots, leather horse armour and wolf armour. Modded items can join through the `minecraft:dyeable` item tag.
+**Dye…** in Match gives a new item in the current colour. The list contains leather helmet, chestplate, leggings, boots, leather horse armour, and wolf armour. Modded items can join through the `minecraft:dyeable` item tag.
 
-It needs creative mode or operator rights. It gives a new dyed item. It doesn't recolour the armour you already wear. Minecraft 26.3 and 26.2 don't supply that tag themselves, and the client can't discover extra dyeable items from server crafting recipes. Minecraft 1.21.11 and 1.21.1 still ship the tag with those same items.
+Dyeing requires creative mode or operator rights. It gives a new dyed item and does not recolour worn armour. Minecraft 26.3 and 26.2 do not supply the tag. The client cannot discover extra dyeable items from server crafting recipes. Minecraft 1.21.11 and 1.21.1 ship the tag with the same items.
