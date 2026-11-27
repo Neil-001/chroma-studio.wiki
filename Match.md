@@ -8,7 +8,7 @@ The colour square controls saturation and brightness, and the hue bar controls h
 
 The **Colour sliders** setting replaces them with red, green, and blue sliders or HSL hue, saturation, and lightness sliders. Matching works the same either way.
 
-The text field accepts a hex code, RGB values from 0 to 255, or HSL values. HSL uses hue from 0 to 360 and saturation and lightness from 0 to 100. With RGB or HSL sliders, the field accepts OKLCH instead. Lightness ranges from 0 to 1, chroma from 0 to 0.4, and hue from 0 to 360. An example is `0.60,.078,190`. A recent colour can be selected again.
+Hover over a colour field to see its format. Hex takes six digits, such as `#FF8800`. RGB values range from 0 to 255. HSL uses hue from 0 to 360 and saturation and lightness from 0 to 100. With RGB or HSL sliders, the field accepts OKLCH instead. Lightness ranges from 0 to 1, chroma from 0 to 0.4, and hue from 0 to 360. An example is `0.60,.078,190`. Hover over a recent swatch for its hex code. Click the swatch to match that colour again.
 
 The item slot selects the block in hand as the target. Scrolling over it steps through the hotbar. The slot accepts a click on the held block rather than a dragged item.
 

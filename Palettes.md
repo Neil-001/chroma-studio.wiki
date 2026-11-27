@@ -18,7 +18,7 @@ The header shows the palette's name and, when space permits, its block count. Ea
 
 ## Generate
 
-**Generate** starts with the **Match** target’s colour. Its colour field accepts another hex colour. **In hand** selects the held block’s colour. **Harmony** selects the harmony, and **Colours** selects the number of colours, six by default. Lightness varies around the seed automatically. There is no separate lightness ramp control.
+**Generate** starts with the **Match** target’s colour. Enter six hex digits, such as `#FF8800`, to use another colour. **In hand** selects the held block’s colour. **Harmony** selects the harmony, and **Colours** selects the number of colours, six by default. Lightness varies around the seed automatically. There is no separate lightness ramp control.
 
 The preview shows the blocks **Generate** will save, ordered by hue, with their colours. Hovering over a block shows its name. **Generate** saves those blocks. **Cancel** closes the dialog without saving.
 

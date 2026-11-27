@@ -4,7 +4,9 @@ Gradient chooses a different block for each step between two or more colours or 
 
 ## Stops
 
-A gradient has two to eight stops. The selected stop has a blue outline. **Add** inserts a typed hex colour after the selected stop. **In hand** adds the held block. Right-clicking a Match result also adds it as a stop.
+A gradient has two to eight stops. The selected stop has a blue outline. Enter six hex digits, such as `#FF8800`, and choose **Add** to insert the colour after the selected stop. **In hand** adds the held block. Right-clicking a Match result also adds it as a stop.
+
+![The instruction that appears when a hex colour is incomplete.](images/gradient-hex-instruction.png)
 
 Dragging a stop moves it left or right. A marker shows its destination, and the gradient recalculates on release. A click without movement selects the stop.
 
