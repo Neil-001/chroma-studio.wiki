@@ -87,6 +87,6 @@ The 3D view uses orthographic projection by default, with far blocks as large as
 
 ## Toolbar actions
 
-**Export** opens [[Export and Litematica]]. **WorldEdit** opens the [[WorldEdit]] command builder. **Hotbar** opens [[Hotbar fill]] with **Fill** and **Undo**. On 26.3 with Fabric and Axiom, **Axiom script** makes a script for Axiom's Script Brush from the palette. See [[Axiom]].
+**Export** opens [[Export and Litematica]]. **WorldEdit** opens the [[WorldEdit]] command builder. **Hotbar** opens [[Hotbar fill]] with **Fill** and **Undo**. On Fabric with Axiom, **Axiom script** makes a script for Axiom's Script Brush from the palette. See [[Axiom]].
 
 When the toolbar does not fit on one row, it wraps into two rows of labelled buttons. If two rows do not fit, it shows only icons. Hovering over an icon shows its name. With no palette selected, or an empty palette, the entries area identifies tools that need one. Inapplicable controls remain visible with tooltips explaining why.

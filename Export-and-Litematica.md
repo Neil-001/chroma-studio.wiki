@@ -49,7 +49,7 @@ Fabric uses Litematica with MaLiLib. NeoForge uses Forgematica with MaFgLib. The
 
 ## Axiom
 
-With Axiom installed on 26.3 with Fabric, the export dialog shows **File > Import Schematic** below the saved path. Axiom reads `.litematic` files. Axiom's tools place the schematic and provide undo. See [[Axiom]].
+After a `.litematic` export on Fabric with the Axiom integration available, the export dialog shows **File > Import Schematic** below the saved path. Axiom reads `.litematic` files. Axiom's tools place the schematic and provide undo. See [[Axiom]].
 
 ## Commands
 

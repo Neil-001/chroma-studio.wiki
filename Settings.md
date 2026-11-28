@@ -123,7 +123,7 @@ These lines appear on indexed block items in inventory tooltips. They use the cu
 | Setting | Default | What it does |
 |---|---|---|
 | **Litematica placement** | **Where you look** | **Where you look** or **Where you stand**. Looking falls back to your position when no block is in reach. |
-| **Axiom hotbars in a hotbar fill** | **Off** | Puts the blocks past the ninth into Axiom's hotbars, on 26.3 with Fabric. See [[Hotbar fill]]. Shown only with Axiom. Greyed out with an Axiom whose hotbars Chroma Studio doesn't know. |
+| **Axiom hotbars in a hotbar fill** | **Off** | Puts the blocks past the ninth into Axiom's hotbars, on Fabric. See [[Hotbar fill]]. Shown only with Axiom. Greyed out with an Axiom whose hotbars Chroma Studio doesn't know. |
 
 The [[Axiom]] palette brush also saves its last palette, mode, **From**, **Match**, radius, and **Whole build**. These have no rows of their own. **Reset** and **Undo** for **Integrations** cover those too.
 

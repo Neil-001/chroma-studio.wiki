@@ -13,6 +13,8 @@ Chroma Studio's keys and commands run on your client, so they work on servers wi
 
 All six are in **Options**, under **Controls**, then **Key Binds**, then **Chroma Studio**. **Key binds…** in Chroma Studio settings opens that screen.
 
+On Fabric for 1.21 and 1.21.1, each key runs only one bind. By default, **C** and **X** also belong to the game's **Save Hotbar Activator** and **Load Hotbar Activator**, so **C** does not open the window and **X** does not sample a block. **C** still closes the window while it is open. **Key Binds** marks clashing keys in red. Binding either side of a clash to another key fixes it.
+
 **Escape** closes a dialog or panel before the window. During screen picking or world capture it cancels that action.
 
 ## Match
@@ -70,7 +72,7 @@ Unquoted palette names can have spaces. If a name ends in a layout, format, or `
 	/chroma axiom gradient <x|y|z> <saved gradient>
 ```
 
-These commands need [[Axiom]] on 26.3 with Fabric. `block` makes Axiom's active block the Match target and opens Match. The others copy a script for Axiom's Script Brush, as **Axiom script** on the Palettes and Gradient tabs does. Palettes are named as the Palettes tab shows them, ignoring case. The **From** palette of `remap` needs double quotes when its name has spaces. Without Axiom, and on NeoForge, Chroma Studio does not add them. The Axiom page explains each script.
+These commands need [[Axiom]] on Fabric. `block` makes Axiom's active block the Match target and opens Match. The others copy a script for Axiom's Script Brush, as **Axiom script** on the Palettes and Gradient tabs does. Palettes are named as the Palettes tab shows them, ignoring case. The **From** palette of `remap` needs double quotes when its name has spaces. Without Axiom, and on NeoForge, Chroma Studio does not add them. The Axiom page explains each script.
 
 ## Debug the index
 

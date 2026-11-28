@@ -79,4 +79,4 @@ Saved gradients are kept in `config/chromastudio/gradients.json`. Other mods can
 
 **Fill hotbar**, **Copy list**, **Save as palette**, and **Export** use the displayed blocks, including replacements. These buttons sit along the bottom of the tab with **Saved…**. They take a second line when the window is too narrow, including at its smallest size in some languages.
 
-**Fill hotbar** opens [[Hotbar fill]]. **Copy list** copies block IDs with state properties, one per line. **Save as palette** creates an editable palette. **Export** opens the [[export dialog|Export and Litematica]], starting with a strip. On 26.3 with Fabric and Axiom, **Axiom script** creates a script for Axiom's Script Brush. Axiom's editor also has a [[gradient tool|Axiom#gradient-tool]].
+**Fill hotbar** opens [[Hotbar fill]]. **Copy list** copies block IDs with state properties, one per line. **Save as palette** creates an editable palette. **Export** opens the [[export dialog|Export and Litematica]], starting with a strip. On Fabric with Axiom, **Axiom script** creates a script for Axiom's Script Brush. Axiom's editor also has a [[gradient tool|Axiom#gradient-tool]].

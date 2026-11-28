@@ -4,7 +4,7 @@ Install Chroma Studio on your client and open it in a world.
 
 Check the [[installation requirements|Installation requirements]] for your Minecraft line and loader before installing.
 
-1. Choose the file for your Minecraft line and loader, such as `1.3.0+mc26.3-fabric` or `1.2.1+mc1.21.1-fabric`.
+1. Choose the file for your Minecraft line and loader, such as `1.3.0+mc26.3-fabric` or `1.3.0+mc1.21.1-fabric`.
 2. Download the file from [Modrinth](https://modrinth.com/mod/chroma-studio) or CurseForge.
 3. Put the jar in the instance's `mods` folder.
 4. Install the required dependencies for your Minecraft line.
@@ -14,6 +14,8 @@ Check the [[installation requirements|Installation requirements]] for your Minec
 1. Join a world.
 2. Press **C** to open Chroma Studio.
 3. Select **Match**, **Gradient**, **Palettes**, or **Explore** in the title bar.
+
+On Fabric for 1.21 and 1.21.1, **C** does not open Chroma Studio until you change a clashing key bind. See [[Keys and commands|Keys-and-commands#keys]].
 
 See [[Window and controls]] for resizing, fullscreen, pinning, and other controls.
 

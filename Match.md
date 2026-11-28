@@ -12,7 +12,7 @@ Hover over a colour field to see its format. Hex takes six digits, such as `#FF8
 
 The item slot selects the block in hand as the target. Scrolling over it steps through the hotbar. The slot accepts a click on the held block rather than a dragged item.
 
-**Block** closes the window for an eyedropper sample with **X**. The window returns with the sampled face as its target. **Screen** selects a colour from the game picture. [[Eyedropper and screen picker]] explains the difference. On 26.3 with Fabric and Axiom, the **Axiom** button at the end of the hex row matches [[Axiom's active block|Axiom#axioms-active-block-in-match]].
+**Block** closes the window for an eyedropper sample with **X**. The window returns with the sampled face as its target. **Screen** selects a colour from the game picture. [[Eyedropper and screen picker]] explains the difference. On Fabric with Axiom, the **Axiom** button at the end of the hex row matches [[Axiom's active block|Axiom#axioms-active-block-in-match]].
 
 **Dye…** opens a list of dyeable items in the target colour, which the first line names. Selecting an item gives it to you. This requires creative mode or operator rights. The list includes leather armour, leather horse armour, wolf armour, and items other mods put in `minecraft:dyeable`.
 
@@ -34,7 +34,7 @@ The face, colour difference, and biome tint buttons show their names, such as **
 
 The kind control starts on **All kinds**. It offers **Block**, **Slab**, **Stairs**, **Wall**, **Fence**, **Fence gate**, **Pane**, **Trapdoor**, **Door**, **Shelf**, **Carpet**, **Glass**, **Leaves**, **Plant**, **Fluid**, **Light**, and **Other**.
 
-On 1.21.1, **Shelf** has no matches because that version has no shelves. It also has no pale moss carpet. On the other supported versions, pale moss carpet counts as **Carpet**.
+On 1.21 and 1.21.1, **Shelf** has no matches because those versions have no shelves. They also have no pale moss carpet. On the other supported versions, pale moss carpet counts as **Carpet**.
 
 **Cube** lists full cubes. **Solid** lists blocks you cannot walk through. **Opaque** lists blocks you cannot see through. These start off unless their defaults change in Settings.
 

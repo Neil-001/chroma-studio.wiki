@@ -16,17 +16,17 @@ The first nine entries with items go into the hotbar in order, one item per slot
 
 A shulker box also needs a free slot. A box without a slot is dropped at your feet with its blocks inside.
 
-In Chroma Studio 1.3.0, the dialog shows a row for each destination, its count, and the blocks themselves. Hovering over a block shows its name. Blocks that may drop at your feet have a separate row and warning. Overflow settings are disabled for a fill of nine blocks or fewer.
+The dialog shows a row for each destination, its count, and the blocks themselves. Hovering over a block shows its name. Blocks that may drop at your feet have a separate row and warning. Overflow settings are disabled for a fill of nine blocks or fewer.
 
 The fill result message reports how many blocks went into the hotbar, slots, and boxes, and how many blocks or boxes were dropped.
 
-In creative mode, the mod uses inventory packets and the creative inventory's drop packet. The game accepts about 70 such drops at once. The fill result message reports any that are left out. On 1.21.1, the mod cannot tell how many the server will accept. It sends one every two seconds instead, a rate the server can sustain at half speed. The last drops arrive after the fill result message. **Undo** forgets drops still waiting. A server running far behind or intervening creative inventory drops can still cost a stack.
+In creative mode, the mod uses inventory packets and the creative inventory's drop packet. The game accepts about 70 such drops at once. The fill result message reports any that are left out. On 1.21 and 1.21.1, the mod cannot tell how many the server will accept. It sends one every two seconds instead, a rate the server can sustain at half speed. The last drops arrive after the fill result message. **Undo** forgets drops still waiting. A server running far behind or intervening creative inventory drops can still cost a stack.
 
 For operators in survival, the mod sends `/item replace` commands as you and `/give` for blocks without slots. `/give` adds a block to a matching stack with room, or drops it otherwise. Success replies stay out of chat. Errors still appear.
 
 ## Axiom's hotbars
 
-With [[Axiom]] on 26.3 with Fabric, a fill can put blocks past the ninth into Axiom's extra hotbars. **Axiom hotbars** in the fill dialog shares its value with **Axiom hotbars in a hotbar fill** in [[Settings]]. The default is off.
+With [[Axiom]] on Fabric, a fill can put blocks past the ninth into Axiom's extra hotbars. **Axiom hotbars** in the fill dialog shares its value with **Axiom hotbars in a hotbar fill** in [[Settings]]. The default is off.
 
 The first nine blocks go into the active hotbar. The rest go into subsequent Axiom hotbars, nine per hotbar. The dialog names those hotbars and notes that shulker boxes are off. It warns when a fill would replace something other than the block destined for a slot. Axiom's menu opens with its key, **Left Alt** by default. Scrolling there selects the extra hotbars. **Undo** restores replaced contents even after switching hotbars.
 

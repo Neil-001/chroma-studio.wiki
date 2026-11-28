@@ -34,6 +34,10 @@ A pack edited under the same ID can retain cached pixels. **Refresh** in the **B
 
 Their colour is a guess from a particle texture. **Chests and banners** under **More…** includes them in Match and Gradient. See [[Resource packs and modded blocks]].
 
+## Why don't C and X work in the world?
+
+On Fabric for 1.21 and 1.21.1, the game's **Save Hotbar Activator** and **Load Hotbar Activator** use the same keys. Those versions run one bind per key. Rebinding either side in **Key Binds** fixes it. See [[Keys and commands|Keys-and-commands#keys]].
+
 ## Why doesn't R open a recipe?
 
 Recipe lookup requires a viewer for your Minecraft line and a hovered Match result. The **Look up a block's recipe** binding determines which key opens recipes. JEI and REI have tested integrations. See [[Resource packs and modded blocks]].

@@ -1,4 +1,4 @@
-Chroma Studio integrates with [Axiom](https://modrinth.com/mod/axiom), a building editor, on Minecraft 26.3 with Fabric. The integration requires Chroma Studio 1.3.0.
+Chroma Studio integrates with [Axiom](https://modrinth.com/mod/axiom), a building editor, on Fabric. The integration requires Chroma Studio 1.3.0 and works on every supported Minecraft line.
 
 Chroma Studio adds editor tools, Script Brush scripts from palettes and gradients, and hotbar fills. Only the editor tools change world blocks directly. Axiom handles their permissions, server checks, and undo. Each stroke or **Apply** that changes blocks creates one history entry.
 
@@ -6,7 +6,7 @@ Chroma Studio adds editor tools, Script Brush scripts from palettes and gradient
 
 ## Requirements
 
-Chroma Studio, Axiom, and Fabric API belong in the same Fabric instance's `mods` folder. See [[Getting started]] for installation steps. Chroma Studio 1.3.0 was built against Axiom 6.1.5.
+Chroma Studio, Axiom, and Fabric API belong in the same Fabric instance's `mods` folder. See [[Getting started]] for installation steps. Axiom's release must match your Minecraft line. Chroma Studio 1.3.0 was tested with Axiom 6.1.5 on each line.
 
 Axiom controls, settings, and commands are absent on NeoForge and on Fabric without Axiom. An unsupported Axiom version or an integration error leaves the affected controls greyed out. Their tooltips give the reason.
 
@@ -182,7 +182,7 @@ Opening Chroma Studio temporarily leaves Axiom's editor because its 3D view is t
 
 The editor does not reopen if you leave creative mode, open another screen, or reopen the editor yourself in between. Axiom's editor key opens the editor if automatic return fails.
 
-In the editor, **X** reads the block under the mouse because the editor hides the crosshair. See [[Eyedropper and screen picker]].
+In the editor, **X** reads the block under the mouse because the editor hides the crosshair. See [[Eyedropper and screen picker]]. On 1.21 and 1.21.1, **X** works after you resolve its clash with a game key bind. See [[Keys and commands|Keys-and-commands#keys]].
 
 ## Axiom's active block in Match
 
@@ -231,8 +231,8 @@ Axiom's **File** menu includes **Import Schematic**, which accepts exported `.li
 
 The integration has these limits:
 
-- Axiom features require Minecraft 26.3 with Fabric. Other supported Minecraft versions do not include them.
-- Testing covers Axiom 6.1.5 and excludes multiplayer servers.
+- Axiom features require Fabric. They are absent on NeoForge.
+- Testing covers Axiom 6.1.5 on each supported Minecraft line and excludes multiplayer servers.
 - Hotbars, editor return, tool masks, and tool icons use Axiom internals outside its public interface. Each can fail independently in another version. Hotbars and editor return disable themselves with a reason. Unreadable masks prevent changes. Icons can fall back to Axiom's pencil or show another icon. Failure to register the tools disables every Axiom feature for the session and displays a message.
 - On a slow server, automatic editor return can fail. Axiom's editor key remains available.
 - If an Axiom hotbar fill fails and rollback fails, some slots stay changed. The message names up to three slots, and the log lists all affected slots. **Undo** restores them once Axiom accepts changes again. See [[Hotbar fill]].

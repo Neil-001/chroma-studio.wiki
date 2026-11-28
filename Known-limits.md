@@ -9,6 +9,7 @@ Chroma Studio estimates block colours from textures. These limits can affect mat
 - A pack edited in place can retain stale cached pixels. **Refresh** in the **Block index** settings reads textures afresh. See [[Resource packs and modded blocks]].
 - Capture reads loaded chunks only, and its box can contain at most 4,000,000 blocks. Unloaded areas do not count. On 1.21.11 and 1.21.1, water in front of the capture outline hides it.
 - **Image** ignores pixels less than half opaque. It samples large images before extracting colours.
+- On Fabric for 1.21 and 1.21.1, **C** does not open the window and **X** does not sample a block. The game's hotbar activator binds share those keys until you rebind one side. See [[Keys and commands|Keys-and-commands#keys]].
 - On Linux, file dialogs on 26.2, 1.21.11, and 1.21.1 require a dialog program such as `zenity` or `kdialog`. The path field also accepts image and palette files.
 - Schematics are upright and one block deep, with no side beyond 256 blocks. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 blocks along a side.
 - Exports keep block states but do not include entities or block-entity contents. Unknown blocks and invalid states are left out. Gaps in vanilla `.nbt` files leave existing world blocks alone.
