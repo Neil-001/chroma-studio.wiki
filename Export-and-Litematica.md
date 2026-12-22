@@ -1,8 +1,8 @@
 **Export** writes a palette as a schematic. Litematica can load it as a selected placement.
 
-**Export** is available in **Palettes** and **Gradient**. **Export** in **Diorama** opens the dialog with the displayed wall. Saving a file does not require creative mode, operator rights, or Litematica.
+**Export** is available in **Palettes** and **Gradient**. **Export** in **Diorama** opens the dialog with the displayed house or wall. Saving a file does not require creative mode, operator rights, or Litematica.
 
-**Layout** selects the next layout on a click and the previous layout on a right-click. The preview shows the layout in the palette's colours and gives its size in blocks. Hovering over a preview block shows its name. **Reroll** changes the random arrangement for **Noise clusters**, **Height gradient**, and **Random dither**. A layout's automatic size displays **auto**. Inapplicable settings display `—`.
+**Layout** selects the next layout on a click and the previous layout on a right-click. The preview shows the layout in the palette's colours and gives its size in blocks. Hovering over a preview block shows its name. A house appears from the front. **Reroll** changes the random arrangement for **Noise clusters**, **Height gradient**, **Random dither**, and **House**. A layout's automatic size displays **auto**. Inapplicable settings display `—`.
 
 ## Formats and layouts
 
@@ -16,12 +16,13 @@
 | **Noise clusters** | A wall of clustered blocks, mixed by weight |
 | **Height gradient** | A wall in palette order from bottom to top, with weights setting the shares |
 | **Random dither** | A wall of randomly mixed blocks, by weight |
+| **House** | A small house, 11 blocks wide, 10 high, and 9 deep. See [[Palettes|Palettes#house]]. |
 
-All layouts are upright and one block deep. Width runs east and height runs upward. Diorama layouts start at 16 by 9. **Height** and **Width** allow up to 256 where applicable. **Patch size** allows 1 to 16. **Gap** adds one block of air between entries in **Strip**, **Wall**, and **Patch grid**. It does not apply to the mixed walls.
+Every layout except **House** is an upright wall, one block deep. Width runs east and height runs upward. **Noise clusters**, **Height gradient**, and **Random dither** start at 16 by 9. **Height** and **Width** allow up to 256 where applicable. **Patch size** allows 1 to 16. **Gap** adds one block of air between entries in **Strip**, **Wall**, and **Patch grid**. It does not apply to the mixed walls. **House** has a fixed size and no gap.
 
-Weights affect the three mixed walls. **Strip**, **Wall**, and **Patch grid** give each entry the same space.
+Weights affect the three mixed walls and the house. **Strip**, **Wall**, and **Patch grid** give each entry the same space.
 
-The exporter omits unknown blocks, invalid states, and entries past a layout's 256-block limit. It reports the omissions. If no blocks resolve, it writes no file. Vanilla structure blocks have a smaller 48-block loading limit.
+The exporter omits unknown blocks, invalid states, entries past a layout's 256-block limit, and entries that a house has no place for. It reports the omissions. If no blocks resolve, it writes no file. Vanilla structure blocks have a smaller 48-block loading limit.
 
 In `.nbt`, gap cells are omitted. Loading the structure does not clear existing blocks in its gaps.
 

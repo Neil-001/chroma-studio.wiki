@@ -1,4 +1,4 @@
-Chroma Studio integrates with [Axiom](https://modrinth.com/mod/axiom), a building editor, on Fabric. The integration requires Chroma Studio 1.3.0 and works on every supported Minecraft line.
+Chroma Studio integrates with [Axiom](https://modrinth.com/mod/axiom), a building editor, on Fabric. The integration requires Chroma Studio 1.3.0 or newer and works on every supported Minecraft line.
 
 Chroma Studio adds editor tools, Script Brush scripts from palettes and gradients, and hotbar fills. Only the editor tools change world blocks directly. Axiom handles their permissions, server checks, and undo. Each stroke or **Apply** that changes blocks creates one history entry.
 
@@ -6,7 +6,7 @@ Chroma Studio adds editor tools, Script Brush scripts from palettes and gradient
 
 ## Requirements
 
-Chroma Studio, Axiom, and Fabric API belong in the same Fabric instance's `mods` folder. See [[Getting started]] for installation steps. Axiom's release must match your Minecraft line. Chroma Studio 1.3.0 was tested with Axiom 6.1.5 on each line.
+Chroma Studio, Axiom, and Fabric API belong in the same Fabric instance's `mods` folder. See [[Getting started]] for installation steps. Axiom's release must match your Minecraft line. Testing used Axiom 6.2.1 on 26.4 and Axiom 6.1.5 on older lines.
 
 Axiom controls, settings, and commands are absent on NeoForge and on Fabric without Axiom. An unsupported Axiom version or an integration error leaves the affected controls greyed out. Their tooltips give the reason.
 

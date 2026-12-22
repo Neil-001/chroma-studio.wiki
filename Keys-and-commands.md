@@ -10,8 +10,9 @@ Chroma Studio's keys and commands run on your client, so they work on servers wi
 | Toggle fullscreen window | Unbound | Switches between windowed and fullscreen while Chroma Studio is open |
 | Capture a palette | Unbound | Starts Capture. While armed, picks a corner. |
 | Look up a block's recipe | **R** | Looks up the hovered Match result's recipe |
+| Scroll through shades (hold) | **Z** | While held, scrolling swaps the block in your hand for a lighter or darker one. See [[Shade scroll]]. |
 
-All six are in **Options**, under **Controls**, then **Key Binds**, then **Chroma Studio**. **Key binds…** in Chroma Studio settings opens that screen.
+All seven are in **Options**, under **Controls**, then **Key Binds**, then **Chroma Studio**. **Key binds…** in Chroma Studio settings opens that screen.
 
 On Fabric for 1.21 and 1.21.1, each key runs only one bind. By default, **C** and **X** also belong to the game's **Save Hotbar Activator** and **Load Hotbar Activator**, so **C** does not open the window and **X** does not sample a block. **C** still closes the window while it is open. **Key Binds** marks clashing keys in red. Binding either side of a clash to another key fixes it.
 
@@ -24,7 +25,7 @@ On Fabric for 1.21 and 1.21.1, each key runs only one bind. By default, **C** an
 	/chroma <block id>
 ```
 
-Examples are `/chroma #ff8800`, `/chroma #f80`, and `/chroma oak_planks`. Hex accepts three or six digits, with or without `#`. Three digits expand to six. Block IDs can omit `minecraft:`. A registered block ID wins over a hex-like name without `#`.
+Examples are `/chroma #ff8800`, `/chroma #f80`, and `/chroma oak_planks`. Hex accepts three or six digits, with or without `#`. Three digits expand to six. Block IDs can omit `minecraft:`. A registered block ID wins over a hex-like name without `#`. A target that is neither a block nor a colour turns red while you type it.
 
 The command opens Match. It accepts a block ID, rather than a block-state expression. A palette share string supplies states in an export.
 
@@ -45,13 +46,13 @@ The command takes two corners as six absolute integers. `~` and `^` coordinates 
 
 | Option | Accepted words |
 |---|---|
-| Layout | `strip`, `wall`, `patch_grid`, `noise_clusters`, `height_gradient`, `dither` |
+| Layout | `strip`, `wall`, `patch_grid`, `noise_clusters`, `height_gradient`, `dither`, `house` |
 | Format | `litematic`, `nbt` |
 | Placement | `place` |
 
 Hyphens can replace underscores in layout names. Options ignore case. Each option can appear once after the share string, in any order. Unknown options after a quoted share string produce an error. With an unquoted named palette, an unrecognised word can become part of the name. Quoting named palettes makes mistyped options produce an error.
 
-With no options, export uses **Layout** in Settings, `.litematic`, the configured patch size and gap, and a new arrangement for mixed walls. Wall height is 3. Mixed walls are 16 by 9. The export dialog supports other dimensions.
+With no options, export uses **Layout** in Settings, `.litematic`, the configured patch size and gap, and a new arrangement for mixed walls. Wall height is 3. Mixed walls are 16 by 9. A house uses the automatic block for each part. The export dialog supports other dimensions.
 
 Unquoted palette names can have spaces. If a name ends in a layout, format, or `place`, the whole share string needs double quotes:
 

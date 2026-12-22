@@ -2,6 +2,8 @@ Biome controls compare grass, leaves, water, and other tinted blocks in a chosen
 
 A green corner on a result's icon marks a texture the game tints. A tint can also depend on block state, such as redstone power, rather than biome.
 
+The default [[Match]] filters leave out leaves, plants, and water, which aren't full blocks, and grass blocks, which change by themselves. **All kinds** adds the first group. Turning off **Changes** under **Leave out** adds grass blocks.
+
 | Match control | What it uses |
 |---|---|
 | **Here** | Your position in the world, including Minecraft's biome blending |

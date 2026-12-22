@@ -1,6 +1,6 @@
 Chroma Studio runs on the client. It does not need to be installed on the server.
 
-Each Minecraft line in this table has Chroma Studio 1.3.0 with the same features.
+Each Minecraft line in this table has Chroma Studio 1.4.0 with the same features.
 
 | Minecraft Java | Java | Fabric API minimum | NeoForge minimum |
 |---|---|---|---|

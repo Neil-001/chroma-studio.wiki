@@ -7,6 +7,7 @@
 - [[Gradient]]
 - [[Palettes]]
 - [[Eyedropper and screen picker]]
+- [[Shade scroll]]
 - [[Biome tints]]
 - [[Texture and viewing distance]]
 - [[Export and Litematica]]

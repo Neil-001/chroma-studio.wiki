@@ -2,7 +2,7 @@ Chroma Studio estimates block colours from textures. These limits can affect mat
 
 - **X** reads indexed, unshaded texture colour. It does not sample actual light or shaders. **Screen** samples the rendered appearance.
 - **All biomes** shows tint ranges but matches where you stand. It does not choose the best biome for each candidate.
-- Chests, banners, shulker boxes, and heads have no drawing block model. Their indexed colour is a particle texture guess. They start excluded. **Chests and banners** under **More…** includes them in Match and Gradient.
+- Chests, banners, shulker boxes, and heads have no drawing block model. Their indexed colour is a particle texture guess. They start excluded. Listing them takes three filters: **All kinds**, **Chests and banners** on, and **Reacts** off.
 - **Chests and banners** also excludes bells by default. Their model shows only the support frame, whose colour does not represent the bell.
 - The texture badge measures colour spread. Wool, gravel, and granite can look different from their **Grainy** label.
 - The index retains at most eight texture-distinct states per block. Very complex state sets can fall back to the default state. Larger pack textures reduce to 16 by 16 for matching.
@@ -11,9 +11,10 @@ Chroma Studio estimates block colours from textures. These limits can affect mat
 - **Image** ignores pixels less than half opaque. It samples large images before extracting colours.
 - On Fabric for 1.21 and 1.21.1, **C** does not open the window and **X** does not sample a block. The game's hotbar activator binds share those keys until you rebind one side. See [[Keys and commands|Keys-and-commands#keys]].
 - On Linux, file dialogs on 26.2, 1.21.11, and 1.21.1 require a dialog program such as `zenity` or `kdialog`. The path field also accepts image and palette files.
-- Schematics are upright and one block deep, with no side beyond 256 blocks. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 blocks along a side.
+- Schematics other than the house are upright and one block deep, with no side beyond 256 blocks. Entries beyond a layout's capacity are left out and reported. Vanilla structure blocks load only up to 48 blocks along a side.
 - Exports keep block states but do not include entities or block-entity contents. Unknown blocks and invalid states are left out. Gaps in vanilla `.nbt` files leave existing world blocks alone.
 - Hotbar fill uses one item per entry. Items do not encode placed-state properties or weights. Each shulker box holds 27 entries and requires a free inventory slot.
+- Import reads a palette card of up to 16 million pixels. A card inside a larger picture needs cropping first.
 - The **Dye** panel cannot discover extra dyeable items from server recipes. It includes the six vanilla targets and items in the `minecraft:dyeable` tag.
 - Material sets follow names and a table of exceptions. They do not guarantee that every mod's related blocks group together.
 - REI has no release for 26.4, so recipe lookup on 26.4 needs JEI.

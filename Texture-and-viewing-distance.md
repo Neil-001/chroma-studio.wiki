@@ -18,7 +18,7 @@ The labels are a guide. Wool, gravel, and granite all measure **Grainy**, though
 
 The distance slider in Match can be dragged or scrolled. At longer distances, neighbouring texture pixels blend together. Matching and the result's texture preview use the reduced detail. **Far** reduces a face to one colour.
 
-At a game window height of 1080 physical pixels and a field of view of 70°:
+At a field of view of 70°:
 
 | Distance | Texture cells across a face |
 |---|---|
@@ -28,7 +28,7 @@ At a game window height of 1080 physical pixels and a field of view of 70°:
 | 96 blocks | 2 |
 | **Far** | 1 |
 
-The slider's marks adapt to the game window height and field of view. It starts at 24 blocks. **Far** is its endpoint and is saved as `192` in Settings.
+The slider's marks adapt to the field of view. The distances assume a screen 1080 pixels high, so the size of the game window doesn't change a match. It starts at 24 blocks. **Far** is its endpoint and is saved as `192` in Settings.
 
 The index reduces larger resource-pack textures to 16 by 16 for its finest comparison. Animated textures use an average of their frames, weighted by frame duration. With **Average animated textures** off, the index uses the first frame.
 

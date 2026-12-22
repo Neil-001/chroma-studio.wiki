@@ -52,12 +52,18 @@ A field you type in shows its format below. An invalid value turns red with a no
 | **Face** | **Side** | **Any**, **Top**, **Side**, **Bottom**, **North**, **South**, **West**, or **East**. See [[Match]]. |
 | **Shading** | **Off** | Applies directional face darkening to Match candidates. |
 | **Colour difference** | **OKLab** | **OKLab**, **CIEDE2000**, **CIE76**, **sRGB**, or **Map colour**. |
-| **Results** | 12 | Number of results, from 3 to 60. |
+| **Results at least** | 12 | The fewest results Match lists, from 3 to 60. A bigger window lists more. |
 | **Viewing distance (blocks)** | 24 | 1 to 192 blocks. 192 means **Far**. |
-| **Full cubes only** | **Off** | Starts Match with full cubes only. **Generate** and **Image** also use it. |
-| **Solid blocks only** | **Off** | Starts Match with collidable blocks only. **Generate** and **Image** also use it. |
-| **Opaque blocks only** | **Off** | Starts Match with opaque blocks only. **Generate** and **Image** also use it. |
-| **Survival blocks only** | **Off** | Leaves out the hand-kept creative-only list. Palette generation and Gradient use it too. |
+| **Block kind** | **Block** | The kind Match starts on. The [[Match]] filters also apply to Gradient, Explore, **Generate**, **Image**, and [[Shade scroll]]. |
+| **Full cubes only** | **Off** | Starts Match with full cubes only. |
+| **Solid blocks only** | **Off** | Starts Match with collidable blocks only. |
+| **Opaque blocks only** | **Off** | Starts Match with opaque blocks only. |
+| **Survival blocks only** | **Off** | Starts Match without the blocks on the hand-kept creative-only list. |
+| **Leave out falling blocks** | **On** | Starts Match with **Falls** left out. See [[Leave out|Match#leave-out]] for all five. |
+| **Leave out changing blocks** | **On** | Starts Match with **Changes** left out. |
+| **Leave out reacting blocks** | **On** | Starts Match with **Reacts** left out. |
+| **Leave out blocks with gaps** | **Off** | Starts Match with **Gaps** left out. |
+| **Leave out mixed sides** | **Off** | Starts Match with **Mixed sides** left out. |
 | **Show ΔE** | **On** | Shows numerical colour difference in Match results. |
 
 ## Block index
@@ -87,7 +93,7 @@ A field you type in shows its format below. An invalid value turns red with a no
 | **Steps** | 9 | Starting number of steps, from 2 to 32. |
 | **Easing** | **Smooth** | **Linear**, **Smooth**, **Ease in**, or **Ease out**. |
 | **Hue arc** | **Shortest** | **Shortest** or **Longest** route around the hue wheel. |
-| **Match texture spread** | **Off** | Starts Gradient with its **Spread** preference on. |
+| **Fit** | **Even steps** | **Even steps**, **Closest**, or **Even texture**. See [[Fit|Gradient#fit]]. |
 
 The Gradient tab keeps its stops and choices during the session. These settings provide starting defaults and do not replace edits already made in the tab.
 
@@ -100,9 +106,9 @@ The Gradient tab keeps its stops and choices during the session. These settings 
 | **Shulker boxes in a hotbar fill** | **Never** | Where [[Hotbar fill]] puts the blocks past the ninth: **Never**, **When full**, or **Always**. |
 | **Diorama projection** | **Orthographic** | **Orthographic** or **Perspective** for the 3D diorama. |
 | **Export folder** | **Empty** | Uses Litematica's folder when available, otherwise `<game>/schematics/`. A relative override starts in the game folder. |
-| **Layout** | **Strip** | **Strip**, **Wall**, **Patch grid**, **Noise clusters**, **Height gradient**, or **Random dither**. |
+| **Layout** | **Strip** | **Strip**, **Wall**, **Patch grid**, **Noise clusters**, **Height gradient**, **Random dither**, or **House**. |
 | **Patch size** | 3 | Square side in **Patch grid**, from 1 to 16 blocks. |
-| **Gap between blocks** | **Off** | One-block gap between entries. It does not apply to mixed walls. |
+| **Gap between blocks** | **Off** | One-block gap between entries. It does not apply to mixed walls or the house. |
 
 ## Tooltips and HUD
 
@@ -115,8 +121,10 @@ The Gradient tab keeps its stops and choices during the session. These settings 
 | **Tooltip: texture** | **On** | Shows **Flat**, **Grainy**, or **Busy**. |
 | **Tooltip: ΔE** | **On** | Shows difference from the current Match target. |
 | **Readout time (seconds)** | 4 | Eyedropper readout duration, from 1 to 30 seconds. |
+| **Shade scroll** | **Lighter and darker** | **Lighter and darker**, **Selected palette**, or **Off**. See [[Shade scroll]]. |
+| **Shade scroll step** | 7 | How much lighter or darker each shade gets, from 2 to 20 out of 100. Available with **Lighter and darker**. |
 
-These lines appear on indexed block items in inventory tooltips. They use the current Match target, biome, and viewing distance.
+The tooltip lines appear on indexed block items in inventory tooltips. They use the current Match target, biome, and viewing distance.
 
 ## Integrations
 

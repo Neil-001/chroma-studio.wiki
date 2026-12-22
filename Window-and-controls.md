@@ -16,4 +16,4 @@ The cog at the top-right of the screen opens [[Settings]]. **Title bar** under *
 
 Left-clicking an option button steps forward, and right-clicking steps backward. The mouse wheel also changes options: down steps forward and up steps backward. Number fields have increase and decrease controls. The wheel over a field changes its value. These controls work in every tab, in **More…**, and in dialogs. In the settings list and palette entries, the wheel scrolls. Clicking a number field there lets the wheel change its value.
 
-A greyed-out control's tooltip explains why it is unavailable. Giving blocks, dyeing, and filling the hotbar require creative mode or operator rights. In singleplayer survival, operator commands require cheats.
+A greyed-out control's tooltip explains why it is unavailable. Giving blocks, dyeing, filling the hotbar, and the [[shade scroll|Shade scroll]] require creative mode or operator rights. In singleplayer survival, operator commands require cheats.

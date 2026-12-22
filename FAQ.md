@@ -1,6 +1,6 @@
 ## Does the server need it?
 
-No. Chroma Studio runs on your client. Matching, palettes, and exports work on a server without it. Getting items, dyeing, and hotbar fill require creative mode or operator rights. The [[Axiom]] tools have Axiom's server requirements.
+No. Chroma Studio runs on your client. Matching, palettes, and exports work on a server without it. Getting items, dyeing, hotbar fill, and the shade scroll require creative mode or operator rights. The [[Axiom]] tools have Axiom's server requirements.
 
 ## Does it build the palette in the world?
 
@@ -18,6 +18,10 @@ The biome changes its tint. **Chosen** compares blocks in a selected biome. **Al
 
 The index may still be building, or filters may leave no candidates. **Reset filters** under **More…** clears them. A gradient may need another **Kind** or fewer steps. See [[Match]] and [[Gradient]].
 
+## Why doesn't Match list sand, copper, or stairs?
+
+Match starts on the kind **Block** and leaves out blocks that fall, change by themselves, or react. **All kinds** adds other shapes. The **Leave out** chips under **More…** bring the rest back. [[Settings]] has the defaults for both. See [[Match]].
+
 ## Why can't I change a preset?
 
 Presets are read-only. **Copy** makes an editable version. Adding a Match result while a preset is selected also starts an editable palette. See [[Palettes]].
@@ -32,7 +36,7 @@ A pack edited under the same ID can retain cached pixels. **Refresh** in the **B
 
 ## Why are chests missing?
 
-Their colour is a guess from a particle texture. **Chests and banners** under **More…** includes them in Match and Gradient. See [[Resource packs and modded blocks]].
+Their colour is a guess from a particle texture. To list them, choose **All kinds**, then open **More…**, turn on **Chests and banners**, and turn off **Reacts**. See [[Resource packs and modded blocks]].
 
 ## Why don't C and X work in the world?
 
