@@ -6,7 +6,7 @@ Press **C** in a world to open the window. **Match** finds blocks for a colour o
 
 ![Match lists the closest blocks to a teal colour.](https://raw.githubusercontent.com/wiki/Neil-001/chroma-studio/images/match-list.png)
 
-These pages describe Chroma Studio 1.4.0 for Minecraft 26.4, 26.3, 26.2, 1.21.11, and 1.21.1. Fabric also supports 1.21. See [[Installation requirements]] for supported versions and dependencies.
+These pages describe Chroma Studio 1.4.0 for Minecraft 26.4.X, 26.3, 26.2, 1.21.11, and 1.21.1. Fabric also supports 1.21. See [[Installation requirements]] for supported versions and dependencies.
 
 A server does not need the mod. Only Chroma Studio's tools in the Axiom editor change world blocks. These tools change blocks through [[Axiom]] when you use them. Axiom's undo and permissions apply. Getting items requires creative mode or operator rights. Matching and exporting do not.
 
